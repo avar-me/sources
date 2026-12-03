@@ -1,0 +1,34 @@
+[
+  {
+    "output": "av-en",
+    "source_records": 22871,
+    "published_records": 22847,
+    "missing_memory": 212,
+    "missing_glossary": 1,
+    "missing_memory_examples": [
+      "(по)здороваться с кем-либо; расспрашивать о житье-бытье",
+      "(с)воровать; брать то, что плохо лежит",
+      "(с)делать (землю) тучной; удобрять, удобрить",
+      "Курбан спросил чабана, не увидел ли он его кобылу",
+      "аул, основанный людьми, переселившимися с разных мест"
+    ],
+    "missing_glossary_examples": [
+      "—"
+    ]
+  },
+  {
+    "output": "en-av",
+    "source_records": 38938,
+    "published_records": 35116,
+    "missing_memory": 10,
+    "missing_glossary": 0,
+    "missing_memory_examples": [
+      "выстрогать",
+      "выстрогать доску",
+      "дать свободу действий",
+      "изменить жене",
+      "изменить мужу"
+    ],
+    "missing_glossary_examples": []
+  }
+]
