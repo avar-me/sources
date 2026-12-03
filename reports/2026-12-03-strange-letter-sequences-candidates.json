@@ -1,0 +1,5222 @@
+{
+ "meta": {
+  "title": "Подозрительные последовательности букв в текстах sources.avar.me",
+  "generated": "2026-12-03",
+  "status": "кандидаты для ручной проверки, не подтверждённые ошибки",
+  "counts": {
+   "total": 237,
+   "likely_expressive": 11,
+   "with_suggested_correction": 20,
+   "by_rule": {
+    "triple": 42,
+    "vowels3": 21,
+    "cons4": 193
+   }
+  },
+  "rules": {
+   "triple": "одна буква 3+ раза подряд (аварские диграфы считаются одной буквой)",
+   "vowels3": "3+ гласные а/о/у подряд",
+   "cons4": "4+ согласных подряд, среди которых есть удвоенная; только слова, встретившиеся 1-2 раза"
+  },
+  "fields": {
+   "word": "слово в нижнем регистре",
+   "occurrences": "сколько раз слово встречается во всех аварских текстах",
+   "suggested_correction": "форма без лишних повторов, встречающаяся >=5 раз в корпусе (если есть)",
+   "likely_expressive": "возможно намеренное растягивание или звукоподражание, а не опечатка",
+   "locations": "до 3 мест вхождения: файл, строка JSONL, поле, контекст"
+  }
+ },
+ "items": [
+  {
+   "id": 1,
+   "word": "ааа",
+   "occurrences": 1,
+   "rules": [
+    "triple",
+    "vowels3"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": true,
+   "locations": [
+    {
+     "file": "data/avar-telegram-articles.jsonl",
+     "line": 832,
+     "field": "text",
+     "entry": "Гара-чӏвари. Ракӏалда гьечӏеб дандчӏвай.",
+     "url": "https://t.me/avar_language/3203",
+     "context": "оя цӏалулей йиго. Дида цӏар буго ХӀава. Ааа...Я там учусь. Меня зовут Хава.   🔹Зугь"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "word": "абулааан",
+   "occurrences": 1,
+   "rules": [
+    "triple",
+    "vowels3"
+   ],
+   "suggested_correction": "абулаан",
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 2135,
+     "field": "text",
+     "entry": "Гьасул гьаракь рагӏидал, сверухълъи сасунаан",
+     "url": "https://hakikat.info/?nationals=18307-gasul-garak-ragiidal-sverukh-l-i-sasunaan",
+     "context": "иял кучӏдузул квербакъиялдалъун. Шагьас абулааан, магӏарулал кинал чагӏи ругелали лъазе "
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "word": "бабаааа",
+   "occurrences": 1,
+   "rules": [
+    "triple",
+    "vowels3"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": true,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 1159,
+     "field": "text",
+     "entry": "Кунчӏана Гӏали-хӏажил цӏва",
+     "url": "https://hakikat.info/?nationals=8599-kunchiana-giali-khiazhil-tsiva",
+     "context": "гӏодилей. Цадахъ гӏодилев, «гӏодугежиха бабаааа!» — йилан вукӏана гьитӏинав чи дунги. Д"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "word": "бегьилааан",
+   "occurrences": 1,
+   "rules": [
+    "triple",
+    "vowels3"
+   ],
+   "suggested_correction": "бегьилаан",
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 1088,
+     "field": "text",
+     "entry": "Моцӏидасан гьаб унти танкилилан хьул буго…",
+     "url": "https://hakikat.info/?nationals=7781-motsiidasan-gab-unti-tankililan-khul-bugo",
+     "context": " кӏочон те. Заманаялъ мажгиталцин къазе бегьилааан, гӏарабазул улкабаздаго гӏадин. Сайгид "
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "word": "битӏкккей",
+   "occurrences": 1,
+   "rules": [
+    "triple",
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/ru-av.jsonl",
+     "line": 33117,
+     "field": "senses[0].examples[1].av",
+     "entry": "счастливый",
+     "url": null,
+     "context": "талихӏаб лъугьа-бахъин (битӏкккей)"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "word": "вууу",
+   "occurrences": 1,
+   "rules": [
+    "triple",
+    "vowels3"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": true,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 2312,
+     "field": "text",
+     "entry": "Маданияталъул къоги къатӏипадул хъабалоги къого соналдасан",
+     "url": "https://hakikat.info/?nationals=20620-madaniyatal-ul-k-ogi-k-atiipadul-kh-abalogi-k-ogo-sonaldasan",
+     "context": "м Тӏалъиялъго. — Цо-кӏиго къоялдасан. — Вууу гьай, ана дун хӏадуризе! Вацап группаял"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "word": "гьарррссс",
+   "occurrences": 1,
+   "rules": [
+    "triple",
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": true,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 1735,
+     "field": "text",
+     "entry": "«Гьитӏинаб Дагъистаналде» сапар",
+     "url": "https://hakikat.info/?nationals=14631-gitiinab-dag-istanalde-sapar",
+     "context": "ьабулеб букӏана. Цохӏо кӏалалъ гӏадин, «гьарррссс», — илан гьез ахӏидал, гьеб гьитӏинабго"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "word": "гьарррсссалъ",
+   "occurrences": 1,
+   "rules": [
+    "triple",
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": true,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 1735,
+     "field": "text",
+     "entry": "«Гьитӏинаб Дагъистаналде» сапар",
+     "url": "https://hakikat.info/?nationals=14631-gitiinab-dag-istanalde-sapar",
+     "context": "ъана гьединалго гьуинал кьурдухъабазул «гьарррсссалъ». Гьале дол лебалал дагъистаниял: цӏума"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "word": "гӏоооор",
+   "occurrences": 1,
+   "rules": [
+    "triple",
+    "vowels3"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": true,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 649,
+     "field": "text",
+     "entry": "Гӏазулгун лъай-хъвай, цидул кечӏ ва макьаби",
+     "url": "https://hakikat.info/?nationals=6390-giazulgun-l-aj-kh-vaj-tsidul-kechi-va-makabi",
+     "context": "л жал – хъамулеб къо Айла, майла мигӏил гӏоооор… Болмацӏалде буссинабуни, гьадин бачӏун"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "word": "гӏооор",
+   "occurrences": 1,
+   "rules": [
+    "triple",
+    "vowels3"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 649,
+     "field": "text",
+     "entry": "Гӏазулгун лъай-хъвай, цидул кечӏ ва макьаби",
+     "url": "https://hakikat.info/?nationals=6390-giazulgun-l-aj-kh-vaj-tsidul-kechi-va-makabi",
+     "context": "л жал хъамулеб къо. Айла, майла, магӏил гӏооор… Бецӏлъуда яцалъ жиндирго гуреб гьаракь"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "word": "йооо",
+   "occurrences": 1,
+   "rules": [
+    "triple",
+    "vowels3"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": true,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 2324,
+     "field": "text",
+     "entry": "«Дир миллатцоял, кье нужеего суал, нуж магӏарулал ругищ?»",
+     "url": "https://hakikat.info/?nationals=20847-dir-millattsoyal-ke-nuzheego-sual-nuzh-magiarulal-rugishch",
+     "context": "цеве вахъун щолеб гъурщил гурони. Леее, йооо, кочӏохъаби, сценаялде вахъиналде цин п"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "word": "рачӏунааан",
+   "occurrences": 1,
+   "rules": [
+    "triple",
+    "vowels3"
+   ],
+   "suggested_correction": "рачӏунаан",
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 1149,
+     "field": "text",
+     "entry": "Гӏолохъанлъиялъул куркьбаздаги рекӏун…",
+     "url": "https://hakikat.info/?nationals=8485-giolokh-anl-iyal-ul-kurkbazdagi-rekiun",
+     "context": "ӏали. Хадижатихъе учительзаби рокъорего рачӏунааан – гьелъие захӏмалъулеб букӏана къойил ш"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "word": "рекъонккколеб",
+   "occurrences": 1,
+   "rules": [
+    "triple",
+    "cons4"
+   ],
+   "suggested_correction": "рекъонкколеб",
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 342,
+     "field": "text",
+     "entry": "Нахъеги тӏадруссун",
+     "url": "https://hakikat.info/?nationals=3051-nakh-egi-tiadrussun",
+     "context": "рал гӏадамал ратизе ва гьезие законалда рекъонккколеб тамихӏ гьабизе», — ян. Пресс-конференци"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "word": "рехсолааан",
+   "occurrences": 1,
+   "rules": [
+    "triple",
+    "vowels3"
+   ],
+   "suggested_correction": "рехсолаан",
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 49,
+     "field": "text",
+     "entry": "Сонал. Нухал. Анищал",
+     "url": "https://hakikat.info/?nationals=591-sonal-nukhal-anishchal",
+     "context": "ликъовасдаги Хӏосен Казиевасдаги цадахъ рехсолааан гьесул цӏар. Школалда цӏалулел дир гӏел"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "word": "риччалааан",
+   "occurrences": 1,
+   "rules": [
+    "triple",
+    "vowels3"
+   ],
+   "suggested_correction": "риччалаан",
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 2353,
+     "field": "text",
+     "entry": "Шамилил хӏакъикъат рагӏа-ракьанде щун рагьун гьечӏо жеги",
+     "url": "https://hakikat.info/?nationals=22028-shamilil-khiak-ik-at-rag-a-rakande-shchun-ragun-gech-o-zhegi",
+     "context": "ралда ва гӏемерисеб мехалда ниж рокъоре риччалааан яги нижго лъутулаан. Гьединлъидал бокьу"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "word": "тубхӏааааат",
+   "occurrences": 1,
+   "rules": [
+    "triple",
+    "vowels3"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": true,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 2503,
+     "field": "text",
+     "entry": "Халкъияллъун лъугьарал Жабрагӏилил асарал",
+     "url": "https://hakikat.info/?nationals=halkiyallun-lugaral-zhabragiilil-asaral",
+     "context": "ин, гьес ххенезарурал рагӏаби рукӏана: «Тубхӏааааат! Мун гьаюраб къо буго къойил гьаб дунял"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "word": "халккколеб",
+   "occurrences": 1,
+   "rules": [
+    "triple",
+    "cons4"
+   ],
+   "suggested_correction": "халкколеб",
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 180,
+     "field": "text",
+     "entry": "Гьересидарабазе нух къан буго",
+     "url": "https://hakikat.info/?nationals=1327-geresidarabaze-nukh-k-an-bugo",
+     "context": "ияб бугилан. Дарабазул даражаялда хадуб халккколеб идарагойищ букӏунареб? Масала, Интернет"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "word": "чрррш",
+   "occurrences": 1,
+   "rules": [
+    "triple",
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-telegram-monolingual.jsonl",
+     "line": 221,
+     "field": "text",
+     "entry": "Кьугӏичӏро – Береговая ласточка.",
+     "url": "https://t.me/avar_language/2336",
+     "context": " буго гьелъул зунараб, гъугъаб гьаракь «чрррш» гӏадаб. Жеги гьелда кӏола халатаб чвах"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "word": "кколааан",
+   "occurrences": 2,
+   "rules": [
+    "triple",
+    "vowels3"
+   ],
+   "suggested_correction": "кколаан",
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 302,
+     "field": "text",
+     "entry": "Хӏамзатил Расул гьавуралдаса – 95 сон",
+     "url": "https://hakikat.info/?nationals=2644-khiamzatil-rasul-gavuraldasa-95-son",
+     "context": "орисполкомалъул секретарь Дида ракӏалде кколааан шигӏручагӏаца хъван, цӏалун, бацӏцӏун, "
+    },
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 1268,
+     "field": "text",
+     "entry": "Рекӏел тӏинда магӏулъун бохьараб",
+     "url": "https://hakikat.info/?nationals=9400-rekiel-tiinda-magiul-un-bokharab",
+     "context": "цӏа рекӏараб хӏал лъугьунаан, тӏун анин кколааан рекӏел цо чӏваги. Гьедин ана хъахӏаб ха"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "word": "алллагьасул",
+   "occurrences": 1,
+   "rules": [
+    "triple"
+   ],
+   "suggested_correction": "аллагьасул",
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 229,
+     "field": "text",
+     "entry": "Редакциялде кагъат",
+     "url": "https://hakikat.info/?nationals=1820-redaktsiyalde-kag-at",
+     "context": "аб гьабун къватӏиве вахъун ватани, гьев Алллагьасул нухда вугев чи вугин. Гьеле гьединаб ки"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "word": "бакъкквей",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 2533,
+     "field": "text",
+     "entry": "Дур гьитӏинаб зани заназул рохьоб…",
+     "url": "https://hakikat.info/?nationals=dur-gitiinab-zani-zanazul-rohob",
+     "context": "ъул бецӏлъиялъубе рехараб гьеб балагьаб бакъкквей букӏаго, маркӏачӏул как базе анцӏила щу"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "word": "бакъкквеялъухъ",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/ru-av.jsonl",
+     "line": 15685,
+     "field": "senses[0].examples[0].av",
+     "entry": "наблюдать",
+     "url": null,
+     "context": "бакъкквеялъухъ (бераз) балагьизе"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "word": "бакӏкквей",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-telegram-articles.jsonl",
+     "line": 863,
+     "field": "text",
+     "entry": "♻️ Булбул — соловей",
+     "url": "https://t.me/avar_language/3302",
+     "context": "з, кечӏ ахӏиялъул аслияб мурадги буго – бакӏкквей ва эбелаб булбулалъул бербалагьи тӏалаб"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "word": "баххчде",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 9792,
+     "field": "av",
+     "entry": "Пословицы: Б",
+     "url": null,
+     "context": "Бел~эр ххелде угъур гьурав, агӏел-гӏучӏ баххчде ажу рагьарав."
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "word": "баххчдеги",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 10433,
+     "field": "av",
+     "entry": "Пословицы: Б",
+     "url": null,
+     "context": "даго вичӏчӏдеги жендер балголи чиядасса баххчдеги."
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "word": "беспрестаннный",
+   "occurrences": 1,
+   "rules": [
+    "triple"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-telegram-articles.jsonl",
+     "line": 354,
+     "field": "text",
+     "entry": "♻️ Рагӏаби:",
+     "url": "https://t.me/avar_language/1601",
+     "context": "ъотӏи гьечӏеб беспрерывный, постоянный, беспрестаннный; неустанный;  🔸Хъвалхьунеб – (рас)колот"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "word": "бесстручковый",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-telegram-articles.jsonl",
+     "line": 358,
+     "field": "text",
+     "entry": "ИМЕНА СОБСТВЕННЫЕ",
+     "url": "https://t.me/avar_language/1620",
+     "context": "д, Негеж – букв. борода, Мочокъ – букв. бесстручковый, Пирич, Духӏду, Дондо, Хъаргъилав, Хъул"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "word": "билълъунароаан",
+   "occurrences": 1,
+   "rules": [
+    "vowels3"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 1810,
+     "field": "text",
+     "entry": "Лъагӏалил гӏуж борцун ракулел цӏаял",
+     "url": "https://hakikat.info/?nationals=15394-l-agialil-giuzh-bortsun-rakulel-tsiayal",
+     "context": " ахӏдон рокъоса гьан щвечӏого къватӏибе билълъунароаан. Кӏодосордоялъ гьабулеб аслияб квен гьа"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "word": "бичӏчӏчӏизаби",
+   "occurrences": 1,
+   "rules": [
+    "triple"
+   ],
+   "suggested_correction": "бичӏчӏизаби",
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 2262,
+     "field": "text",
+     "entry": "Египеталда вугониги, ракӏ – Дагъистаналда",
+     "url": "https://hakikat.info/?nationals=19963-egipetalda-vugonigi-raki-dag-istanalda",
+     "context": " гьукъараб иш гьабулеб бугони, берцинго бичӏчӏчӏизаби — гьеб батӏияб иш буго. Инсуца нижги гӏ"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "word": "бичӏчӏчӏила",
+   "occurrences": 1,
+   "rules": [
+    "triple"
+   ],
+   "suggested_correction": "бичӏчӏила",
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 12580,
+     "field": "av",
+     "entry": "Пословицы: Гь",
+     "url": null,
+     "context": "Надиршагьассда гьелълъул магӏна бичӏчӏчӏила. Гьелълъ, къедеги къумо, Дагъистаналълъ"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "word": "божударекӏкӏкӏ",
+   "occurrences": 1,
+   "rules": [
+    "triple"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/ru-av.jsonl",
+     "line": 25200,
+     "field": "senses[1].text",
+     "entry": "предательский",
+     "url": null,
+     "context": "макруяб; хӏиллаяб; рекӏкӏаб; божударекӏкӏкӏ гьабураб"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "word": "бокьилароаан",
+   "occurrences": 1,
+   "rules": [
+    "vowels3"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 1108,
+     "field": "text",
+     "entry": "Щулиял кьалбазул магӏишат",
+     "url": "https://hakikat.info/?nationals=7942-shchuliyal-kalbazul-magiishat",
+     "context": "ъабазе бокьулеб гьечӏо гьаб иш. Диегоги бокьилароаан васал гьаб хӏалтӏуда рукӏине, амма гьез"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "word": "бухьенкквеялъул",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 500,
+     "field": "text",
+     "entry": "Искусствоялъул гӏадамал",
+     "url": "https://hakikat.info/?nationals=4567-iskusstvoyal-ul-giadamal",
+     "context": "уго Магӏарул театралда жамгӏияталъулгун бухьенкквеялъул рахъалъ директорасул заместительлъун. Т"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "word": "видеохалкквей",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 687,
+     "field": "text",
+     "entry": "Бергьенлъигун тӏадруссана",
+     "url": "https://hakikat.info/?nationals=6742-bergenl-igun-tiadrussana",
+     "context": " хӏадурун букӏана шагьаразул къватӏазда видеохалкквей чӏезабиялъул проектги жанив чи гьечӏого"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "word": "вусссунги",
+   "occurrences": 1,
+   "rules": [
+    "triple"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-telegram-monolingual.jsonl",
+     "line": 365,
+     "field": "text",
+     "entry": "АВАРАГ ﷺ МИГӀРАЖАЛДЕ ВАЧИН",
+     "url": "https://t.me/avar_language/4032",
+     "context": "ӏунев вуго, цониги малаик кӏиабизе тӏад вусссунги вачӏунев гьечӏо."
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "word": "гальссан",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 435,
+     "field": "text",
+     "entry": "Магӏарул Отелло",
+     "url": "https://hakikat.info/?nationals=3863-magiarul-otello",
+     "context": "иясул «Гӏажаибаб хазинаялда» хъантӏарав Гальссан. Р. Хӏамзатовасул «Магӏарулай» пьесаялд"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "word": "гвендккелал",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 3576,
+     "field": "forms[3]",
+     "entry": "гвендккел",
+     "url": null,
+     "context": "гвендккелал"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "word": "гвендккелалъ",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 3576,
+     "field": "forms[1]",
+     "entry": "гвендккел",
+     "url": null,
+     "context": "гвендккелалъ"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "word": "гордукькквел",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/ru-av.jsonl",
+     "line": 23515,
+     "field": "senses[0].text",
+     "entry": "подоконник",
+     "url": null,
+     "context": "гордукькквел"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "word": "госстройнадзор",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 865,
+     "field": "text",
+     "entry": "Цӏиял тӏалабалги «херлъараб» магӏишатги",
+     "url": "https://hakikat.info/?nationals=7183-tsiiyal-tialabalgi-kherl-arab-magiishatgi",
+     "context": "бакӏазул ва ЖКХялъул министерствоялъул «Госстройнадзор» управлениялъул бетӏерав специалист Гӏа"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "word": "гӏанххрида",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 4208,
+     "field": "av",
+     "entry": "Пословицы: Ж",
+     "url": null,
+     "context": "риве арав дибирассда мискинчи вихьанила гӏанххрида ганчӏал речӏчӏулев. «Щай, гьудул, дуцца"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "word": "гӏанххрил",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 11291,
+     "field": "av",
+     "entry": "Пословицы: Ма",
+     "url": null,
+     "context": "Мугь-мугь ккун реххунила гӏанххрил мигьирги гӏолеб."
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "word": "гӏанххрилги",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 698,
+     "field": "av",
+     "entry": "Пословицы: Габа",
+     "url": null,
+     "context": "и букӏунеб жиндаго рекъараб цӏуна-къай, гӏанххрилги букӏунеб жиндаго рекъараб рукъалълъул н"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "word": "гӏертӏикькквелал",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 5892,
+     "field": "forms[3]",
+     "entry": "гӏертӏикькквел",
+     "url": null,
+     "context": "гӏертӏикькквелал"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "word": "гӏертӏикькквелалъ",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 5892,
+     "field": "forms[1]",
+     "entry": "гӏертӏикькквел",
+     "url": null,
+     "context": "гӏертӏикькквелалъ"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "word": "гӏертӏикькквелалъул",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 5892,
+     "field": "forms[2]",
+     "entry": "гӏертӏикькквел",
+     "url": null,
+     "context": "гӏертӏикькквелалъул"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "word": "дандкквей",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/dede_korkut.jsonl",
+     "line": 53,
+     "field": "av",
+     "entry": null,
+     "url": null,
+     "context": "й-гьай, гьеб релълъиналъул аслу баянал, дандкквей гьечӏеб фактаздахун ракӏ чӏараб букӏана"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "word": "дурццго",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 1543,
+     "field": "av",
+     "entry": "Пословицы: Каву",
+     "url": null,
+     "context": "Квешав васассдасса лълъикӏав дурццго лълъикӏ."
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "word": "искусстваби",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/ru-av.jsonl",
+     "line": 10776,
+     "field": "senses[0].examples[1].av",
+     "entry": "изобразительный",
+     "url": null,
+     "context": "сурат гьабун, бихьизабулел искусстваби"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "word": "искусствалъул",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 603,
+     "field": "text",
+     "entry": "Лъималазда куркьби гъола",
+     "url": "https://hakikat.info/?nationals=6142-l-imalazda-kurkbi-g-ola",
+     "context": "хӏачхъалаялъул лъималазул централъул №8 искусствалъул школалъул, республикаялъул «Центр одаре"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "word": "искусственияб",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/ru-av.jsonl",
+     "line": 609,
+     "field": "senses[0].comment",
+     "entry": "апогей",
+     "url": null,
+     "context": "моцӏалъул ялъуни искусственияб спутникалъул свериялъул бищунго ракьалд"
+    },
+    {
+     "file": "data/ru-av.jsonl",
+     "line": 11300,
+     "field": "senses[0].examples[4].av",
+     "entry": "искусственный",
+     "url": null,
+     "context": "(ракьалъул) искусственияб (ракьалдалдасан боржине биччараб) спутн"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "word": "искусствоведазеги",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 538,
+     "field": "text",
+     "entry": "Ирсалъе тараб хазина",
+     "url": "https://hakikat.info/?nationals=5329-irsal-e-tarab-khazina",
+     "context": "ллъун кколел гьесул асарал жакъаги руго искусствоведазеги тарихчагӏазеги пайдаяллъунги музеялде р"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "word": "искусствоведас",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 1767,
+     "field": "text",
+     "entry": "Инсул расеналги цӏунулаго…",
+     "url": "https://hakikat.info/?nationals=14973-insul-rasenalgi-tsiunulago",
+     "context": " гьабунинха гьес гьебилан. Гьеб мехалда искусствоведас гьикъун буго Расул Хӏамзатовас гьабураб"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "word": "искусствоведасда",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 1767,
+     "field": "text",
+     "entry": "Инсул расеналги цӏунулаго…",
+     "url": "https://hakikat.info/?nationals=14973-insul-rasenalgi-tsiunulago",
+     "context": "лтӏиян, цояс цо тӏагӏел бихьизабун буго искусствоведасда. Цогидас тӏаде жубан буго жинца бахъара"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "word": "искусствоведениялъулаб",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/ru-av.jsonl",
+     "line": 11304,
+     "field": "senses[0].text",
+     "entry": "искусствоведческий",
+     "url": null,
+     "context": "искусствоведениялъулаб"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "word": "искусствознаниялъул",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 901,
+     "field": "text",
+     "entry": "Дагъистаналъул тарихалда 300 магӏаруласул цӏар",
+     "url": "https://hakikat.info/?nationals=7231-dag-istanal-ul-tarikhalda-300-magiarulasul-tsiar",
+     "context": "«Восток», «Тарихалъул, филологиялъул ва искусствознаниялъул» ва гӏемерал цогидалги журналазул редко"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "word": "искусстволъун",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 2203,
+     "field": "text",
+     "entry": "62 соналдасан такрар гьабураб гьунар",
+     "url": "https://hakikat.info/?nationals=19357-62-sonaldasan-takrar-gaburab-gunar",
+     "context": "ралъ кечӏ ахӏи лъугьун буго къанагӏатаб искусстволъун. Нижеда гьоркьор руго гьунар тӏокӏал со"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "word": "искусствоя",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 816,
+     "field": "text",
+     "entry": "Суратчи, журналист, хъвадарухъан",
+     "url": "https://hakikat.info/?nationals=7049-suratchi-zhurnalist-kh-vadarukh-an",
+     "context": "л бицунаго мацӏазул, литератураялъул ва искусствоя-лъул институталъул директор, профессор "
+    },
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 974,
+     "field": "text",
+     "entry": "Лаборанталдаса бетӏерай гӏелмияй хӏалтӏухъаналде щвезегӏан",
+     "url": "https://hakikat.info/?nationals=7370-laborantaldasa-betieraj-gielmiyaj-khialtiukh-analde-shchvezegian",
+     "context": "ДФИЦалъул Мацӏалъул-гун адабияталъул ва искусствоя- лъул институталда (ИЯЛИ). Йикӏана ИЯЛИ"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "word": "искусствоялдаса",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 2479,
+     "field": "text",
+     "entry": "Тӏанусдерил къадру борхатго ккурай",
+     "url": "https://hakikat.info/?nationals=tianusderil-kadru-borhatgo-kkuraj",
+     "context": "кӏчӏун лъала фонограмма жакъасеб кочӏол искусствоялдаса нахъе бачахъани, чанги чияс кечӏ ахӏи т"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "word": "искусствоялдеги",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 2323,
+     "field": "text",
+     "entry": "Гӏарцухъ кучӏдул хъвазе мукӏурлъичӏо дун",
+     "url": "https://hakikat.info/?nationals=20829-giartsukh-kuchidul-kh-vaze-mukiurl-ichio-dun",
+     "context": "лилазулъ рухӏияб рахъ загӏиплъун бугин, искусствоялдеги, литератураялдеги, культураялдеги руссу"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "word": "искусствоялъ",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 7694,
+     "field": "forms[1]",
+     "entry": "искусство",
+     "url": null,
+     "context": "искусствоялъ"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "word": "искусствоялъулал",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/ru-av.jsonl",
+     "line": 8125,
+     "field": "senses[0].comment",
+     "entry": "жанр",
+     "url": null,
+     "context": "искусствоялъулал асаразул тайпа"
+    },
+    {
+     "file": "data/ru-av.jsonl",
+     "line": 11301,
+     "field": "senses[0].examples[0].av",
+     "entry": "искусство",
+     "url": null,
+     "context": "искусствоялъулал асарал"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "word": "искусствоялъухъе",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 472,
+     "field": "text",
+     "entry": "Искусство",
+     "url": "https://hakikat.info/?nationals=4293-iskusstvo",
+     "context": "Амма дие цӏакъ бокьилаан, гӏолилал гьеб искусствоялъухъе тӏадруссани ва гьеб бичӏчӏизе хӏаракат "
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "word": "канчӏссурмияб",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-telegram-articles.jsonl",
+     "line": 797,
+     "field": "text",
+     "entry": "🔸багӏараб – красный, алый багровый",
+     "url": "https://t.me/avar_language/3124",
+     "context": ", алый 🔸канчӏгӏурччинаб – ярко-зелёный 🔸канчӏссурмияб – светло-коричневый 🔸канчӏхъахӏилаб – я"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "word": "кинххва",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 12856,
+     "field": "av",
+     "entry": "Пословицы: Гь",
+     "url": null,
+     "context": "Гьобол росулӏего виччаларилан Кинххва – Кинххвада гурони рещтӏинарилан гьобол"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "word": "кинххвада",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 12856,
+     "field": "av",
+     "entry": "Пословицы: Гь",
+     "url": null,
+     "context": "Гьобол росулӏего виччаларилан Кинххва – Кинххвада гурони рещтӏинарилан гьобол."
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "word": "кккела",
+   "occurrences": 1,
+   "rules": [
+    "triple"
+   ],
+   "suggested_correction": "ккела",
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/ru-av.jsonl",
+     "line": 13840,
+     "field": "senses[0].examples[1].av",
+     "entry": "лед",
+     "url": null,
+     "context": "байбихьана, гьанже иш мухъда кккела"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "word": "кккола",
+   "occurrences": 1,
+   "rules": [
+    "triple"
+   ],
+   "suggested_correction": "ккола",
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 678,
+     "field": "text",
+     "entry": "«Кӏулалъ» рагьулеб талихӏаб гӏумру",
+     "url": "https://hakikat.info/?nationals=6629-kiulal-raguleb-talikhiab-giumru",
+     "context": "ъ рагьулелали бицана гӏалимчияс. Стресс кккола нилъер кинабго къаркъала хӏалкъаялда бу"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "word": "ккколареб",
+   "occurrences": 1,
+   "rules": [
+    "triple"
+   ],
+   "suggested_correction": "кколареб",
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/ru-av.jsonl",
+     "line": 17644,
+     "field": "senses[0].text",
+     "entry": "неправда",
+     "url": null,
+     "context": "битӏаралда, хӏакъикъаталда данде ккколареб жо, гьереси"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "word": "колллегия",
+   "occurrences": 1,
+   "rules": [
+    "triple"
+   ],
+   "suggested_correction": "коллегия",
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/ru-av.jsonl",
+     "line": 12465,
+     "field": "senses[0].text",
+     "entry": "коллегия",
+     "url": null,
+     "context": "колллегия"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "word": "контрразведкаялда",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 8726,
+     "field": "senses[0].examples[1].av",
+     "entry": "контрразведка",
+     "url": null,
+     "context": "контрразведкаялда хӏалтӏизе"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "word": "контрразведкаялъ",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 8726,
+     "field": "forms[1]",
+     "entry": "контрразведка",
+     "url": null,
+     "context": "контрразведкаялъ"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "word": "контрразведчикал",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 8727,
+     "field": "forms[3]",
+     "entry": "контрразведчик",
+     "url": null,
+     "context": "контрразведчикал"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "word": "контрразведчикас",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 8727,
+     "field": "forms[1]",
+     "entry": "контрразведчик",
+     "url": null,
+     "context": "контрразведчикас"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "word": "контрреволюционерал",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 8728,
+     "field": "forms[5]",
+     "entry": "контрреволюционер",
+     "url": null,
+     "context": "контрреволюционерал"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "word": "контрреволюционералъ",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 8728,
+     "field": "forms[2]",
+     "entry": "контрреволюционер",
+     "url": null,
+     "context": "контрреволюционералъ"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "word": "контрреволюционералъул",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 8728,
+     "field": "forms[4]",
+     "entry": "контрреволюционер",
+     "url": null,
+     "context": "контрреволюционералъул"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "word": "контрреволюционерас",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 8728,
+     "field": "forms[1]",
+     "entry": "контрреволюционер",
+     "url": null,
+     "context": "контрреволюционерас"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "word": "контрреволюционерасул",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 8728,
+     "field": "forms[3]",
+     "entry": "контрреволюционер",
+     "url": null,
+     "context": "контрреволюционерасул"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "word": "контрреволюциялъ",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 8729,
+     "field": "forms[1]",
+     "entry": "контрреволюция",
+     "url": null,
+     "context": "контрреволюциялъ"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "word": "культтоварал",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/ru-av.jsonl",
+     "line": 13530,
+     "field": "senses[0].text",
+     "entry": "культтовары",
+     "url": null,
+     "context": "культтоварал"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "word": "кусственнияб",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 2097,
+     "field": "text",
+     "entry": "Кутум кин гӏемерлъизабилеб?",
+     "url": "https://hakikat.info/?nationals=18010-kutum-kin-giemerl-izabileb",
+     "context": "н. Ахираб 10-15 соналда жаниб абуни ис- кусственнияб куцалда гӏезабизе лъугьиналъ кутумалъул"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "word": "къассдги",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 11628,
+     "field": "av",
+     "entry": "Пословицы: Чабхъадул",
+     "url": null,
+     "context": "родай рухӏ ххвассар гьабизеян хӏалтӏизе къассдги гьабун буго. ГӀакъилай чӏчӏужуялълъ гье"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "word": "къкквей",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-telegram-articles.jsonl",
+     "line": 962,
+     "field": "text",
+     "entry": "♻️ СПИСОК СЛОВ, ТЕСНО СВЯЗАННЫХ С ПРИРОДОЙ:",
+     "url": "https://t.me/avar_language/3910",
+     "context": "– бакъба'кки  🔹 Солнечное затмение – ба'къкквей 🔹 Лунное затмение – мо'цӏкквей 🔹 Смена "
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "word": "кьинссрида",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 9089,
+     "field": "av",
+     "entry": "Пословицы: Б",
+     "url": null,
+     "context": "Бадиб щодегӏан кьинссрида щойго лълъикӏ."
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "word": "кьонссрода",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 9088,
+     "field": "av",
+     "entry": "Пословицы: Б",
+     "url": null,
+     "context": "Бадиб щвезегӏан кьонссрода щвейго лълъикӏ."
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "word": "кӏалккве",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 10034,
+     "field": "forms[4]",
+     "entry": "кӏалкквезе",
+     "url": null,
+     "context": "кӏалккве"
+    },
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 10035,
+     "field": "stem",
+     "entry": "кӏалкквей",
+     "url": null,
+     "context": "кӏалккве"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "word": "кӏалкквела",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 10034,
+     "field": "forms[2]",
+     "entry": "кӏалкквезе",
+     "url": null,
+     "context": "кӏалкквела"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "word": "кӏалкквеялда",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 2165,
+     "field": "text",
+     "entry": "Исламалда бищунго кӏвар бугеб байрам",
+     "url": "https://hakikat.info/?nationals=18785-islamalda-bishchungo-kivar-bugeb-bajram",
+     "context": "рагас Гӏарафа къоялъ ккураб кӏал азарго кӏалкквеялда бащадаб бугин абулеб?» (Байгьакъи, Таба"
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "word": "кӏалкквеялъ",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 10035,
+     "field": "forms[1]",
+     "entry": "кӏалкквей",
+     "url": null,
+     "context": "кӏалкквеялъ"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "word": "кӏолароаан",
+   "occurrences": 1,
+   "rules": [
+    "vowels3"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 236,
+     "field": "text",
+     "entry": "Магӏарулал гӏодоблъиялда",
+     "url": "https://hakikat.info/?nationals=1868-magiarulal-giodobl-iyalda",
+     "context": ") гӏемер захӏматабги. Доб мехалъ нижеда кӏолароаан ракь-хур хӏалтӏизабизе, нижеда тӏасан б"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "word": "леее",
+   "occurrences": 1,
+   "rules": [
+    "triple"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": true,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 2324,
+     "field": "text",
+     "entry": "«Дир миллатцоял, кье нужеего суал, нуж магӏарулал ругищ?»",
+     "url": "https://hakikat.info/?nationals=20847-dir-millattsoyal-ke-nuzheego-sual-nuzh-magiarulal-rugishch",
+     "context": "ьечӏо цеве вахъун щолеб гъурщил гурони. Леее, йооо, кочӏохъаби, сценаялде вахъиналде"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "word": "лкквезе",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-telegram-articles.jsonl",
+     "line": 982,
+     "field": "text",
+     "entry": "♻️ Глаголы чувственного восприятия",
+     "url": "https://t.me/avar_language/3990",
+     "context": " – све'рухъе балагьизе  🔸наблюдать – ха'лкквезе  🔸взглянуть – бер ре'хизе  🔸пробежать г"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "word": "лъаларооан",
+   "occurrences": 1,
+   "rules": [
+    "vowels3"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 1460,
+     "field": "text",
+     "entry": "Их рогьунеб гӏужалда",
+     "url": "https://hakikat.info/?nationals=11175-ikh-roguneb-giuzhalda",
+     "context": "да, рикӏкӏунел рукӏарал жалги. Магӏнаги лъаларооан, лъачӏониги, рохунги рукӏунаан: — Ясал "
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "word": "маххссараялда",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 12992,
+     "field": "av",
+     "entry": "Пословицы: Гь",
+     "url": null,
+     "context": "б рагӏуцца махх-чаранги биунеб, гьуинаб маххссараялда хваралги релъулел."
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "word": "маххссараялде",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 6694,
+     "field": "av",
+     "entry": "Пословицы: Давла",
+     "url": null,
+     "context": "ӏасса унгеги!» – ян ахӏанила гьасс. Дур маххссараялде регӏунищин жал ругеланги абун, вухханил"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "word": "маххссараялълъ",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 6106,
+     "field": "av",
+     "entry": "Пословицы: Магарул",
+     "url": null,
+     "context": "ХӀалтӏуда маххссара лъалареб, маххссараялълъ квен кьолареб."
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "word": "маххссароялълъ",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 3776,
+     "field": "av",
+     "entry": "Пословицы: Маарул",
+     "url": null,
+     "context": "ХӀалтӏола маххссаро гьаняреб, маххссароялълъ квен кьенареб."
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "word": "маххссароялълъе",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 6701,
+     "field": "av",
+     "entry": "Пословицы: Давла",
+     "url": null,
+     "context": " асса онгиги!» – ян ахӏанила гьасс. Дур маххссароялълъе рогӏонщийин жал ругеланги абун, вуххани"
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "word": "мацӏцӏххалат",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 11109,
+     "field": "av",
+     "entry": "Пословицы: Ма",
+     "url": null,
+     "context": "Мацӏцӏххалат, гӏакълукъокъ."
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "word": "меххтчӏого",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 2616,
+     "field": "av",
+     "entry": "Пословицы: Маарул",
+     "url": null,
+     "context": "Гьекъечӏого меххтарав, меххтчӏого вигьинев."
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "word": "меххтчӏони",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 3558,
+     "field": "av",
+     "entry": "Пословицы: Маарул",
+     "url": null,
+     "context": "Рукъалълъул кӏудав меххтчӏони, бахӏарал бетиняро."
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "word": "моцӏкквеялъ",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 12116,
+     "field": "forms[1]",
+     "entry": "моцӏкквей",
+     "url": null,
+     "context": "моцӏкквеялъ"
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "word": "моцӏкквеялъул",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 12116,
+     "field": "forms[2]",
+     "entry": "моцӏкквей",
+     "url": null,
+     "context": "моцӏкквеялъул"
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "word": "мульттерапия",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 2438,
+     "field": "text",
+     "entry": "Лъималаз бахъараб мультфильм",
+     "url": "https://hakikat.info/?nationals=limalaz-baharab-multfilm",
+     "context": "е ругьун гьарулеб арт-студия рагьана ва мульттерапия гӏуцӏана централда», — ян абуна А. Шамс"
+    }
+   ]
+  },
+  {
+   "id": 106,
+   "word": "назукккараб",
+   "occurrences": 1,
+   "rules": [
+    "triple"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/ru-av.jsonl",
+     "line": 19214,
+     "field": "senses[0].text",
+     "entry": "овал",
+     "url": null,
+     "context": "хоноккараб, назукккараб гургинлъи"
+    }
+   ]
+  },
+  {
+   "id": 107,
+   "word": "нолӏссиялда",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 8661,
+     "field": "av",
+     "entry": "Пословицы: На",
+     "url": null,
+     "context": "Нолӏссиялда саву ккарав, сонссиялде гӏазу барав."
+    }
+   ]
+  },
+  {
+   "id": 108,
+   "word": "парччдул",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 13364,
+     "field": "forms[3]",
+     "entry": "парччо",
+     "url": null,
+     "context": "парччдул"
+    }
+   ]
+  },
+  {
+   "id": 109,
+   "word": "поаульная",
+   "occurrences": 1,
+   "rules": [
+    "vowels3"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-telegram-articles.jsonl",
+     "line": 976,
+     "field": "text",
+     "entry": "Традиционное питание аварцев основывалось на продуктах зем­леделия – мука, зерно и крупы…",
+     "url": "https://t.me/avar_language/3967",
+     "context": "арактере по­требления блюд существовала поаульная разница: одни на ужин чаще готовили хин"
+    }
+   ]
+  },
+  {
+   "id": 110,
+   "word": "пурччбузда",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-telegram-articles.jsonl",
+     "line": 478,
+     "field": "text",
+     "entry": "Морфология. Предметияб цӏар.",
+     "url": "https://t.me/avar_language/2077",
+     "context": "рхности предмета 🔸парччиялда, порччода 🔹пурччбузда 🔸парччиялде, порччоде 🔹пурччбузде 🔸парч"
+    }
+   ]
+  },
+  {
+   "id": 111,
+   "word": "пурччбуздаса",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-telegram-articles.jsonl",
+     "line": 478,
+     "field": "text",
+     "entry": "Морфология. Предметияб цӏар.",
+     "url": "https://t.me/avar_language/2077",
+     "context": " 🔹пурччбузде 🔸парччиялдаса, порччодаса 🔹пурччбуздаса 🔸парччиялдасан, порччодасан 🔹пурччбузда"
+    }
+   ]
+  },
+  {
+   "id": 112,
+   "word": "пурччбуздасан",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-telegram-articles.jsonl",
+     "line": 478,
+     "field": "text",
+     "entry": "Морфология. Предметияб цӏар.",
+     "url": "https://t.me/avar_language/2077",
+     "context": "рччбуздаса 🔸парччиялдасан, порччодасан 🔹пурччбуздасан  Около/у предмета 🔸парччиялъухъ, порччо"
+    }
+   ]
+  },
+  {
+   "id": 113,
+   "word": "пурччбузде",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-telegram-articles.jsonl",
+     "line": 478,
+     "field": "text",
+     "entry": "Морфология. Предметияб цӏар.",
+     "url": "https://t.me/avar_language/2077",
+     "context": "чода 🔹пурччбузда 🔸парччиялде, порччоде 🔹пурччбузде 🔸парччиялдаса, порччодаса 🔹пурччбуздаса"
+    }
+   ]
+  },
+  {
+   "id": 114,
+   "word": "пурччбузе",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-telegram-articles.jsonl",
+     "line": 478,
+     "field": "text",
+     "entry": "Морфология. Предметияб цӏар.",
+     "url": "https://t.me/avar_language/2077",
+     "context": "рччол 🔹пурччбузул 🔸парччиялъе, порччое 🔹пурччбузе  Бакӏалъул падежал Местные (пространств"
+    }
+   ]
+  },
+  {
+   "id": 115,
+   "word": "пурччбузукь",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-telegram-articles.jsonl",
+     "line": 478,
+     "field": "text",
+     "entry": "Морфология. Предметияб цӏар.",
+     "url": "https://t.me/avar_language/2077",
+     "context": " Под предметом 🔸парччиялъукь, порччокь 🔹пурччбузукь 🔸парччиялъукье, порччокье 🔹пурччбузукье"
+    }
+   ]
+  },
+  {
+   "id": 116,
+   "word": "пурччбузукьа",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-telegram-articles.jsonl",
+     "line": 478,
+     "field": "text",
+     "entry": "Морфология. Предметияб цӏар.",
+     "url": "https://t.me/avar_language/2077",
+     "context": "пурччбузукье 🔸парччиялъукьа, порччокьа 🔹пурччбузукьа 🔸парччиялъукьан, порччокьан 🔹пурччбузук"
+    }
+   ]
+  },
+  {
+   "id": 117,
+   "word": "пурччбузукьан",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-telegram-articles.jsonl",
+     "line": 478,
+     "field": "text",
+     "entry": "Морфология. Предметияб цӏар.",
+     "url": "https://t.me/avar_language/2077",
+     "context": "рччбузукьа 🔸парччиялъукьан, порччокьан 🔹пурччбузукьан  Внутри полого предмета 🔸парччиялъуб, п"
+    }
+   ]
+  },
+  {
+   "id": 118,
+   "word": "пурччбузукье",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-telegram-articles.jsonl",
+     "line": 478,
+     "field": "text",
+     "entry": "Морфология. Предметияб цӏар.",
+     "url": "https://t.me/avar_language/2077",
+     "context": "🔹пурччбузукь 🔸парччиялъукье, порччокье 🔹пурччбузукье 🔸парччиялъукьа, порччокьа 🔹пурччбузукьа"
+    }
+   ]
+  },
+  {
+   "id": 119,
+   "word": "пурччбузулъ",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-telegram-articles.jsonl",
+     "line": 478,
+     "field": "text",
+     "entry": "Морфология. Предметияб цӏар.",
+     "url": "https://t.me/avar_language/2077",
+     "context": "чохъан 🔹пурччбузухъан  В предмете 🔸—   🔹пурччбузулъ  🔸—   🔹пурччбузулъе 🔸—   🔹пурччбузулъа "
+    }
+   ]
+  },
+  {
+   "id": 120,
+   "word": "пурччбузулъа",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-telegram-articles.jsonl",
+     "line": 478,
+     "field": "text",
+     "entry": "Морфология. Предметияб цӏар.",
+     "url": "https://t.me/avar_language/2077",
+     "context": " 🔹пурччбузулъ  🔸—   🔹пурччбузулъе 🔸—   🔹пурччбузулъа 🔸—   🔹пурччбузулъан  Под предметом 🔸пар"
+    }
+   ]
+  },
+  {
+   "id": 121,
+   "word": "пурччбузулъан",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-telegram-articles.jsonl",
+     "line": 478,
+     "field": "text",
+     "entry": "Морфология. Предметияб цӏар.",
+     "url": "https://t.me/avar_language/2077",
+     "context": " 🔹пурччбузулъе 🔸—   🔹пурччбузулъа 🔸—   🔹пурччбузулъан  Под предметом 🔸парччиялъукь, порччокь "
+    }
+   ]
+  },
+  {
+   "id": 122,
+   "word": "пурччбузулъе",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-telegram-articles.jsonl",
+     "line": 478,
+     "field": "text",
+     "entry": "Морфология. Предметияб цӏар.",
+     "url": "https://t.me/avar_language/2077",
+     "context": "ан  В предмете 🔸—   🔹пурччбузулъ  🔸—   🔹пурччбузулъе 🔸—   🔹пурччбузулъа 🔸—   🔹пурччбузулъан "
+    }
+   ]
+  },
+  {
+   "id": 123,
+   "word": "пурччбузухъ",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-telegram-articles.jsonl",
+     "line": 478,
+     "field": "text",
+     "entry": "Морфология. Предметияб цӏар.",
+     "url": "https://t.me/avar_language/2077",
+     "context": "оло/у предмета 🔸парччиялъухъ, порччохъ 🔹пурччбузухъ 🔸парччиялъухъе, порччохъе 🔹пурччбузухъе"
+    }
+   ]
+  },
+  {
+   "id": 124,
+   "word": "пурччбузухъа",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-telegram-articles.jsonl",
+     "line": 478,
+     "field": "text",
+     "entry": "Морфология. Предметияб цӏар.",
+     "url": "https://t.me/avar_language/2077",
+     "context": "пурччбузухъе 🔸парччиялъухъа, порччохъа 🔹пурччбузухъа 🔸парччиялъухъан, порччохъан 🔹пурччбузух"
+    }
+   ]
+  },
+  {
+   "id": 125,
+   "word": "пурччбузухъан",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-telegram-articles.jsonl",
+     "line": 478,
+     "field": "text",
+     "entry": "Морфология. Предметияб цӏар.",
+     "url": "https://t.me/avar_language/2077",
+     "context": "рччбузухъа 🔸парччиялъухъан, порччохъан 🔹пурччбузухъан  В предмете 🔸—   🔹пурччбузулъ  🔸—   🔹пу"
+    }
+   ]
+  },
+  {
+   "id": 126,
+   "word": "пурччбузухъе",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-telegram-articles.jsonl",
+     "line": 478,
+     "field": "text",
+     "entry": "Морфология. Предметияб цӏар.",
+     "url": "https://t.me/avar_language/2077",
+     "context": "🔹пурччбузухъ 🔸парччиялъухъе, порччохъе 🔹пурччбузухъе 🔸парччиялъухъа, порччохъа 🔹пурччбузухъа"
+    }
+   ]
+  },
+  {
+   "id": 127,
+   "word": "ракккани",
+   "occurrences": 1,
+   "rules": [
+    "triple"
+   ],
+   "suggested_correction": "раккани",
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 652,
+     "field": "text",
+     "entry": "Магӏарулал годекӏанир",
+     "url": "https://hakikat.info/?nationals=6453-magiarulal-godekianir",
+     "context": "ловарь, рагьун буго цӏияб сайт. Гьенире ракккани, нужеда лъазе руго магӏарул мацӏалъул б"
+    }
+   ]
+  },
+  {
+   "id": 128,
+   "word": "расствора",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-telegram-monolingual.jsonl",
+     "line": 74,
+     "field": "text",
+     "entry": "МУГӀРУЗУЛ ЗАКОН",
+     "url": "https://t.me/avar_language/967",
+     "context": ".; ракь цӏалкӏизе просеивать глину (для расствора); сали цӏалкӏизе просеивать песок; ххан"
+    }
+   ]
+  },
+  {
+   "id": 129,
+   "word": "раххссал",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 7492,
+     "field": "av",
+     "entry": "Пословицы: Рагъ",
+     "url": null,
+     "context": " Руччабазги риччан руго рагӏул ххалатал раххссал."
+    }
+   ]
+  },
+  {
+   "id": 130,
+   "word": "раххссидаги",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 347,
+     "field": "av",
+     "entry": "Пословицы: Габа",
+     "url": null,
+     "context": ") Азбаралълъуре лӏугьиндал, гьой гӏадин раххссидаги бан, хӏапулей йигила чӏчӏужугӏадан. Бет"
+    }
+   ]
+  },
+  {
+   "id": 131,
+   "word": "раххссицца",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 733,
+     "field": "av",
+     "entry": "Пословицы: Габа",
+     "url": null,
+     "context": "Раххссицца хӏулизабун бугилан абунила гьойцца."
+    }
+   ]
+  },
+  {
+   "id": 132,
+   "word": "рахъкквейгиян",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 2536,
+     "field": "text",
+     "entry": "Цӏалараб гӏоларо, цӏалкӏизеги ккола",
+     "url": "https://hakikat.info/?nationals=czialarab-giolaro-czialkiizegi-kkola",
+     "context": "е хӏаракат бахъинги, сундулъго гьез дир рахъкквейгиян. Зулмуги гьабун, юристал, экономистал в"
+    }
+   ]
+  },
+  {
+   "id": 133,
+   "word": "рахъкквейлъун",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 431,
+     "field": "text",
+     "entry": "Миллаталъул тӏалабалда",
+     "url": "https://hakikat.info/?nationals=3825-millatal-ul-tialabalda",
+     "context": "ял экспедициял. Дагъистаналъул мацӏазул рахъкквейлъун букӏина гӏелмиял дандеруссинал тӏоритӏи"
+    }
+   ]
+  },
+  {
+   "id": 134,
+   "word": "рахъкквелароан",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 486,
+     "field": "text",
+     "entry": "Метер магӏарул мацӏ…",
+     "url": "https://hakikat.info/?nationals=4425-meter-magiarul-matsi",
+     "context": "урги рахъинароан учительзабиги, гьелъул рахъкквелароан гӏалимзабазги миллаталъул къадруял ваки"
+    }
+   ]
+  },
+  {
+   "id": 135,
+   "word": "рахъкквечӏеблъиги",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 237,
+     "field": "text",
+     "entry": "Миллаталъул хазина",
+     "url": "https://hakikat.info/?nationals=1869-millatal-ul-khazina",
+     "context": "Халкъияб Собраниялъул депутатаз гьелъул рахъкквечӏеблъиги лъала. Гьел гьелда данде рукӏинги лъала"
+    }
+   ]
+  },
+  {
+   "id": 136,
+   "word": "рахъкквечӏила",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 840,
+     "field": "text",
+     "entry": "Сахаватав тохтур – анкьил бахӏарчи",
+     "url": "https://hakikat.info/?nationals=7091-sakhavatav-tokhtur-ankil-bakhiarchi",
+     "context": "анила, амма студентаз жиндир къасдалъул рахъкквечӏила, преподавателасги, велъулаго, абунила, "
+    }
+   ]
+  },
+  {
+   "id": 137,
+   "word": "рахъкквечӏого",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 1632,
+     "field": "text",
+     "entry": "«Гьаб борхалъиялде дун халкъалъ вахинавуна»",
+     "url": "https://hakikat.info/?nationals=13217-gab-borkhal-iyalde-dun-khalk-al-vakhinavuna",
+     "context": " миллаталъул рахъкквезе кколеб бакӏалда рахъкквечӏого течӏо. Нижер эменги гьевго чи вукӏун ву"
+    }
+   ]
+  },
+  {
+   "id": 138,
+   "word": "рахъкквеялдалъун",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 657,
+     "field": "text",
+     "entry": "Хасавюрталда: цоял рохула хиса-басияздаса, цогидаз хӏаракат бахъула гьел рихьунгутӏизе",
+     "url": "https://hakikat.info/?nationals=6506-khasavyurtalda-tsoyal-rokhula-khisa-basiyazdasa-tsogidaz-khiarakat-bakh-ula-gel-rikhungutiize",
+     "context": "Республикаялъул бетӏерасул финансазулаб рахъкквеялдалъун хӏадур гьарулел руго проекталъулалгун с"
+    }
+   ]
+  },
+  {
+   "id": 139,
+   "word": "рахъкквеялъги",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 2493,
+     "field": "text",
+     "entry": "Херлъиялъе мукӏурлъичӏев магӏарулав",
+     "url": "https://hakikat.info/?nationals=herliyale-mukiurlichiev-magiarulav",
+     "context": "лел рукӏарал спортсменал-бусурбабаз дир рахъкквеялъги. Щибаб бутӏаялда дир бергьенлъиялъе «Ал"
+    }
+   ]
+  },
+  {
+   "id": 140,
+   "word": "рахъкквеялъулги",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 431,
+     "field": "text",
+     "entry": "Миллаталъул тӏалабалда",
+     "url": "https://hakikat.info/?nationals=3825-millatal-ul-tialabalda",
+     "context": "а-басиял гьариялъулги, рахьдал мацӏазул рахъкквеялъулги, гьел цӏуниялъулгун церетӏезариялъул му"
+    }
+   ]
+  },
+  {
+   "id": 141,
+   "word": "рахъкквеян",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 420,
+     "field": "text",
+     "entry": "Газалъул балагь",
+     "url": "https://hakikat.info/?nationals=3737-gazal-ul-balag",
+     "context": "елляциялъул (данде хъвараб гӏарзаялъул) рахъкквеян абун. Гьелдаса хадуб ЧРялъул нухмалъиял"
+    }
+   ]
+  },
+  {
+   "id": 142,
+   "word": "рахӏимукулллагь",
+   "occurrences": 1,
+   "rules": [
+    "triple"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 1968,
+     "field": "text",
+     "entry": "Шаргӏалъул наибзаби гьаб дуниял тун индал…",
+     "url": "https://hakikat.info/?nationals=16758-shargial-ul-naibzabi-gab-duniyal-tun-indal",
+     "context": " ахиралде щвезегӏан Гьединав чи вукӏана рахӏимукулллагь Гӏабдулгъапурил Мухӏамадхӏажи. Гьесул д"
+    }
+   ]
+  },
+  {
+   "id": 143,
+   "word": "рдукькквел",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-telegram-articles.jsonl",
+     "line": 966,
+     "field": "text",
+     "entry": "♻️ СЛОВА, СВЯЗАННЫЕ С ДОМОМ И ЖИЛИЩЕМ:",
+     "url": "https://t.me/avar_language/3916",
+     "context": " 🔸Порог – ра'гьумахӏу  🔸Подоконник – го'рдукькквел  🔸Окно – го'рду (го'рдуялъ, го'рдал) 🔸С"
+    }
+   ]
+  },
+  {
+   "id": 144,
+   "word": "рдукькквелал",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-telegram-articles.jsonl",
+     "line": 968,
+     "field": "text",
+     "entry": "♻️ Гара-чӏвари. Диалог.",
+     "url": "https://t.me/avar_language/3919",
+     "context": "ревянный пол чистый и блестящий.   — Го'рдукькквелал руго гӏе'бал, рии'дал гье'зда тӏад кӏу'"
+    }
+   ]
+  },
+  {
+   "id": 145,
+   "word": "рекерункквей",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/ru-av.jsonl",
+     "line": 27647,
+     "field": "senses[0].text",
+     "entry": "пятнашки",
+     "url": null,
+     "context": "рекерункквей"
+    }
+   ]
+  },
+  {
+   "id": 146,
+   "word": "реххссей",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 11976,
+     "field": "av",
+     "entry": "Пословицы: В",
+     "url": null,
+     "context": "– хъизан гьечӏев чи, вас гьечӏев эмен – реххссей гьечӏев чи."
+    }
+   ]
+  },
+  {
+   "id": 147,
+   "word": "реххссенареб",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 11898,
+     "field": "av",
+     "entry": "Пословицы: В",
+     "url": null,
+     "context": "саз кочІолълъ ахІиняреб, ясаз магІилълъ реххссенареб."
+    }
+   ]
+  },
+  {
+   "id": 148,
+   "word": "реххссенарел",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 1975,
+     "field": "av",
+     "entry": "Пословицы: А",
+     "url": null,
+     "context": "Анцӏилӏ реххссенарел, нусилълъ ратинярел."
+    }
+   ]
+  },
+  {
+   "id": 149,
+   "word": "реххссенеб",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 1862,
+     "field": "av",
+     "entry": "Пословицы: А",
+     "url": null,
+     "context": "Аллагь реххссенеб – кӏал, хӏарамаб боцӏцӏи цӏуххунеб – ра"
+    }
+   ]
+  },
+  {
+   "id": 150,
+   "word": "реххссенярессдаги",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 1860,
+     "field": "av",
+     "entry": "Пословицы: А",
+     "url": null,
+     "context": "Аллагь реххссенярессдаги хӏварав чияссдаги гьоркьоб балали гьечӏ"
+    }
+   ]
+  },
+  {
+   "id": 151,
+   "word": "реххссола",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 7418,
+     "field": "av",
+     "entry": "Пословицы: Рагъ",
+     "url": null,
+     "context": "Рагӏиялълъ гӏадан лъала, гӏамал бихьун реххссола."
+    }
+   ]
+  },
+  {
+   "id": 152,
+   "word": "реххссолареб",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 11897,
+     "field": "av",
+     "entry": "Пословицы: В",
+     "url": null,
+     "context": "Васаз кочІолӏ ахІулареб, ясаз магІилӏ реххссолареб."
+    }
+   ]
+  },
+  {
+   "id": 153,
+   "word": "реххссоларел",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 1974,
+     "field": "av",
+     "entry": "Пословицы: А",
+     "url": null,
+     "context": "Анцӏилӏ реххссоларел, нусилӏ ратуларел."
+    }
+   ]
+  },
+  {
+   "id": 154,
+   "word": "реххссоларессдаги",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 1859,
+     "field": "av",
+     "entry": "Пословицы: А",
+     "url": null,
+     "context": "Аллагь реххссоларессдаги хварав чияссдаги гьоркьоб батӏалъи гьеч"
+    }
+   ]
+  },
+  {
+   "id": 155,
+   "word": "реххссолеб",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 1861,
+     "field": "av",
+     "entry": "Пословицы: А",
+     "url": null,
+     "context": "Аллагь реххссолеб – кӏал, хӏарамаб боцӏцӏи цӏеххолеб – ра"
+    }
+   ]
+  },
+  {
+   "id": 156,
+   "word": "рииих",
+   "occurrences": 1,
+   "rules": [
+    "triple"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": true,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 1489,
+     "field": "text",
+     "entry": "Рии-их битӏаги, хур цӏун бачӏаги",
+     "url": "https://hakikat.info/?nationals=11488-rii-ikh-bitiagi-khur-tsiun-bachiagi",
+     "context": " балеб гьа, тирилъиялъе гьезул къецал, «рииих битӏайги, хур цӏун бачӏаги» абун ахӏула"
+    }
+   ]
+  },
+  {
+   "id": 157,
+   "word": "руххссуй",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 11977,
+     "field": "av",
+     "entry": "Пословицы: В",
+     "url": null,
+     "context": "– ххизан гьечӏев чи, вас гьечӏев эмен – руххссуй гьечӏев чи."
+    }
+   ]
+  },
+  {
+   "id": 158,
+   "word": "рухӏкквеялъе",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 1615,
+     "field": "text",
+     "entry": "Къарахъгун Кьесерухъ лъалхъараб заман",
+     "url": "https://hakikat.info/?nationals=13082-k-arakh-gun-keserukh-l-alkh-arab-zaman",
+     "context": "об гӏадин гьабураб гьеб рокъове жаниве. Рухӏкквеялъе тӏагӏамги кванан, цо-цо каки чури цӏигь"
+    }
+   ]
+  },
+  {
+   "id": 159,
+   "word": "ручччабиги",
+   "occurrences": 1,
+   "rules": [
+    "triple"
+   ],
+   "suggested_correction": "руччабиги",
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-telegram-monolingual.jsonl",
+     "line": 366,
+     "field": "text",
+     "entry": "Цинги, Сидратул Мунтагьаялде щварабго, Жабраил малаикас, тӏокӏалъ тӏаде ине жиндие изну гьечӏилан,…",
+     "url": "https://t.me/avar_language/4033",
+     "context": "ъимал жидерго россабахъе рачун рачӏарал ручччабиги рихьана.  Гьебго сордоялъ нилъер Авараг"
+    }
+   ]
+  },
+  {
+   "id": 160,
+   "word": "сверункквела",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 15758,
+     "field": "forms[2]",
+     "entry": "сверункквезе",
+     "url": null,
+     "context": "сверункквела"
+    }
+   ]
+  },
+  {
+   "id": 161,
+   "word": "сверункквеялъ",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 15759,
+     "field": "forms[1]",
+     "entry": "сверункквей",
+     "url": null,
+     "context": "сверункквеялъ"
+    }
+   ]
+  },
+  {
+   "id": 162,
+   "word": "сллваря",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-telegram-articles.jsonl",
+     "line": 247,
+     "field": "text",
+     "entry": "♻️ Рагӏаби:",
+     "url": "https://t.me/avar_language/1149",
+     "context": "ни, где на полке расставлена посуда (из сллваря Саидова М.))  цо гьекъарав кӏалалъ ккол"
+    }
+   ]
+  },
+  {
+   "id": 163,
+   "word": "трансстроялъ",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 1802,
+     "field": "text",
+     "entry": "Ак-Гёлалде лъим бачӏана",
+     "url": "https://hakikat.info/?nationals=15281-ak-gjolalde-l-im-bachiana",
+     "context": " чӏобого чӏезабуна «Талгиспецстроялъ», «Трансстроялъ», проектниял ва инженериялгун геодезиял"
+    }
+   ]
+  },
+  {
+   "id": 164,
+   "word": "тӏагъдикькквелал",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 17184,
+     "field": "forms[3]",
+     "entry": "тӏагъдикькквел",
+     "url": null,
+     "context": "тӏагъдикькквелал"
+    }
+   ]
+  },
+  {
+   "id": 165,
+   "word": "тӏагъдикькквелалъ",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 17184,
+     "field": "forms[1]",
+     "entry": "тӏагъдикькквел",
+     "url": null,
+     "context": "тӏагъдикькквелалъ"
+    }
+   ]
+  },
+  {
+   "id": 166,
+   "word": "тӏагъдикькквелалъул",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 17184,
+     "field": "forms[2]",
+     "entry": "тӏагъдикькквел",
+     "url": null,
+     "context": "тӏагъдикькквелалъул"
+    }
+   ]
+  },
+  {
+   "id": 167,
+   "word": "тӏадккве",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 17318,
+     "field": "forms[4]",
+     "entry": "тӏадкквезе",
+     "url": null,
+     "context": "тӏадккве"
+    },
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 17319,
+     "field": "stem",
+     "entry": "тӏадкквей",
+     "url": null,
+     "context": "тӏадккве"
+    }
+   ]
+  },
+  {
+   "id": 168,
+   "word": "тӏадкквела",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 17318,
+     "field": "forms[2]",
+     "entry": "тӏадкквезе",
+     "url": null,
+     "context": "тӏадкквела"
+    }
+   ]
+  },
+  {
+   "id": 169,
+   "word": "тӏадкквеялъ",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 17319,
+     "field": "forms[1]",
+     "entry": "тӏадкквей",
+     "url": null,
+     "context": "тӏадкквеялъ"
+    }
+   ]
+  },
+  {
+   "id": 170,
+   "word": "тӏадкквеялъул",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 17319,
+     "field": "forms[2]",
+     "entry": "тӏадкквей",
+     "url": null,
+     "context": "тӏадкквеялъул"
+    }
+   ]
+  },
+  {
+   "id": 171,
+   "word": "тӏинакькквелалъ",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 17652,
+     "field": "forms[1]",
+     "entry": "тӏинакькквел",
+     "url": null,
+     "context": "тӏинакькквелалъ"
+    }
+   ]
+  },
+  {
+   "id": 172,
+   "word": "тӏинакькквелалъул",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 17652,
+     "field": "forms[2]",
+     "entry": "тӏинакькквел",
+     "url": null,
+     "context": "тӏинакькквелалъул"
+    }
+   ]
+  },
+  {
+   "id": 173,
+   "word": "унароаан",
+   "occurrences": 1,
+   "rules": [
+    "vowels3"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 2361,
+     "field": "text",
+     "entry": "Чӏван хвейги гӏид буго гӏолохъабазе, гӏалам бахилаб цӏар нахъе бугони…",
+     "url": "https://hakikat.info/?nationals=22572-chivan-khvejgi-giid-bugo-giolokh-abaze-gialam-bakhilab-tsiar-nakh-e-bugoni",
+     "context": "бан гурони, Мухӏамад жиндирго хӏалтӏуде унароаан. Гӏагараб росулъе вачӏанщинахъе гьев, р"
+    }
+   ]
+  },
+  {
+   "id": 174,
+   "word": "хайппроектал",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 2250,
+     "field": "text",
+     "entry": "«Пирогалъул» бищунго татуяб бутӏа",
+     "url": "https://hakikat.info/?nationals=19933-pirogal-ul-bishchungo-tatuyab-butia",
+     "context": "ӏун финансазулаб пирамида. Гьел рукӏана хайппроектал хӏисабалда гӏицӏго Telegram-алда хӏалтӏ"
+    }
+   ]
+  },
+  {
+   "id": 175,
+   "word": "халкквезабе",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 18479,
+     "field": "forms[4]",
+     "entry": "халкквезабизе",
+     "url": null,
+     "context": "халкквезабе"
+    }
+   ]
+  },
+  {
+   "id": 176,
+   "word": "халкквезабила",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 18479,
+     "field": "forms[2]",
+     "entry": "халкквезабизе",
+     "url": null,
+     "context": "халкквезабила"
+    }
+   ]
+  },
+  {
+   "id": 177,
+   "word": "халкквезабула",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 18479,
+     "field": "forms[1]",
+     "entry": "халкквезабизе",
+     "url": null,
+     "context": "халкквезабула"
+    }
+   ]
+  },
+  {
+   "id": 178,
+   "word": "халкквезабуна",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 18479,
+     "field": "forms[3]",
+     "entry": "халкквезабизе",
+     "url": null,
+     "context": "халкквезабуна"
+    }
+   ]
+  },
+  {
+   "id": 179,
+   "word": "халкквезелъун",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 709,
+     "field": "text",
+     "entry": "Аралъе нух битӏаги, бачӏунелъе къо битӏаги",
+     "url": "https://hakikat.info/?nationals=6816-aral-e-nukh-bitiagi-bachiunel-e-k-o-bitiagi",
+     "context": "проектал гӏумруялде рахъинариялда хадуб халкквезелъун щибаб анкьалда республикаялъул нухмалъи"
+    }
+   ]
+  },
+  {
+   "id": 180,
+   "word": "халкквела",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 18480,
+     "field": "forms[2]",
+     "entry": "халкквезе",
+     "url": null,
+     "context": "халкквела"
+    }
+   ]
+  },
+  {
+   "id": 181,
+   "word": "халкквечӏого",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 152,
+     "field": "text",
+     "entry": "Нухазул магӏишат",
+     "url": "https://hakikat.info/?nationals=961-nukhazul-magiishat",
+     "context": "алъул ургъел гьабичӏого, кколе-толелъул халкквечӏого ниж рукӏунаро. Ахирал хиса-басиязда хур"
+    }
+   ]
+  },
+  {
+   "id": 182,
+   "word": "халкквеязул",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 2260,
+     "field": "text",
+     "entry": "Чирахъул канлъухъе",
+     "url": "https://hakikat.info/?nationals=19946-chirakh-ul-kanl-ukh-e",
+     "context": "л хьвада-чӏвадиялъулги рахъаз. Гьединал халкквеязул хӏасилалда, Хӏажимухӏамадил бажари-гьун"
+    }
+   ]
+  },
+  {
+   "id": 183,
+   "word": "халкквеяла",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 555,
+     "field": "text",
+     "entry": "Лагераздаса «сайгъат»",
+     "url": "https://hakikat.info/?nationals=5524-lagerazdasa-sajg-at",
+     "context": "ьезухъ лъикӏ халгьабизе ккола. Гьединго халкквеяла гъоркь рукӏине ккола школалде яги лъима"
+    }
+   ]
+  },
+  {
+   "id": 184,
+   "word": "халкквеялъулги",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 682,
+     "field": "text",
+     "entry": "Тишиликӏалъги бихьизабула «гӏамал»",
+     "url": "https://hakikat.info/?nationals=6721-tishilikial-gi-bikhizabula-giamal",
+     "context": "ид гьабиялъулги гьелъул чвахиялда хадуб халкквеялъулги жавабиял руго федералиял идараби. Ахира"
+    }
+   ]
+  },
+  {
+   "id": 185,
+   "word": "халкквеян",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 298,
+     "field": "text",
+     "entry": "1847 соналда Кавказалъул рагъде витӏана машгьурав гӏурус хирург Николай Иванович Пирогов",
+     "url": "https://hakikat.info/?nationals=2594-1847-sonalda-kavkazal-ul-rag-de-vitiana-mashgurav-giurus-khirurg-nikolaj-ivanovich-pirogov",
+     "context": "лда гьабиялдаги гӏусал чуриялдаги хадуб халкквеян. Магӏарухъ рагьулел рукӏана сахлъицӏуни"
+    }
+   ]
+  },
+  {
+   "id": 186,
+   "word": "ххалкквеялдассан",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 6410,
+     "field": "av",
+     "entry": "Пословицы: Авар",
+     "url": null,
+     "context": "ӏаталда кколел лӏугьа-бахъиназда ххадуб ххалкквеялдассан рижарал."
+    }
+   ]
+  },
+  {
+   "id": 187,
+   "word": "хӏалкквечӏеб",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 405,
+     "field": "text",
+     "entry": "Лъагӏалил хӏасилал",
+     "url": "https://hakikat.info/?nationals=3556-l-agialil-khiasilal",
+     "context": "Ана тарихалде иргадулаб сон Цо хӏалкквечӏеб, хӏалуцараб, гӏемер батӏи-батӏиял лъугь"
+    }
+   ]
+  },
+  {
+   "id": 188,
+   "word": "хӏарпхӏарпккун",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 1884,
+     "field": "text",
+     "entry": "«Мунго тӏаде къулараб, тӏокӏкӏараб ицц кӏочонге, умумузул хабада хурдузул сас кӏочонге»",
+     "url": "https://hakikat.info/?nationals=16116-mungo-tiade-k-ularab-tiokikiarab-itsts-kiochonge-umumuzul-khabada-khurduzul-sas-kiochonge",
+     "context": "патриотизм) абураб рагӏул магӏна, щибаб хӏарпхӏарпккун, щивасул бидулъ бессизабичӏони, гӏагара"
+    }
+   ]
+  },
+  {
+   "id": 189,
+   "word": "хӏарччдеги",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 2099,
+     "field": "av",
+     "entry": "Пословицы: А",
+     "url": null,
+     "context": "Ахӏичӏого чияр хӏарччдеги унге, бухӏилаго квенги кванаге."
+    }
+   ]
+  },
+  {
+   "id": 190,
+   "word": "хӏобокькквелал",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 20344,
+     "field": "forms[3]",
+     "entry": "хӏобокькквел",
+     "url": null,
+     "context": "хӏобокькквелал"
+    }
+   ]
+  },
+  {
+   "id": 191,
+   "word": "хӏобокькквелалъ",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 20344,
+     "field": "forms[1]",
+     "entry": "хӏобокькквел",
+     "url": null,
+     "context": "хӏобокькквелалъ"
+    }
+   ]
+  },
+  {
+   "id": 192,
+   "word": "хӏобокькквелалъул",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 20344,
+     "field": "forms[2]",
+     "entry": "хӏобокькквел",
+     "url": null,
+     "context": "хӏобокькквелалъул"
+    }
+   ]
+  },
+  {
+   "id": 193,
+   "word": "цӏалуаан",
+   "occurrences": 1,
+   "rules": [
+    "vowels3"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 2380,
+     "field": "text",
+     "entry": "«Тӏад чӏвараб къоркъол тӏамхица къотӏараб хӏетӏе сахлъуларо»",
+     "url": "https://hakikat.info/?nationals=23267-tiad-chivarab-k-ork-ol-tiamkhitsa-k-otiarab-khietie-sakhl-ularo",
+     "context": "ствияб литература гуребги, нижер рокъоб цӏалуаан психологиялъул тӏахьалги. Масала, дир п"
+    }
+   ]
+  },
+  {
+   "id": 194,
+   "word": "цӏикӏкӏкӏунисел",
+   "occurrences": 1,
+   "rules": [
+    "triple"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 28,
+     "field": "text",
+     "entry": "Тӏадагьлъи, сахлъи ва берцинлъи",
+     "url": "https://hakikat.info/?nationals=452-tiadagl-i-sakhl-i-va-bertsinl-i",
+     "context": " ратуларин чӏезабулеб буго гӏалимзабаз. Цӏикӏкӏкӏунисел витаминал ва пайдаял жал щвезе бегьула "
+    }
+   ]
+  },
+  {
+   "id": 195,
+   "word": "цӏкквей",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-telegram-articles.jsonl",
+     "line": 962,
+     "field": "text",
+     "entry": "♻️ СПИСОК СЛОВ, ТЕСНО СВЯЗАННЫХ С ПРИРОДОЙ:",
+     "url": "https://t.me/avar_language/3910",
+     "context": "ние – ба'къкквей 🔹 Лунное затмение – мо'цӏкквей 🔹 Смена времён года – лъагӏа'лил зама'н"
+    }
+   ]
+  },
+  {
+   "id": 196,
+   "word": "чӏикӏабгэсстрой",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 1295,
+     "field": "text",
+     "entry": "Алмахъ: цебе ва гьанже",
+     "url": "https://hakikat.info/?nationals=9565-almakh-tsebe-va-ganzhe",
+     "context": "ъиялъе квербакъана Айтемир Сатираевас. «ЧӏикӏабГЭСстрой» ОАОялъул генералияв директорасул замес"
+    }
+   ]
+  },
+  {
+   "id": 197,
+   "word": "чӏикӏабгэсстроялда",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 1640,
+     "field": "text",
+     "entry": "Гӏумруялъул сухъмахъазул сверабазда: Чарахъ – Замаюрт – Нечаевка",
+     "url": "https://hakikat.info/?nationals=13374-giumruyal-ul-sukh-makh-azul-sverabazda-charakh-zamayurt-nechaevka",
+     "context": "наялъул начальниклъун. 1981 соналда ана ЧӏикӏабГЭСстроялда хӏалтӏизе. – Тӏубанго батӏияб пиша –зах"
+    }
+   ]
+  },
+  {
+   "id": 198,
+   "word": "чӏчӏеялълъсса",
+   "occurrences": 1,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 2526,
+     "field": "av",
+     "entry": "Пословицы: Маарул",
+     "url": null,
+     "context": "Вокьинярев чияссда гъунив чӏчӏеялълъсса ракьул гвандиниб лълъикӏаб."
+    }
+   ]
+  },
+  {
+   "id": 199,
+   "word": "шшш",
+   "occurrences": 1,
+   "rules": [
+    "triple"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": true,
+   "locations": [
+    {
+     "file": "data/ru-av.jsonl",
+     "line": 34174,
+     "field": "senses[0].text",
+     "entry": "тсс",
+     "url": null,
+     "context": "шшш"
+    }
+   ]
+  },
+  {
+   "id": 200,
+   "word": "эзоаалда",
+   "occurrences": 1,
+   "rules": [
+    "vowels3"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 435,
+     "field": "text",
+     "entry": "Магӏарул Отелло",
+     "url": "https://hakikat.info/?nationals=3863-magiarul-otello",
+     "context": "а» гогьав Лунардо, Гильорме Фигейредол «Эзоаалда» Эзоп (лагъ), Моляровскиясул «Гӏажаибаб"
+    }
+   ]
+  },
+  {
+   "id": 201,
+   "word": "ваххчде",
+   "occurrences": 2,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 2523,
+     "field": "av",
+     "entry": "Пословицы: Маарул",
+     "url": null,
+     "context": "Вихьде гухӏлеги вахъун, ваххчде кӏкӏал балагьуги."
+    },
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 12070,
+     "field": "av",
+     "entry": "Пословицы: В",
+     "url": null,
+     "context": "Вихьде гухІлеги вахъун, ваххчде кІкІал балагьуги."
+    }
+   ]
+  },
+  {
+   "id": 202,
+   "word": "гвендккелалъул",
+   "occurrences": 2,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 586,
+     "field": "text",
+     "entry": "Рощнолъ тӏерхьун улкаги тун…",
+     "url": "https://hakikat.info/?nationals=5944-roshchnol-tierkhun-ulkagi-tun",
+     "context": "унялалдаго бищунго гъваридаб Мариинская гвендккелалъул тӏинугицин цӏун буго пластикалъул рищни"
+    },
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 3576,
+     "field": "forms[2]",
+     "entry": "гвендккел",
+     "url": null,
+     "context": "гвендккелалъул"
+    }
+   ]
+  },
+  {
+   "id": 203,
+   "word": "госстрой",
+   "occurrences": 2,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 1297,
+     "field": "text",
+     "entry": "Рижараб ракьалъул къадру цӏунизе ккола",
+     "url": "https://hakikat.info/?nationals=9567-rizharab-rakal-ul-k-adru-tsiunize-kkola",
+     "context": "ктураялъе? — Советияб улкаялда букӏана «Госстрой СССР» абураб хасаб комитет. Гьелъул ида"
+    },
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 1297,
+     "field": "text",
+     "entry": "Рижараб ракьалъул къадру цӏунизе ккола",
+     "url": "https://hakikat.info/?nationals=9567-rizharab-rakal-ul-k-adru-tsiunize-kkola",
+     "context": "бакӏ балароан. Дагъистаналдаги букӏана «Госстрой Дагестана» абураб идара. Гьениб мухӏкан"
+    }
+   ]
+  },
+  {
+   "id": 204,
+   "word": "гӏанххвара",
+   "occurrences": 2,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 4209,
+     "field": "av",
+     "entry": "Пословицы: Ж",
+     "url": null,
+     "context": "ние к пословице) ГӀемер заман иналдего, гӏанххвара мискинчияссул хуриссан дибирассул хуриб"
+    },
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 4209,
+     "field": "av",
+     "entry": "Пословицы: Ж",
+     "url": null,
+     "context": "н, речӏчӏараб ганчӏицца чӏван рехханила гӏанххвара."
+    }
+   ]
+  },
+  {
+   "id": 205,
+   "word": "гӏертӏикькквел",
+   "occurrences": 2,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 5892,
+     "field": "word",
+     "entry": "гӏертӏикькквел",
+     "url": null,
+     "context": "гӏертӏикькквел"
+    },
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 5892,
+     "field": "forms[0]",
+     "entry": "гӏертӏикькквел",
+     "url": null,
+     "context": "гӏертӏикькквел"
+    }
+   ]
+  },
+  {
+   "id": 206,
+   "word": "искусствоведаз",
+   "occurrences": 2,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 2008,
+     "field": "text",
+     "entry": "1009 соналда хъварабги Къуръан цӏунун буго",
+     "url": "https://hakikat.info/?nationals=17173-1009-sonalda-kh-varabgi-k-ur-an-tsiunun-bugo",
+     "context": "арал, тарихчагӏаз гуребги, филологаз ва искусствоведаз пайда босизе бегьулел хъвавул баянал. М"
+    },
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 2616,
+     "field": "text",
+     "entry": "Нашидазул мурад — инсанасе рухӏияб тарбия кьей",
+     "url": "https://hakikat.info/?nationals=nashidazul-murad-insanase-ruhiiyab-tarbiya-kej",
+     "context": "б бугеб, культурологиялъул гӏалимзабаз, искусствоведаз, шагӏирзабаз, философаз гьелъул хӏакъал"
+    }
+   ]
+  },
+  {
+   "id": 207,
+   "word": "искусствоведениялъул",
+   "occurrences": 2,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 1686,
+     "field": "text",
+     "entry": "Миллиял театразул байрам",
+     "url": "https://hakikat.info/?nationals=14084-milliyal-teatrazul-bajram",
+     "context": "минациял. Хӏалтӏабазе къимат кьезе буго искусствоведениялъул кандидат, эксперт Елена Покорскиялъ, Ро"
+    },
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 2566,
+     "field": "text",
+     "entry": "Машгьурав гӏалимчиги гӏадатияв инсанги",
+     "url": "https://hakikat.info/?nationals=mashgurav-gialimchigi-giadatiyav-insangi",
+     "context": "лексикографиялъул, фольклористикаялъул, искусствоведениялъул. Хӏамзатовасул гӏуцӏарухъанлъиялъул хӏа"
+    },
+    {
+     "file": "data/ru-av.jsonl",
+     "line": 11302,
+     "field": "senses[0].comment",
+     "entry": "искусствовед",
+     "url": null,
+     "context": "искусствоведениялъул специалист"
+    }
+   ]
+  },
+  {
+   "id": 208,
+   "word": "искусствоялъулаб",
+   "occurrences": 2,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 7695,
+     "field": "word",
+     "entry": "искусствоялъулаб",
+     "url": null,
+     "context": "искусствоялъулаб"
+    },
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 7695,
+     "field": "forms[0]",
+     "entry": "искусствоялъулаб",
+     "url": null,
+     "context": "искусствоялъулаб"
+    },
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 7695,
+     "field": "gender_forms[0]",
+     "entry": "искусствоялъулаб",
+     "url": null,
+     "context": "искусствоялъулаб"
+    }
+   ]
+  },
+  {
+   "id": 209,
+   "word": "искусствоялъулгун",
+   "occurrences": 2,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 468,
+     "field": "text",
+     "entry": "Искусствоялъул гӏадамал",
+     "url": "https://hakikat.info/?nationals=4219-iskusstvoyal-ul-giadamal",
+     "context": "лчагӏазда дандчӏвалел захӏмалъабазул ва искусствоялъулгун маданияталъул бечелъи цӏуниялъе гьабуле"
+    },
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 2149,
+     "field": "text",
+     "entry": "С. Меликов — Хунзахъ тӏалъиялда",
+     "url": "https://hakikat.info/?nationals=18596-s-melikov-khunzakh-tial-iyalda",
+     "context": " абурал рагӏаби. Гьединго хӏадурун буго искусствоялъулгун культураялъул, литератураялъул церехъаб"
+    }
+   ]
+  },
+  {
+   "id": 210,
+   "word": "искусствоялъулъ",
+   "occurrences": 2,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 2135,
+     "field": "text",
+     "entry": "Гьасул гьаракь рагӏидал, сверухълъи сасунаан",
+     "url": "https://hakikat.info/?nationals=18307-gasul-garak-ragiidal-sverukh-l-i-sasunaan",
+     "context": "Шагьав Нурмухӏамадовичас Дагъистаналъул искусствоялъулъ тана киданиги лъахъвазе гьечӏеб лъалкӏ."
+    },
+    {
+     "file": "data/ru-av.jsonl",
+     "line": 3374,
+     "field": "senses[2].comment",
+     "entry": "вклад",
+     "url": null,
+     "context": "гӏелмуялъулъ, искусствоялъулъ"
+    },
+    {
+     "file": "data/ru-av.jsonl",
+     "line": 30260,
+     "field": "senses[1].text",
+     "entry": "светило",
+     "url": null,
+     "context": " чи; цӏакъ кӏудияв инсан (гӏелмуялъулъ, искусствоялъулъ)"
+    }
+   ]
+  },
+  {
+   "id": 211,
+   "word": "контрразведчикасул",
+   "occurrences": 2,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 2333,
+     "field": "text",
+     "entry": "Контрразведчикасулгун накъит",
+     "url": "https://hakikat.info/?nationals=21044-kontrrazvedchikasulgun-nak-it",
+     "context": "ьлъун. Дица гьеб киналъулго хъван буго «Контрразведчикасул хъвай-хъвагӏаязда». Беручил тухум Гьеб "
+    },
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 8727,
+     "field": "forms[2]",
+     "entry": "контрразведчик",
+     "url": null,
+     "context": "контрразведчикасул"
+    }
+   ]
+  },
+  {
+   "id": 212,
+   "word": "кьунссрузда",
+   "occurrences": 2,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 3211,
+     "field": "av",
+     "entry": "Пословицы: Маарул",
+     "url": null,
+     "context": "Надала х ур бекьиняро, кьунссрузда агь буняро."
+    },
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 5565,
+     "field": "av",
+     "entry": "Пословицы: Магарул",
+     "url": null,
+     "context": "Надалда хур бекьуларо, кьунссрузда ах гьабуларо."
+    }
+   ]
+  },
+  {
+   "id": 213,
+   "word": "кьунссрул",
+   "occurrences": 2,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 12420,
+     "field": "av",
+     "entry": "Пословицы: Гь",
+     "url": null,
+     "context": "л къвакани, щвела цоги вокьулев, Гьалго кьунссрул кӏичӏани, восила лагачергес."
+    },
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 12421,
+     "field": "av",
+     "entry": "Пословицы: Гь",
+     "url": null,
+     "context": "ал къвакани, щоня цоги вокьинев, гьалго кьунссрул кӏичӏани, восла лагачергес."
+    }
+   ]
+  },
+  {
+   "id": 214,
+   "word": "маххссараялълъе",
+   "occurrences": 2,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 11075,
+     "field": "av",
+     "entry": "Пословицы: Ма",
+     "url": null,
+     "context": "Маххссараялълъе гӏологи гьересси бищунгейила."
+    },
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 12883,
+     "field": "av",
+     "entry": "Пословицы: Гь",
+     "url": null,
+     "context": "ал къажарал ургъун руго гьессие хъачӏаб маххссараялълъе. Гьев хӏажатхханаялълъуве арав меххалъл"
+    }
+   ]
+  },
+  {
+   "id": 215,
+   "word": "пурччбуз",
+   "occurrences": 2,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-telegram-articles.jsonl",
+     "line": 478,
+     "field": "text",
+     "entry": "Морфология. Предметияб цӏар.",
+     "url": "https://t.me/avar_language/2077",
+     "context": " 🔸парччи 🔹пурччби 🔸парччиялъ, порччоца 🔹пурччбуз 🔸парччиялъул, порччол 🔹пурччбузул 🔸парч"
+    },
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 14054,
+     "field": "forms[1]",
+     "entry": "пурччби",
+     "url": null,
+     "context": "пурччбуз"
+    }
+   ]
+  },
+  {
+   "id": 216,
+   "word": "пурччбузул",
+   "occurrences": 2,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-telegram-articles.jsonl",
+     "line": 478,
+     "field": "text",
+     "entry": "Морфология. Предметияб цӏар.",
+     "url": "https://t.me/avar_language/2077",
+     "context": "рччоца 🔹пурччбуз 🔸парччиялъул, порччол 🔹пурччбузул 🔸парччиялъе, порччое 🔹пурччбузе  Бакӏал"
+    },
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 14054,
+     "field": "forms[2]",
+     "entry": "пурччби",
+     "url": null,
+     "context": "пурччбузул"
+    }
+   ]
+  },
+  {
+   "id": 217,
+   "word": "раххссида",
+   "occurrences": 2,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 354,
+     "field": "av",
+     "entry": "Пословицы: Габа",
+     "url": null,
+     "context": " вана. Гьеб къоялдасса нахъе дицца гьей раххссида бана, гьелълъул бакӏалда гьой рокъобеги"
+    },
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 11088,
+     "field": "av",
+     "entry": "Пословицы: Ма",
+     "url": null,
+     "context": "Мацӏцӏ гьой гуро, гьеб раххссида чӏчӏоларо."
+    }
+   ]
+  },
+  {
+   "id": 218,
+   "word": "раххссидасса",
+   "occurrences": 2,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 347,
+     "field": "av",
+     "entry": "Пословицы: Габа",
+     "url": null,
+     "context": "ила чӏчӏужугӏадан. Бетӏергьанчиясс гьей раххссидасса йичанила. Жанире щванила. Таххида тӏад,"
+    },
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 12883,
+     "field": "av",
+     "entry": "Пословицы: Гь",
+     "url": null,
+     "context": "ьев хӏажатхханаялълъуве арав меххалълъ, раххссидасса биччан буго шагьассул азбаралълъул бищу"
+    }
+   ]
+  },
+  {
+   "id": 219,
+   "word": "рахъкквелин",
+   "occurrences": 2,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 674,
+     "field": "text",
+     "entry": "Тӏоцебесеб дандчӏвай",
+     "url": "https://hakikat.info/?nationals=6614-tiotsebeseb-dandchivaj",
+     "context": "иладай? Ракӏалде ккола, гьаб пикруялъул рахъкквелин театралъул коллективалъги, республикаял"
+    },
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 1693,
+     "field": "text",
+     "entry": "Гӏадамалги гочун, мугӏрул жалго хутӏиларедухъ…",
+     "url": "https://hakikat.info/?nationals=14100-giadamalgi-gochun-mugirul-zhalgo-khutiilaredukh",
+     "context": "гьенире рорчӏарал цогидал тохтурзабазги рахъкквелин хьул буго дир. Гьикъа-бакъи гьабуна Зул"
+    }
+   ]
+  },
+  {
+   "id": 220,
+   "word": "рахъкквеялъул",
+   "occurrences": 2,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 525,
+     "field": "text",
+     "entry": "Ахӏи бахъараб иш",
+     "url": "https://hakikat.info/?nationals=4901-akhii-bakh-arab-ish",
+     "context": "ялъ лъазабуна, Гӏабдулмумин Хӏажиевасул рахъкквеялъул мурадалда, пикетал тӏоритӏизе ругин. Ба"
+    },
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 2446,
+     "field": "text",
+     "entry": "Пачалихъияб кумек бугони, кинабго нухда уна",
+     "url": "https://hakikat.info/?nationals=pachalihiyab-kumek-bugoni-kinabgo-nuhda-una",
+     "context": "б букӏана Президентасул рищиязда жиндир рахъкквеялъул мурадгун гӏуцӏулеб тадбир батулин гьеб "
+    }
+   ]
+  },
+  {
+   "id": 221,
+   "word": "ручччаби",
+   "occurrences": 2,
+   "rules": [
+    "triple"
+   ],
+   "suggested_correction": "руччаби",
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 1892,
+     "field": "text",
+     "entry": "«Рагъуй къали бухулел…»",
+     "url": "https://hakikat.info/?nationals=16242-rag-uj-k-ali-bukhulel",
+     "context": "иб гьечӏел, кумек гьечӏел гӏолохъабигун ручччаби ва лъимал чӏваялдеги. Гьеб киналдего да"
+    },
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 1901,
+     "field": "text",
+     "entry": "«Рагъуй къали бухулел…»",
+     "url": "https://hakikat.info/?nationals=16270-rag-uj-k-ali-bukhulel",
+     "context": "иб гьечӏел, кумек гьечӏел гӏолохъабигун ручччаби ва лъимал чӏваялдеги. Гьеб киналдего да"
+    }
+   ]
+  },
+  {
+   "id": 222,
+   "word": "сверункквеялъул",
+   "occurrences": 2,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 15759,
+     "field": "forms[2]",
+     "entry": "сверункквей",
+     "url": null,
+     "context": "сверункквеялъул"
+    },
+    {
+     "file": "data/ru-av.jsonl",
+     "line": 19100,
+     "field": "senses[2].examples[0].av",
+     "entry": "обход",
+     "url": null,
+     "context": "сверункквеялъул хӏинкъи"
+    }
+   ]
+  },
+  {
+   "id": 223,
+   "word": "трансснефть",
+   "occurrences": 2,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 608,
+     "field": "text",
+     "entry": "Рохьоса Мухӏамад",
+     "url": "https://hakikat.info/?nationals=6162-rokhosa-mukhiamad",
+     "context": "-гьалмагъзабаз, гӏагарлъиялъ, Кергъу ва Трансснефть компаниязул нухмалъулез. Балясинабазул "
+    },
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 609,
+     "field": "text",
+     "entry": "Рохьоса Мухӏамад",
+     "url": "https://hakikat.info/?nationals=6164-rokhosa-mukhiamad",
+     "context": "-гьалмагъзабаз, гӏагарлъиялъ, Кергъу ва Трансснефть компаниязул нухмалъулез. Балясинабазул "
+    }
+   ]
+  },
+  {
+   "id": 224,
+   "word": "тӏагъдикькквел",
+   "occurrences": 2,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 17184,
+     "field": "word",
+     "entry": "тӏагъдикькквел",
+     "url": null,
+     "context": "тӏагъдикькквел"
+    },
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 17184,
+     "field": "forms[0]",
+     "entry": "тӏагъдикькквел",
+     "url": null,
+     "context": "тӏагъдикькквел"
+    }
+   ]
+  },
+  {
+   "id": 225,
+   "word": "тӏадкквезе",
+   "occurrences": 2,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 17234,
+     "field": "see_also[0].target",
+     "entry": "тӏадгокквезе",
+     "url": null,
+     "context": "тӏадкквезе"
+    },
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 17318,
+     "field": "word",
+     "entry": "тӏадкквезе",
+     "url": null,
+     "context": "тӏадкквезе"
+    },
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 17318,
+     "field": "forms[0]",
+     "entry": "тӏадкквезе",
+     "url": null,
+     "context": "тӏадкквезе"
+    }
+   ]
+  },
+  {
+   "id": 226,
+   "word": "тӏадкквей",
+   "occurrences": 2,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 17235,
+     "field": "see_also[0].target",
+     "entry": "тӏадгокквей",
+     "url": null,
+     "context": "тӏадкквей"
+    },
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 17319,
+     "field": "word",
+     "entry": "тӏадкквей",
+     "url": null,
+     "context": "тӏадкквей"
+    },
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 17319,
+     "field": "forms[0]",
+     "entry": "тӏадкквей",
+     "url": null,
+     "context": "тӏадкквей"
+    }
+   ]
+  },
+  {
+   "id": 227,
+   "word": "халкквезаби",
+   "occurrences": 2,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 18478,
+     "field": "word",
+     "entry": "халкквезаби",
+     "url": null,
+     "context": "халкквезаби"
+    },
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 18478,
+     "field": "forms[0]",
+     "entry": "халкквезаби",
+     "url": null,
+     "context": "халкквезаби"
+    }
+   ]
+  },
+  {
+   "id": 228,
+   "word": "халкквезабизе",
+   "occurrences": 2,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 18478,
+     "field": "senses[0].masdarforceto",
+     "entry": "халкквезаби",
+     "url": null,
+     "context": "халкквезабизе"
+    },
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 18479,
+     "field": "word",
+     "entry": "халкквезабизе",
+     "url": null,
+     "context": "халкквезабизе"
+    },
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 18479,
+     "field": "forms[0]",
+     "entry": "халкквезабизе",
+     "url": null,
+     "context": "халкквезабизе"
+    }
+   ]
+  },
+  {
+   "id": 229,
+   "word": "халкквеялде",
+   "occurrences": 2,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 1846,
+     "field": "text",
+     "entry": "Ахӏмадил тӏерхьунареб цӏва",
+     "url": "https://hakikat.info/?nationals=15791-akhimadil-tierkhunareb-tsiva",
+     "context": " жидеда тӏадал ишал тӏуразариялда хадуб халкквеялде ва гьел тӏуразариялъулъ гьезул жавабчил"
+    },
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 2377,
+     "field": "text",
+     "entry": "Мохмохги бегьулеб гьечӏо",
+     "url": "https://hakikat.info/?nationals=23220-mokhmokhgi-beguleb-gechio",
+     "context": "ъалъулъ халкъалда лъазаби, гьелда хадуб халкквеялде ва сахлъиялъе заралиял гӏамалаздаса инк"
+    }
+   ]
+  },
+  {
+   "id": 230,
+   "word": "халкквеялъ",
+   "occurrences": 2,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 2409,
+     "field": "text",
+     "entry": "Дагъистаналъе 373 миллион гъурущ",
+     "url": "https://hakikat.info/?nationals=dagistanale-373-million-gurushh",
+     "context": "арияб хъулухъалъ боцӏул унтабазда хадуб халкквеялъ- ул иш тартибалда бачине. Дандчӏваялда "
+    },
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 18481,
+     "field": "forms[1]",
+     "entry": "халкквей",
+     "url": null,
+     "context": "халкквеялъ"
+    }
+   ]
+  },
+  {
+   "id": 231,
+   "word": "халкквеялъе",
+   "occurrences": 2,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 1913,
+     "field": "text",
+     "entry": "Бокьаниги бокьичӏониги…",
+     "url": "https://hakikat.info/?nationals=16408-bokanigi-bokichionigi",
+     "context": "ӏажалъулел нигӏматазул багьабазда хадуб халкквеялъе ва гьел хиралъичӏого рукӏиналъе. Амма к"
+    },
+    {
+     "file": "data/ru-av.jsonl",
+     "line": 15348,
+     "field": "senses[0].text",
+     "entry": "монитор",
+     "url": null,
+     "context": "халкквеялъе хӏалтӏизабулеб экран бугеб устройство"
+    },
+    {
+     "file": "data/ru-av.jsonl",
+     "line": 15423,
+     "field": "senses[1].comment",
+     "entry": "мостик",
+     "url": null,
+     "context": "гамитӏа борхалъуда халкквеялъе, буюрухъ кьезе букӏунеб площадка"
+    }
+   ]
+  },
+  {
+   "id": 232,
+   "word": "хӏобокькквел",
+   "occurrences": 2,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 20344,
+     "field": "word",
+     "entry": "хӏобокькквел",
+     "url": null,
+     "context": "хӏобокькквел"
+    },
+    {
+     "file": "data/av-ru.jsonl",
+     "line": 20344,
+     "field": "forms[0]",
+     "entry": "хӏобокькквел",
+     "url": null,
+     "context": "хӏобокькквел"
+    }
+   ]
+  },
+  {
+   "id": 233,
+   "word": "чӏикӏабгэсстроялъул",
+   "occurrences": 2,
+   "rules": [
+    "cons4"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 1640,
+     "field": "text",
+     "entry": "Гӏумруялъул сухъмахъазул сверабазда: Чарахъ – Замаюрт – Нечаевка",
+     "url": "https://hakikat.info/?nationals=13374-giumruyal-ul-sukh-makh-azul-sverabazda-charakh-zamayurt-nechaevka",
+     "context": "ун, парткомалъул бюроялъул член, ахӏана ЧӏикӏабГЭСстроялъул парткомалде ва лъазабуна: гьеб хабар къ"
+    },
+    {
+     "file": "data/hakikat.jsonl",
+     "line": 1640,
+     "field": "text",
+     "entry": "Гӏумруялъул сухъмахъазул сверабазда: Чарахъ – Замаюрт – Нечаевка",
+     "url": "https://hakikat.info/?nationals=13374-giumruyal-ul-sukh-makh-azul-sverabazda-charakh-zamayurt-nechaevka",
+     "context": "алда дандбачӏого, хӏукму гьабизе. Дунги ЧӏикӏабГЭСстроялъул управлениялъул начальник Виталий Жолнер"
+    }
+   ]
+  },
+  {
+   "id": 234,
+   "word": "анцӏцӏцӏол",
+   "occurrences": 4,
+   "rules": [
+    "triple"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 1979,
+     "field": "av",
+     "entry": "Пословицы: А",
+     "url": null,
+     "context": "Анцӏцӏцӏол борце, цен къотӏе."
+    },
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 1981,
+     "field": "av",
+     "entry": "Пословицы: А",
+     "url": null,
+     "context": "Анцӏцӏцӏол борце, цен къотӏеян абинебила щайтӏанал"
+    },
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 9358,
+     "field": "av",
+     "entry": "Пословицы: Б",
+     "url": null,
+     "context": "Бахӏарчи цен хӏоня, хӏалихьат анцӏцӏцӏол хӏоня."
+    }
+   ]
+  },
+  {
+   "id": 235,
+   "word": "суфффикса",
+   "occurrences": 5,
+   "rules": [
+    "triple"
+   ],
+   "suggested_correction": "суффикса",
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-telegram-articles.jsonl",
+     "line": 146,
+     "field": "text",
+     "entry": "Урок 8. Причастие",
+     "url": "https://t.me/avar_language/724",
+     "context": " отрицательной формы глагола при помощи суфффикса - ро + классный показатель (и здесь про"
+    },
+    {
+     "file": "data/avar-telegram-articles.jsonl",
+     "line": 317,
+     "field": "text",
+     "entry": "ПРИЧАСТИЕ",
+     "url": "https://t.me/avar_language/1391",
+     "context": " отрицательной формы глагола при помощи суфффикса -ро + классный показатель (и здесь прои"
+    },
+    {
+     "file": "data/avar-telegram-articles.jsonl",
+     "line": 382,
+     "field": "text",
+     "entry": "ПРИЧАСТИЕ",
+     "url": "https://t.me/avar_language/1728",
+     "context": " отрицательной формы глагола при помощи суфффикса -ро + классный показатель (и здесь прои"
+    }
+   ]
+  },
+  {
+   "id": 236,
+   "word": "анцӏцӏцӏул",
+   "occurrences": 6,
+   "rules": [
+    "triple"
+   ],
+   "suggested_correction": "анцӏцӏул",
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 113,
+     "field": "av",
+     "entry": "Пословицы: Габа",
+     "url": null,
+     "context": "гӏагарав чияссдасса цӏцӏодорав мадугьал анцӏцӏцӏул лълъикӏав."
+    },
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 1978,
+     "field": "av",
+     "entry": "Пословицы: А",
+     "url": null,
+     "context": "Анцӏцӏцӏул борце, цин къотӏе."
+    },
+    {
+     "file": "data/avar-proverbs-orosib.jsonl",
+     "line": 1980,
+     "field": "av",
+     "entry": "Пословицы: А",
+     "url": null,
+     "context": "Анцӏцӏцӏул борце, цин къотӏеян абулебила щайтӏанал"
+    }
+   ]
+  },
+  {
+   "id": 237,
+   "word": "граммматическая",
+   "occurrences": 6,
+   "rules": [
+    "triple"
+   ],
+   "suggested_correction": null,
+   "likely_expressive": false,
+   "locations": [
+    {
+     "file": "data/avar-telegram-articles.jsonl",
+     "line": 345,
+     "field": "text",
+     "entry": "ГРАММАТИЧЕСКИЕ КЛАССЫ",
+     "url": "https://t.me/avar_language/1529",
+     "context": "лъикӏа-б лъимер – хороший ребенок.   ♻️ Граммматическая категория класса ярче всего выражена в "
+    },
+    {
+     "file": "data/avar-telegram-articles.jsonl",
+     "line": 505,
+     "field": "text",
+     "entry": "ГРАММАТИЧЕСКИЕ КЛАССЫ",
+     "url": "https://t.me/avar_language/2162",
+     "context": "лъикӏа-б лъимер – хороший ребенок.   ♻️ Граммматическая категория класса ярче всего выражена в "
+    },
+    {
+     "file": "data/avar-telegram-articles.jsonl",
+     "line": 630,
+     "field": "text",
+     "entry": "ГРАММАТИЧЕСКИЕ КЛАССЫ",
+     "url": "https://t.me/avar_language/2566",
+     "context": "лъикӏа-б лъимер – хороший ребенок.   ♻️ Граммматическая категория класса ярче всего выражена в "
+    }
+   ]
+  }
+ ]
+}
