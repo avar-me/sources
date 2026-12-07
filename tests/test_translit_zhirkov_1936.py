@@ -12,6 +12,14 @@ from translit_zhirkov_1936 import (
 
 
 class TranslitWordTests(unittest.TestCase):
+    def test_capital_palochka_matches_base(self):
+        for latin, cyrillic in [("Ħalal", "ХӀалал"), ("Ḩalturu", "ГӀалтуру"),
+                                ("Ķarkara", "КӀаркара"), ("Ţuxub", "ТӀухуб"),
+                                ("Ⱬul", "ЦӀул"), ("Çara", "ЧӀара")]:
+            with self.subTest(latin=latin):
+                self.assertEqual(translit_word(latin), cyrillic)
+        self.assertEqual(translit_word("Łar"), "Лӏар")
+
     def test_base_letters(self):
         self.assertEqual(translit_word("cul"), "чул")
 

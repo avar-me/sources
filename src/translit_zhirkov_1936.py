@@ -115,6 +115,10 @@ def translit_word(text: str) -> str:
     result = "".join(u[2] for u in _units(text.lower()))
     if capitalize and result:
         result = result[0].upper() + result[1:]
+        # A capital digraph base requires a capital palochka too.
+        # Historical лӏ is deliberately outside the six modern bases.
+        if result[0] in "ТГКХЦЧ" and result[1:2] == "ӏ":
+            result = result[0] + "Ӏ" + result[2:]
     return result
 
 
