@@ -241,12 +241,18 @@ def make_alphabet(language: str) -> list[str]:
     return RUSSIAN_ALPHABET
 
 
-def make_tokenizer(language: str):
-    """Return a function that splits a word into ordered letter units."""
+def make_tokenizer(language: str, *, ignore_stress: bool = False):
+    """Split words into letter units; optionally omit combining acute accents.
+
+    Stress handling is opt-in per source so existing bucket URLs stay stable.
+    The original headword is retained separately for rendering and anchors.
+    """
     if language == "av":
         digraphs = set(AVAR_DIGRAPHS)
 
         def tokenize(word: str) -> list[str]:
+            if ignore_stress:
+                word = (word or "").replace("\u0301", "")
             word = normalize_palochka((word or "").lower())
             tokens: list[str] = []
             i, n = 0, len(word)
@@ -262,6 +268,8 @@ def make_tokenizer(language: str):
         return tokenize
 
     def tokenize(word: str) -> list[str]:
+        if ignore_stress:
+            word = (word or "").replace("\u0301", "")
         return list((word or "").lower())
 
     return tokenize
@@ -1342,7 +1350,7 @@ def build_articles(src: dict) -> dict:
 def build_dictionary(src: dict) -> dict:
     sid = src["id"]
     language = src.get("language_from", "ru")
-    tokenize = make_tokenizer(language)
+    tokenize = make_tokenizer(language, ignore_stress=src.get("navigation_ignore_stress", False))
     alphabet = make_alphabet(language)
     rank = make_rank(alphabet)
     sort_key = make_sort_key(rank, tokenize)

@@ -727,6 +727,34 @@
         }
       ],
       "consumers": []
+    },
+    {
+      "id": "magna",
+      "title": "Магӏарул болмацӏалъул магӏнавияб словарь",
+      "subtitle": "av → av",
+      "kind": "dictionary",
+      "status": "test",
+      "description": "4 938 статей толкового словаря. OCR и структурный разбор, пакет v5; сплошная вычитка не выполнена. Ударения сохранены в заголовках и не учитываются при алфавитной навигации. Возможны отдельные ошибки распознавания.",
+      "format": "jsonl",
+      "data_path": "data/magna.jsonl",
+      "site_path": "magna/",
+      "language_from": "av",
+      "language_to": "av",
+      "based_on": "Абасил Магомед. Толковый словарь аварского языка. Махачкала: Дагестанское книжное издательство, 2021.",
+      "documents": [
+        {
+          "title": "Оригинальный PDF",
+          "kind": "pdf",
+          "path": "books/dictionaries-2026-12/magna.pdf"
+        },
+        {
+          "title": "Структурированный OCR HTML",
+          "kind": "html",
+          "path": "books/dictionaries-2026-12/html/magna.html"
+        }
+      ],
+      "consumers": [],
+      "navigation_ignore_stress": true
     }
   ],
   "schema": {

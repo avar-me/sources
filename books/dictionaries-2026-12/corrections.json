@@ -686,5 +686,21 @@
     "was": "Лъукӏго",
     "now": "Лъикӏго",
     "by": "manual-review"
+  },
+  {
+    "book": "magna",
+    "page": 12,
+    "word": "А́БАЛИ",
+    "was": "халкьйаб рикӀкӀаро",
+    "now": "халкъияб рикӀкӀаро",
+    "by": "manual-review"
+  },
+  {
+    "book": "magna",
+    "page": 12,
+    "word": "АБА́ДА",
+    "was": "гӀӀ.м.",
+    "now": "гӀ.м.",
+    "by": "manual-review"
   }
 ]
