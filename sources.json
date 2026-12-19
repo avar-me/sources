@@ -619,6 +619,114 @@
       "based_on": "Посты Telegram-канала @avar_language (2022–2026), av/ru разделены LLM на уровне поста целиком (не предложения), без построчной вычитки носителем.",
       "license": "Разрешение на публикацию получено от автора канала @avar_language напрямую (переписка в Telegram, 2026-10-07).",
       "consumers": []
+    },
+    {
+      "id": "avar-fraz",
+      "title": "Авар мацӏалъул фразеологияб словарь",
+      "subtitle": "av → av",
+      "kind": "dictionary",
+      "status": "test",
+      "description": "2 420 статей. Толкования и примеры на аварском; возможны ошибки границы между многопредложным толкованием и примером. OCR и структурный разбор, пакет v4; сплошная вычитка не выполнена.",
+      "format": "jsonl",
+      "data_path": "data/avar-fraz.jsonl",
+      "site_path": "avar-fraz/",
+      "language_from": "av",
+      "language_to": "av",
+      "based_on": "М. М. Магомедханов. Фразеологический словарь аварского языка. Махачкала: Дагучпедгиз, 1993.",
+      "documents": [
+        {
+          "title": "Оригинальный PDF",
+          "kind": "pdf",
+          "path": "books/dictionaries-2026-12/avar-fraz.pdf"
+        },
+        {
+          "title": "Структурированный OCR HTML",
+          "kind": "html",
+          "path": "books/dictionaries-2026-12/html/avar-fraz.html"
+        }
+      ],
+      "consumers": []
+    },
+    {
+      "id": "paremii",
+      "title": "Болмацӏалда надирал рагӏабазул паргьанг",
+      "subtitle": "av → ru / av",
+      "kind": "dictionary",
+      "status": "test",
+      "description": "9 935 статей. Толкования на русском и аварском; в примерах с несколькими тире возможны ошибки разделения языков. OCR и структурный разбор, пакет v4; сплошная вычитка не выполнена.",
+      "format": "jsonl",
+      "data_path": "data/paremii.jsonl",
+      "site_path": "paremii/",
+      "language_from": "av",
+      "language_to": "ru",
+      "based_on": "Хӏажи Билалов (Радж), Марьям Билалова. Энциклопедия редких литературных и разговорных слов и выражений аварского языка Болмацӏ. Курск: ООО «Планета+», 2016.",
+      "documents": [
+        {
+          "title": "Оригинальный PDF",
+          "kind": "pdf",
+          "path": "books/dictionaries-2026-12/paremii.pdf"
+        },
+        {
+          "title": "Структурированный OCR HTML",
+          "kind": "html",
+          "path": "books/dictionaries-2026-12/html/paremii.html"
+        }
+      ],
+      "consumers": []
+    },
+    {
+      "id": "gamzatov",
+      "title": "Словарь устойчивых словосочетаний языка Расула Гамзатова",
+      "subtitle": "av → ru",
+      "kind": "dictionary",
+      "status": "test",
+      "description": "2 264 статьи с цитатами из произведений Расула Гамзатова. У ХАДУБ ХӀУРГИ ХЪВАН в печати нет русского перевода; сохранена цитата. Возможны отдельные ошибки границы перевода и примера. OCR и структурный разбор, пакет v4; сплошная вычитка не выполнена.",
+      "format": "jsonl",
+      "data_path": "data/gamzatov.jsonl",
+      "site_path": "gamzatov/",
+      "language_from": "av",
+      "language_to": "ru",
+      "based_on": "М. М. Магомедханов. Словарь устойчивых словосочетаний языка Расула Гамзатова. Махачкала: ИД «Эпоха», 2012.",
+      "documents": [
+        {
+          "title": "Оригинальный PDF",
+          "kind": "pdf",
+          "path": "books/dictionaries-2026-12/gamzatov.pdf"
+        },
+        {
+          "title": "Структурированный OCR HTML",
+          "kind": "html",
+          "path": "books/dictionaries-2026-12/html/gamzatov.html"
+        }
+      ],
+      "consumers": []
+    },
+    {
+      "id": "ru-av-fraz",
+      "title": "Русско-аварский фразеологический словарь",
+      "subtitle": "ru → av",
+      "kind": "dictionary",
+      "status": "test",
+      "description": "2 195 статей, включая 661 отсылку. Примеры привязаны к статье, не к отдельному значению. Скачки нумерации сохраняют печатный оригинал. OCR и структурный разбор, пакет v4; сплошная вычитка не выполнена.",
+      "format": "jsonl",
+      "data_path": "data/ru-av-fraz.jsonl",
+      "site_path": "ru-av-fraz/",
+      "language_from": "ru",
+      "language_to": "av",
+      "based_on": "М. М. Магомедханов. Русско-аварский фразеологический словарь. Под редакцией М.-К. Гимбатова. Москва: Academia, 2007.",
+      "documents": [
+        {
+          "title": "Оригинальный PDF",
+          "kind": "pdf",
+          "path": "books/dictionaries-2026-12/ru-av-fraz.pdf"
+        },
+        {
+          "title": "Структурированный OCR HTML",
+          "kind": "html",
+          "path": "books/dictionaries-2026-12/html/ru-av-fraz.html"
+        }
+      ],
+      "consumers": []
     }
   ],
   "schema": {

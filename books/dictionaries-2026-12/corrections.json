@@ -1,0 +1,690 @@
+[
+  {
+    "book": "gamzatov",
+    "page": 27,
+    "word": "БАЦӀАЛЪ ЛЪИМЕР АРАБ ЭБЕЛ КИНИГИН",
+    "was": "опечаленый",
+    "now": "опечаленный",
+    "by": "manual-review"
+  },
+  {
+    "book": "gamzatov",
+    "page": 54,
+    "word": "БОРОХЪ КӀИЧӀАРАБ БУКӀУНЕБ РАГӀУЛА, КАРАТӀ КӀИЧӀАРАБ БУКӀУН",
+    "was": "пользёт",
+    "now": "ползёт",
+    "by": "manual-review"
+  },
+  {
+    "book": "gamzatov",
+    "page": 94,
+    "word": "ГЬИТӀШИНАБ ГУЛЛИЦА, БИТӀУН ЩВАНИ, ГАМА ЩУЩАЗАБУЛА",
+    "was": "малентькая",
+    "now": "маленькая",
+    "by": "manual-review"
+  },
+  {
+    "book": "gamzatov",
+    "page": 123,
+    "word": "ГӀИЩКЪУЛ ГӀАЛАМ БУХӀИЗЕ",
+    "was": "наказываь",
+    "now": "наказывать",
+    "by": "manual-review"
+  },
+  {
+    "book": "gamzatov",
+    "page": 158,
+    "word": "ИШ РЕКЪЛЪАНА",
+    "was": "уенчалось",
+    "now": "увенчалось",
+    "by": "manual-review"
+  },
+  {
+    "book": "gamzatov",
+    "page": 179,
+    "word": "ККВЕЗЕ ГӀОРКЬ ГЬЕЧӀЕЛ ЖУГЬАБИ",
+    "was": "бесмысленные",
+    "now": "бессмысленные",
+    "by": "manual-review"
+  },
+  {
+    "book": "gamzatov",
+    "page": 342,
+    "word": "ТӀУН АРАЛ РЕКӀЕЛ ЧӀВАБИ",
+    "was": "несбившиеся",
+    "now": "несбывшиеся",
+    "by": "manual-review"
+  },
+  {
+    "book": "gamzatov",
+    "page": 365,
+    "word": "ХУРДУЦА РАЦАРАЛ ЗАНАЛ КИНИГИН",
+    "was": "забытымы",
+    "now": "забытыми",
+    "by": "manual-review"
+  },
+  {
+    "book": "gamzatov",
+    "page": 367,
+    "word": "ХӀАРХЪИЛЪ ЧАН ГӀАДИН",
+    "was": "предосторожнлсть",
+    "now": "предосторожность",
+    "by": "manual-review"
+  },
+  {
+    "book": "gamzatov",
+    "page": 368,
+    "word": "ХЪАТИЦА КӀАЛ ЧӀВАРАЛ ГӀАДИН",
+    "was": "ошарашеннные",
+    "now": "ошарашенные",
+    "by": "manual-review"
+  },
+  {
+    "book": "paremii",
+    "page": 114,
+    "word": "Квер чӀахъаги!",
+    "was": "здаровья",
+    "now": "здоровья",
+    "by": "manual-review"
+  },
+  {
+    "book": "paremii",
+    "page": 116,
+    "word": "Киндир",
+    "was": "Вёрёвка",
+    "now": "Верёвка",
+    "by": "manual-review"
+  },
+  {
+    "book": "paremii",
+    "page": 121,
+    "word": "Къалу",
+    "was": "Севалка",
+    "now": "Сеялка",
+    "by": "manual-review"
+  },
+  {
+    "book": "paremii",
+    "page": 134,
+    "word": "Кьох/ил/алъ/алъул",
+    "was": "Стернь",
+    "now": "Стерня",
+    "by": "manual-review"
+  },
+  {
+    "book": "paremii",
+    "page": 246,
+    "word": "ХадурегӀел",
+    "was": "послеслог",
+    "now": "послелог",
+    "by": "manual-review"
+  },
+  {
+    "book": "paremii",
+    "page": 260,
+    "word": "ХъахӀмахх",
+    "was": "жестная",
+    "now": "жестяная",
+    "by": "manual-review"
+  },
+  {
+    "book": "paremii",
+    "page": 294,
+    "word": "Чадира",
+    "was": "Бязъ.",
+    "now": "Бязь.",
+    "by": "manual-review"
+  },
+  {
+    "book": "paremii",
+    "page": 294,
+    "word": "Чадира",
+    "was": "синяя бязъ",
+    "now": "синяя бязь",
+    "by": "manual-review"
+  },
+  {
+    "book": "paremii",
+    "page": 306,
+    "word": "ЧӀел",
+    "was": "стенойСтеллаж",
+    "now": "стеной. Стеллаж",
+    "by": "manual-review"
+  },
+  {
+    "book": "paremii",
+    "page": 317,
+    "word": "ЩугӀаркьелаб цӀва",
+    "was": "звёзда",
+    "now": "звезда",
+    "by": "manual-review"
+  },
+  {
+    "book": "paremii",
+    "page": 326,
+    "word": "Гвед",
+    "was": "теревятник",
+    "now": "тетеревятник",
+    "by": "manual-review"
+  },
+  {
+    "book": "paremii",
+    "page": 333,
+    "word": "ХӀутӀ",
+    "was": "Чкервь",
+    "now": "Червь",
+    "by": "manual-review"
+  },
+  {
+    "book": "paremii",
+    "page": 334,
+    "word": "Чу",
+    "was": "Лощадь",
+    "now": "Лошадь",
+    "by": "manual-review"
+  },
+  {
+    "book": "paremii",
+    "page": 343,
+    "word": "Кьох",
+    "was": "Стернь",
+    "now": "Стерня",
+    "by": "manual-review"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 20,
+    "word": "Бросать/бросить (кидать/кинуть) взгляд",
+    "was": "кинутъ",
+    "now": "кинуть",
+    "by": "manual-review"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 32,
+    "word": "Висеть на хвосте",
+    "was": "хво-\nсте",
+    "now": "хвосте",
+    "by": "manual-review"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 49,
+    "word": "Втаптывать/втоптать в грязь",
+    "was": "втоптагь",
+    "now": "втоптать",
+    "by": "manual-review"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 59,
+    "word": "Где это видано!",
+    "was": "пасажир",
+    "now": "пассажир",
+    "by": "manual-review"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 66,
+    "word": "Гулять по рукам",
+    "was": "щаль",
+    "now": "шаль",
+    "by": "manual-review"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 71,
+    "word": "Дать/давать дуба",
+    "was": "уддочерю",
+    "now": "удочерю",
+    "by": "manual-review"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 75,
+    "word": "Держать нос по ветру.",
+    "was": "булет",
+    "now": "будет",
+    "by": "manual-review"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 81,
+    "word": "Дорого бы дал (заплатил)",
+    "was": "рассаказывать",
+    "now": "рассказывать",
+    "by": "manual-review"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 142,
+    "word": "Мерить (мерять) версты (землю).",
+    "was": "версти",
+    "now": "версты",
+    "by": "manual-review"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 146,
+    "word": "Мылить/намылить (помылить) голову",
+    "was": "посмот-\nрим.",
+    "now": "посмотрим.",
+    "by": "manual-review"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 169,
+    "word": "Не нюхать/не понюхать пороху",
+    "was": "поняхать",
+    "now": "понюхать",
+    "by": "manual-review"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 178,
+    "word": "Ни в зуб (ногой) (не знать, не понимать, не смыслить и т. п.)",
+    "was": "нойгой",
+    "now": "ногой",
+    "by": "manual-review"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 211,
+    "word": "повалить валом",
+    "was": "поваплить",
+    "now": "повалить",
+    "by": "manual-review"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 264,
+    "word": "сдирать шкуру",
+    "was": "Остлись",
+    "now": "Остались",
+    "by": "manual-review"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 286,
+    "word": "Ставить/поставить на одну доску",
+    "was": "Эа",
+    "now": "За",
+    "by": "manual-review"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 315,
+    "word": "",
+    "was": "пла-\nтить",
+    "now": "платить",
+    "by": "manual-review"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 324,
+    "word": "Через час по чайной ложке",
+    "was": "череч",
+    "now": "через",
+    "by": "manual-review"
+  },
+  {
+    "book": "paremii",
+    "page": 23,
+    "word": "Бер бухьине",
+    "was": "очкотирательством",
+    "now": "очковтирательством",
+    "by": "flash-lite"
+  },
+  {
+    "book": "paremii",
+    "page": 30,
+    "word": "БолчӀор",
+    "was": "Копъё",
+    "now": "Копье",
+    "by": "flash-lite"
+  },
+  {
+    "book": "paremii",
+    "page": 38,
+    "word": "Вусса-свери гьечӀев",
+    "was": "неуступичивый",
+    "now": "неуступчивый",
+    "by": "flash-lite"
+  },
+  {
+    "book": "paremii",
+    "page": 116,
+    "word": "Кисан",
+    "was": "нареч",
+    "now": "наречие",
+    "by": "flash-lite"
+  },
+  {
+    "book": "paremii",
+    "page": 265,
+    "word": "ХъабалохъагӀучӀ",
+    "was": "анати.",
+    "now": "анат.",
+    "by": "flash-lite"
+  },
+  {
+    "book": "gamzatov",
+    "page": 22,
+    "word": "БАКӀАБ ГЬИР ГЬОДИДА ТӀАСА ИНЕ",
+    "was": "тяжёлий",
+    "now": "тяжёлый",
+    "by": "flash-lite"
+  },
+  {
+    "book": "gamzatov",
+    "page": 104,
+    "word": "ГӀАЗАБ КЬЕЗЕ",
+    "was": "мучать",
+    "now": "мучить",
+    "by": "flash-lite"
+  },
+  {
+    "book": "gamzatov",
+    "page": 233,
+    "word": "МЕХТАРАЛ ГӀАДИН",
+    "was": "сумасшедши",
+    "now": "сумасшедшие",
+    "by": "flash-lite"
+  },
+  {
+    "book": "gamzatov",
+    "page": 370,
+    "word": "ХЪАХӀЛЪИ РЕХАРАБ ГӀИЩКЪУ",
+    "was": "поседевшаая",
+    "now": "поседевшая",
+    "by": "flash-lite"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 20,
+    "word": "Бросать/бросить (кидать/кинутъ) взгляд",
+    "was": "кинутъ",
+    "now": "кинуть",
+    "by": "flash-lite"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 43,
+    "word": "В поте лица.",
+    "was": "рубач",
+    "now": "рубах",
+    "by": "flash-lite"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 87,
+    "word": "еле держаться на ногах",
+    "was": "зазяб",
+    "now": "зяб",
+    "by": "flash-lite"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 103,
+    "word": "Иш лъугӀилаан",
+    "was": "Ма-атушки!",
+    "now": "Матушки!",
+    "by": "flash-lite"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 142,
+    "word": "Мерить (мерять) версти (землю).",
+    "was": "версти",
+    "now": "версты",
+    "by": "flash-lite"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 169,
+    "word": "Не нюхать/не поняхать пороху",
+    "was": "поняхать",
+    "now": "понюхать",
+    "by": "flash-lite"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 211,
+    "word": "поваплить валом",
+    "was": "поваплить",
+    "now": "повалить",
+    "by": "flash-lite"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 49,
+    "word": "Втаптывать/втоптагь в грязь",
+    "was": "втоптагь",
+    "now": "втоптать",
+    "by": "flash-lite"
+  },
+  {
+    "book": "gamzatov",
+    "page": 57,
+    "word": "БОРХАЛЪУДАСАН ГӀОДОЙ РИЧЧАРАЛ ГЬАРЧАЛ ГӀАДИН",
+    "was": "скачущиеся",
+    "now": "скачущие",
+    "by": "flash-lite"
+  },
+  {
+    "book": "gamzatov",
+    "page": 173,
+    "word": "КЕРЕН КӀВЕКӀИЗЕ",
+    "was": "мучаться",
+    "now": "мучиться",
+    "by": "flash-lite"
+  },
+  {
+    "book": "gamzatov",
+    "page": 214,
+    "word": "КӀВЕТӀ ХӀАНЧӀИЗЕ",
+    "was": "локты",
+    "now": "локти",
+    "by": "flash-lite"
+  },
+  {
+    "book": "gamzatov",
+    "page": 352,
+    "word": "ХАЛАТАБ ГӀАЗАБ КЬЕЗЕ",
+    "was": "мучать",
+    "now": "мучить",
+    "by": "flash-lite"
+  },
+  {
+    "book": "gamzatov",
+    "page": 362,
+    "word": "ХИРИЯЛ МЕХАЗУЛ РАГЪАРАЛ ЧУНТБИ",
+    "was": "образн.",
+    "now": "образно",
+    "by": "flash-lite"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 50,
+    "word": "Входить/войти в роль",
+    "was": "изменилася",
+    "now": "изменилась",
+    "by": "flash-lite"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 52,
+    "word": "Выбирать/выбрать путь",
+    "was": "сраженьях",
+    "now": "сражениях",
+    "by": "flash-lite"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 63,
+    "word": "Голова (душа, сердце)",
+    "was": "волненье",
+    "now": "волнение",
+    "by": "flash-lite"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 69,
+    "word": "Давно бы так!",
+    "was": "недольным",
+    "now": "недовольным",
+    "by": "flash-lite"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 87,
+    "word": "Еле-еле душа в теле",
+    "was": "зазяб",
+    "now": "зяб",
+    "by": "flash-lite"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 87,
+    "word": "Есть ещё порох в пороховницах",
+    "was": "порховницах",
+    "now": "пороховницах",
+    "by": "flash-lite"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 89,
+    "word": "Заблудиться в трёх соснах",
+    "was": "счастии",
+    "now": "счастье",
+    "by": "flash-lite"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 111,
+    "word": "Как (будто, словно, точно) баран на новые ворота",
+    "was": "толечко",
+    "now": "только",
+    "by": "flash-lite"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 164,
+    "word": "Не видеть дальше своего (собственного) носа",
+    "was": "вролся",
+    "now": "въелся",
+    "by": "flash-lite"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 242,
+    "word": "Разводить тары-бары (растабары)",
+    "was": "всхую",
+    "now": "всухую",
+    "by": "flash-lite"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 265,
+    "word": "Сердце оборвалось (упало)",
+    "was": "глядъ",
+    "now": "глядь",
+    "by": "flash-lite"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 301,
+    "word": "Толстый (тугой) кар-",
+    "was": "ман у кого",
+    "now": "у кого",
+    "by": "manual-review"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 301,
+    "word": "Толстый (тугой) кар-",
+    "was": "Толстый (тугой) кар-",
+    "now": "Толстый (тугой) карман",
+    "by": "manual-review"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 293,
+    "word": "Строить (делать) глаз-",
+    "was": "Строить (делать) глаз-",
+    "now": "Строить (делать) глазки",
+    "by": "manual-review"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 12,
+    "word": "Бить баклуши.",
+    "was": "шутливотью",
+    "now": "шутливостью",
+    "by": "flash-lite"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 20,
+    "word": "Бросать/бросить (кидать/кинутъ) взгляд на что",
+    "was": "кинутъ",
+    "now": "кинуть",
+    "by": "flash-lite"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 79,
+    "word": "До бесконечноси",
+    "was": "бесконечноси",
+    "now": "бесконечности",
+    "by": "flash-lite"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 79,
+    "word": "До гробовой доски",
+    "was": "гробой",
+    "now": "гробовой",
+    "by": "flash-lite"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 142,
+    "word": "Мерить ( мерять) версти (землю).",
+    "was": "версти",
+    "now": "версты",
+    "by": "flash-lite"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 164,
+    "word": "Не видеть дальше своего (собственного) носа",
+    "was": "вросся",
+    "now": "врос",
+    "by": "flash-lite"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 291,
+    "word": "Стоять над душой чьей, у кого",
+    "was": "чехго",
+    "now": "хехго",
+    "by": "manual-review"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 229,
+    "word": "Приложить руку к чему, под чем,",
+    "was": "Гьезжие",
+    "now": "Гьезие",
+    "by": "manual-review"
+  },
+  {
+    "book": "ru-av-fraz",
+    "page": 207,
+    "word": "Пересчитать рёбра (кости) кому,",
+    "was": "Лъукӏго",
+    "now": "Лъикӏго",
+    "by": "manual-review"
+  }
+]

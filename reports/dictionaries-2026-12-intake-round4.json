@@ -1,0 +1,2322 @@
+{
+  "date": "2026-12-20",
+  "round": 4,
+  "archive_sha256": "38c9b1844d360d625afe334f6738b2b773501a5816a362273dc58cadd016c375",
+  "sources": {
+    "avar-fraz": {
+      "entries": 2420,
+      "sha256": "aa6ec6ae5b0bd993fe6c378f85fbf33e11cc6194850e2113ef3b917ac1676537",
+      "empty_heads": [],
+      "latin_heads": [],
+      "empty_text": [],
+      "normalization_differences": [
+        {
+          "line": 5,
+          "page": 6,
+          "head": "АВЛАХЪАЛДЕ ЛЪИМ БИЧЧАРАБ МЕХАЛЪ ГӀУНКИКӀАЛ КИНИГИН",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 17,
+          "page": 8,
+          "head": "АЛЛАГЬАСУЛ ВАЛИ ГӀАДАВ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 18,
+          "page": 8,
+          "head": "АЛЛАГЬАСУЛ ХЪВАЙ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 39,
+          "page": 10,
+          "head": "АНКЬГО МЕГӀЕР БЕГИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 45,
+          "page": 11,
+          "head": "АХИР-КЪАДГИ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 51,
+          "page": 12,
+          "head": "АХИРАТАЛДЕ ИНЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 55,
+          "page": 12,
+          "head": "АХӀИ БАЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 60,
+          "page": 13,
+          "head": "БАГЪА ГЬАБИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. Гъазимирзоев",
+          "normalized": "ХI. Гъазимирзоев"
+        },
+        {
+          "line": 62,
+          "page": 13,
+          "head": "БАГЪАНА ГЬЕЧӀОГО",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 75,
+          "page": 14,
+          "head": "БАДИБ ЦӀА ПИРХИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 80,
+          "page": 15,
+          "head": "БАДИБ ЗАЗЛЪУН ХӀУНЧӀИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. Гъазимирзоев",
+          "normalized": "ХI. Гъазимирзоев"
+        },
+        {
+          "line": 81,
+          "page": 15,
+          "head": "БАДИСА БАДИБЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 95,
+          "page": 16,
+          "head": "БАКЪ КӀУТИИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 109,
+          "page": 18,
+          "head": "БАЛАГЬАЗ КЪВАЛ ЖЕМИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 120,
+          "page": 19,
+          "head": "БАЛЪГОЛЪИ ЦӀЕХЕЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 123,
+          "page": 20,
+          "head": "БАРКАТ БАХЪИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 131,
+          "page": 20,
+          "head": "БАХЪАРАБ ГЬУРИ ГӀАДИН",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀабибов",
+          "normalized": "ХI. ХӀабибов"
+        },
+        {
+          "line": 138,
+          "page": 21,
+          "head": "БАХӀС ГЬАБИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 183,
+          "page": 25,
+          "head": "БЕР ЩВЕЗАБИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ГӀарипов",
+          "normalized": "ХI. ГӀарипов"
+        },
+        {
+          "line": 202,
+          "page": 27,
+          "head": "БЕРЗУКЬА БИКЪИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 206,
+          "page": 27,
+          "head": "БЕРТИН БИХХИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.ХӀ. Шахтаманов",
+          "normalized": "ГӀ.ХI. Шахтаманов"
+        },
+        {
+          "line": 212,
+          "page": 28,
+          "head": "БЕСДАЛ ХУТӀИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 224,
+          "page": 29,
+          "head": "БЕТӀЕР ГӀАДАЛ ГЬАБИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 225,
+          "page": 29,
+          "head": "БЕТӀЕР ДАЛИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 253,
+          "page": 32,
+          "head": "БЕЦӀЛЪИ РЕХИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 261,
+          "page": 33,
+          "head": "БИ ЖУБАЗАБИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 263,
+          "page": 33,
+          "head": "БИ ТӀЕЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 264,
+          "page": 33,
+          "head": "БИ ХӀАЛАЛ ГЬАБИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 266,
+          "page": 33,
+          "head": "БИ ЦӀИВИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 267,
+          "page": 33,
+          "head": "БИ ЦӀУЛЕВ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 268,
+          "page": 33,
+          "head": "БИГЬА ГЬАБИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ГӀарипов",
+          "normalized": "ХI. ГӀарипов"
+        },
+        {
+          "line": 269,
+          "page": 33,
+          "head": "БИД ВИХХИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ.Шахтаманов",
+          "normalized": "ГӀ.-ХI.Шахтаманов"
+        },
+        {
+          "line": 274,
+          "page": 34,
+          "head": "БИДУЛ ХӀАКЪ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 277,
+          "page": 34,
+          "head": "БИДУЛЪ ГЬАНКЪИЗАБИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ГӀарипов",
+          "normalized": "ХI. ГӀарипов"
+        },
+        {
+          "line": 282,
+          "page": 35,
+          "head": "БИТӀ ККЕЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 301,
+          "page": 37,
+          "head": "БИЧАСУЛ ВАЛИ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 309,
+          "page": 38,
+          "head": "БОГӀОЦА МЕХТИЗЕ (ЦУЛЪИЗЕ)",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 323,
+          "page": 39,
+          "head": "БОРКЬАРАБ КОР",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ГӀарипов",
+          "normalized": "ХI. ГӀарипов"
+        },
+        {
+          "line": 332,
+          "page": 40,
+          "head": "БОХ БУХЬИНЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 347,
+          "page": 42,
+          "head": "БУХАРИ ТӀАГЪУР",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 361,
+          "page": 43,
+          "head": "ВАРИС ГЬЕЧӀОЛЪИ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 364,
+          "page": 44,
+          "head": "ВАССАЛАМ ВАКАЛАМ!",
+          "field": ".examples[0].av",
+          "current": "...дуда кинабго бихьана, кинабго лъала. Вассалам вакалам.\nГӀ.-ХӀ. Шахтаманов. Мугӏалимги мутагӏилги)",
+          "normalized": "...дуда кинабго бихьана, кинабго лъала. Вассалам вакалам.\nГӀ.-ХI. Шахтаманов. Мугӏалимги мутагӏилги)"
+        },
+        {
+          "line": 373,
+          "page": 44,
+          "head": "ВОХУЦА ХОЛАГО",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 374,
+          "page": 44,
+          "head": "ВУССУНАРЕБ САПАРАЛДЕ ТӀОВИТӀИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 382,
+          "page": 45,
+          "head": "ГАНЧӀИДА ГАМАЧӀ ТЕЧӀОГУН",
+          "field": ".examples[0].source",
+          "current": "(ГӀ.-ХӀ. Шахтаманов. Мугӏалимги мутагӏилги",
+          "normalized": "(ГӀ.-ХI. Шахтаманов. Мугӏалимги мутагӏилги"
+        },
+        {
+          "line": 422,
+          "page": 50,
+          "head": "ГЪОРКЬЕ РЕХИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. Гьарипов",
+          "normalized": "ХI. Гьарипов"
+        },
+        {
+          "line": 429,
+          "page": 50,
+          "head": "ГЪУГЪАБ ГЬАРАКЬ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. Гъазимирзоев",
+          "normalized": "ХI. Гъазимирзоев"
+        },
+        {
+          "line": 441,
+          "page": 52,
+          "head": "ГЬАКӀАН КӀАЛГУН",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 506,
+          "page": 59,
+          "head": "ГЬУДУЛЛЪИ ККВЕЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀабибов",
+          "normalized": "ХI. ХӀабибов"
+        },
+        {
+          "line": 508,
+          "page": 60,
+          "head": "ГЬУЖУМАЛЪ ИНЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ГӀарипов",
+          "normalized": "ХI. ГӀарипов"
+        },
+        {
+          "line": 512,
+          "page": 60,
+          "head": "ГЬУМЕР БУКӀИКӀУН",
+          "field": ".examples[0].author",
+          "current": "ХӀ. Гъазимирзоев",
+          "normalized": "ХI. Гъазимирзоев"
+        },
+        {
+          "line": 524,
+          "page": 62,
+          "head": "ГӀАДАДА КЪАД",
+          "field": ".examples[0].author",
+          "current": "ГӀ.ХӀ. Шахтаманов",
+          "normalized": "ГӀ.ХI. Шахтаманов"
+        },
+        {
+          "line": 544,
+          "page": 64,
+          "head": "ГӀАДЛУ ХВАРАВ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. Гъазимирзоев",
+          "normalized": "ХI. Гъазимирзоев"
+        },
+        {
+          "line": 550,
+          "page": 65,
+          "head": "ГӀАЖАЛ БАЛАГЬИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ-ХӀ",
+          "normalized": "ГӀ-ХI"
+        },
+        {
+          "line": 553,
+          "page": 65,
+          "head": "ГӀАЖАЛАЛДЕ БАДИЙ ГЬИМИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. Гъазимирзоев",
+          "normalized": "ХI. Гъазимирзоев"
+        },
+        {
+          "line": 576,
+          "page": 68,
+          "head": "1АМАЛ РЕКЪЕЗАБИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 578,
+          "page": 68,
+          "head": "1АМАЛ ХВАРАВ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 582,
+          "page": 69,
+          "head": "1АНСИТӀЕ КЪУЛАРАВ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. Гьазимирзоев",
+          "normalized": "ХI. Гьазимирзоев"
+        },
+        {
+          "line": 585,
+          "page": 69,
+          "head": "1АРАБ ЦӀАЛИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 604,
+          "page": 71,
+          "head": "ГӀЕМЕРАБ ЧЕД ЧӀАМИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 606,
+          "page": 72,
+          "head": "ГӀЕТӀ ТӀЕЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 627,
+          "page": 74,
+          "head": "ГӀИСИНАБ ГӀЕЛ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 646,
+          "page": 76,
+          "head": "ГӀОРКЬ ККВЕЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 647,
+          "page": 76,
+          "head": "ГӀОРЛЪУН ЧВАХИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. Гьазимирзоев",
+          "normalized": "ХI. Гьазимирзоев"
+        },
+        {
+          "line": 676,
+          "page": 79,
+          "head": "ДАНД БАЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ГӀарипов",
+          "normalized": "ХI. ГӀарипов"
+        },
+        {
+          "line": 685,
+          "page": 80,
+          "head": "ДИНАЛЪУЛ ВАЦ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 710,
+          "page": 83,
+          "head": "ДУНИЯЛ ХВАРАБ ЖО",
+          "field": ".examples[0].author",
+          "current": "ХӀ. Гарипов",
+          "normalized": "ХI. Гарипов"
+        },
+        {
+          "line": 712,
+          "page": 83,
+          "head": "ДУНИЯЛАЛЪУЛ РУКЪ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 726,
+          "page": 85,
+          "head": "ЖАНИВ ТӀАМИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 745,
+          "page": 87,
+          "head": "ЗАГӀИПАВ ЧИ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 764,
+          "page": 89,
+          "head": "ЗОБ БИХЪАРАБ ПИТНА",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 772,
+          "page": 90,
+          "head": "ЗУЛМУЯЛЪУЛ РАХСАЛ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. Гъазимирзоев",
+          "normalized": "ХI. Гъазимирзоев"
+        },
+        {
+          "line": 791,
+          "page": 92,
+          "head": "ИНСАП БУГЕВ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ",
+          "normalized": "ГӀ.-ХI"
+        },
+        {
+          "line": 802,
+          "page": 94,
+          "head": "ИШ ТӀАДЕ БОСИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 803,
+          "page": 94,
+          "head": "ИШАН БОСИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 808,
+          "page": 94,
+          "head": "КАК АХӀИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 818,
+          "page": 95,
+          "head": "КАРАНДА ЖЕМИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 870,
+          "page": 101,
+          "head": "КЕРЕН КВАНАЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 891,
+          "page": 104,
+          "head": "КУМЕК ГЬАРИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 897,
+          "page": 104,
+          "head": "КЪАДАЛЪ ЧӀВАРАБ МАГӀ ГӀАДИН",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀабибов",
+          "normalized": "ХI. ХӀабибов"
+        },
+        {
+          "line": 909,
+          "page": 106,
+          "head": "КЪАЛИ БУХИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ТӀ.-ХӀ. Шахтаманов",
+          "normalized": "ТӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 919,
+          "page": 107,
+          "head": "КЪАРАБ ЗАР КИНИГИН",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 924,
+          "page": 107,
+          "head": "КЪАСИГИ-КЪАДГИ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ГӀарипов",
+          "normalized": "ХI. ГӀарипов"
+        },
+        {
+          "line": 929,
+          "page": 107,
+          "head": "КЪВАЛАКЪ МИККИ БЕЖУЛЕВ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 944,
+          "page": 109,
+          "head": "КЪВАТӀУЛ ХАРБАЗУЛ ЦӀАДАКЬ РИЧЧИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 952,
+          "page": 110,
+          "head": "КЪЕЦ БАЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 961,
+          "page": 111,
+          "head": "КЪИСМАТ ГУРХӀИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 974,
+          "page": 112,
+          "head": "КЪО БУХӀУН",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 977,
+          "page": 113,
+          "head": "КЪО РЕХИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ГӀарипов",
+          "normalized": "ХI. ГӀарипов"
+        },
+        {
+          "line": 991,
+          "page": 115,
+          "head": "КЪОРОЛ ХУТӀИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ГӀарипов",
+          "normalized": "ХI. ГӀарипов"
+        },
+        {
+          "line": 1008,
+          "page": 117,
+          "head": "КЬАБИ ЩВЕЗАБИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1019,
+          "page": 118,
+          "head": "КЬВАРУН ВАКЪВАРАВ ГЬАРИМ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 1026,
+          "page": 119,
+          "head": "КЬИЛИ ЧӀВАЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 1030,
+          "page": 119,
+          "head": "КЬОДУХЪ ГЬИНЧӀЕБ ГӀОР ГӀАДИН",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀабибов",
+          "normalized": "ХI. ХӀабибов"
+        },
+        {
+          "line": 1031,
+          "page": 119,
+          "head": "КЬОЛОРАБ ЧУ ГӀАДИН",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1034,
+          "page": 120,
+          "head": "КЬУРАБАЛЪ НУХ КЬОСАРАБ БИС ГӀАДИН",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1038,
+          "page": 120,
+          "head": "КӀАЛ БАЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1052,
+          "page": 122,
+          "head": "КӀАЛ ЦУРАБ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1053,
+          "page": 122,
+          "head": "КӀАЛ ЦӀОРОЯВ!",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1089,
+          "page": 125,
+          "head": "КӀАРКЬАБИ БАГӀАРЛЪИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1137,
+          "page": 131,
+          "head": "ЛЪЕЛАЛ ХИЯЛАЗУЛ ЧОДА РЕКӀИНЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1138,
+          "page": 131,
+          "head": "ЛЪЕТӀА БЕЭНЛЪИ ГӀАДИН",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1152,
+          "page": 132,
+          "head": "ЛЪУГЬИНЧӀЕВ ВАС",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1154,
+          "page": 133,
+          "head": "МАГАРИЧ ГЬАБИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 1173,
+          "page": 135,
+          "head": "МАДАР ЛЪУГЬИНЕ",
+          "field": ".examples[0].source",
+          "current": "-ХӀ Шахтаманов. Мугӏалимги мутагӏилги",
+          "normalized": "-ХI Шахтаманов. Мугӏалимги мутагӏилги"
+        },
+        {
+          "line": 1242,
+          "page": 142,
+          "head": "МИЧӀИДА ТӀАД ХЬОНГӀАН ГӀЕМЕРАБ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 1261,
+          "page": 144,
+          "head": "МУГЪЗАДА БАКӀАБ ГЬИР БУГЕБ ГӀАДИН",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ГӀарипов",
+          "normalized": "ХI. ГӀарипов"
+        },
+        {
+          "line": 1266,
+          "page": 144,
+          "head": "МУНАГЬ ГЬАБИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1291,
+          "page": 147,
+          "head": "НАМУС БАЦӀЦӀАДГО",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ГӀарипов",
+          "normalized": "ХI. ГӀарипов"
+        },
+        {
+          "line": 1298,
+          "page": 148,
+          "head": "НАХ БАХИНЧӀОГО",
+          "field": ".examples[0].author",
+          "current": "ГӀ-ХӀ",
+          "normalized": "ГӀ-ХI"
+        },
+        {
+          "line": 1308,
+          "page": 149,
+          "head": "НАХЪАСАН ВАХЪИНЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ-ХӀ",
+          "normalized": "ГӀ-ХI"
+        },
+        {
+          "line": 1310,
+          "page": 149,
+          "head": "НАХЪЕ КЪАН ЧӀЕЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ГӀарипов",
+          "normalized": "ХI. ГӀарипов"
+        },
+        {
+          "line": 1326,
+          "page": 150,
+          "head": "НИЧ БИХХИЗАБИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1329,
+          "page": 151,
+          "head": "НИЯТ ГЬАБИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1332,
+          "page": 151,
+          "head": "НУГӀЛЪИ ГЬАБИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1355,
+          "page": 154,
+          "head": "ОЦ ГӀУНИГИ БАСИЛЪУН ВУКӀИНЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 1356,
+          "page": 154,
+          "head": "ПАГЬМУ БУГЕВ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1369,
+          "page": 155,
+          "head": "ПЕЧРОКЪОБ КИНИГИ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 1370,
+          "page": 155,
+          "head": "ПЕШКЕШ ГЬАБИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1371,
+          "page": 156,
+          "head": "ПИКРАБАЦА КОДОЙ ВОСАРАВ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1391,
+          "page": 157,
+          "head": "РАГЪУЛАЛ НУХАЛ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1398,
+          "page": 158,
+          "head": "РАГӀАД РЕХИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1416,
+          "page": 160,
+          "head": "РАГӀИ ТӀУБАЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1419,
+          "page": 160,
+          "head": "РАГӀИ ХВЕЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ГӀарипов",
+          "normalized": "ХI. ГӀарипов"
+        },
+        {
+          "line": 1421,
+          "page": 161,
+          "head": "РАГӀИ ЧӀЕЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 1425,
+          "page": 161,
+          "head": "РАЗИЛЪИ БАХЪИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1441,
+          "page": 163,
+          "head": "РАКӀ БАКЪВАЗАБИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 1449,
+          "page": 164,
+          "head": "РАКӀ БАЦӀЦӀАДАВ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ГӀарипов",
+          "normalized": "ХI. ГӀарипов"
+        },
+        {
+          "line": 1505,
+          "page": 170,
+          "head": "РАКӀ УНТУН ТӀАЛАБ ГЬАБИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ГӀарипов",
+          "normalized": "ХI. ГӀарипов"
+        },
+        {
+          "line": 1507,
+          "page": 170,
+          "head": "РАКӀ ХВЕЗАБИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 1517,
+          "page": 171,
+          "head": "РАКӀ ЧӀАРАВ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1538,
+          "page": 173,
+          "head": "РАКӀИЧӀЕЙ ГЬЕЧӀОЛЪИ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ГӀарипов",
+          "normalized": "ХI. ГӀарипов"
+        },
+        {
+          "line": 1540,
+          "page": 173,
+          "head": "РАМАЗАН МОЦӀ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1542,
+          "page": 173,
+          "head": "РАС ТӀЕЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 1554,
+          "page": 175,
+          "head": "РАХӀИМУ ГЬЕЧӀЕВ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1564,
+          "page": 176,
+          "head": "РЕКӀЕДА ХЪВАЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1603,
+          "page": 180,
+          "head": "РЕКӀЕЛЪ РОКЪИ ЧӀВАЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1629,
+          "page": 183,
+          "head": "РИГЬИН БИХХИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. Гъазимирзоев",
+          "normalized": "ХI. Гъазимирзоев"
+        },
+        {
+          "line": 1633,
+          "page": 183,
+          "head": "РИКӀКӀУНЕВ ГӀАЛИМЧИ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1634,
+          "page": 183,
+          "head": "РИСАЛАТ БИТӀИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1636,
+          "page": 184,
+          "head": "РИТӀУХЪАБ РАГӀИ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. Гъазимирзоев",
+          "normalized": "ХI. Гъазимирзоев"
+        },
+        {
+          "line": 1651,
+          "page": 185,
+          "head": "РОКЬУЛ ПИРИ",
+          "field": ".examples[0].av",
+          "current": "Гьаниб их букӏана жагадул гъотӏокь,\nДир каранлън рокьул пири пирхараб.\nГӀ.-ХӀ. Шахтаманов. Эхеде нухда)",
+          "normalized": "Гьаниб их букӏана жагадул гъотӏокь,\nДир каранлън рокьул пири пирхараб.\nГӀ.-ХI. Шахтаманов. Эхеде нухда)"
+        },
+        {
+          "line": 1653,
+          "page": 185,
+          "head": "РОКЬУЛ УНТИ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. Гъазимирзоев",
+          "normalized": "ХI. Гъазимирзоев"
+        },
+        {
+          "line": 1655,
+          "page": 186,
+          "head": "РОКЪУЛ ЦӀА",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1668,
+          "page": 187,
+          "head": "РОХЬ ГӀАДИН",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1694,
+          "page": 190,
+          "head": "РУХӀ КЬЕЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1701,
+          "page": 191,
+          "head": "САБРУЯЛЪ МУГЪ РЕХИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1713,
+          "page": 192,
+          "head": "САЛАМ БУССИНАБИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1728,
+          "page": 193,
+          "head": "СИХӀ ТУН",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1730,
+          "page": 193,
+          "head": "САНАЗУЛ ЗАНИ",
+          "field": ".examples[0].author",
+          "current": "ТӀ.-ХӀ. Шахтаманов",
+          "normalized": "ТӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1731,
+          "page": 194,
+          "head": "СОНАЛДАСА СОНАЛДЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 1746,
+          "page": 195,
+          "head": "ТАВАКАЛ ГЬАБИЗЕ (ТӀАМИЗЕ)",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ГӀарипов",
+          "normalized": "ХI. ГӀарипов"
+        },
+        {
+          "line": 1749,
+          "page": 196,
+          "head": "ТАВБУ ГЬАБИЗЕ",
+          "field": ".senses[0].comment",
+          "current": "(ТӀ.-ХӀ. Шахтаманов, Мугӏалимги мутагӏилги)",
+          "normalized": "(ТӀ.-ХI. Шахтаманов, Мугӏалимги мутагӏилги)"
+        },
+        {
+          "line": 1763,
+          "page": 197,
+          "head": "ТАЛИХӀАЛЪ МЕХТИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1779,
+          "page": 198,
+          "head": "ТОХ ТЕЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ГӀарипов",
+          "normalized": "ХI. ГӀарипов"
+        },
+        {
+          "line": 1781,
+          "page": 198,
+          "head": "ТОХАВ ЧИ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ГӀарипов",
+          "normalized": "ХI. ГӀарипов"
+        },
+        {
+          "line": 1787,
+          "page": 199,
+          "head": "ТУРКАБИ ХЪВАЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1818,
+          "page": 202,
+          "head": "ТӀАСА БЕР БОСИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1822,
+          "page": 203,
+          "head": "ТӀАСА КВЕР БОСУН ТЕЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 1827,
+          "page": 203,
+          "head": "ТӀАСАН ВОРЧӀУН ВУКИИНЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1832,
+          "page": 204,
+          "head": "ТӀАТӀАЛА КВЕРАЛ ЛЪУН ЧӀЕЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 1857,
+          "page": 206,
+          "head": "ТӀОХТӀАСАН КӀАЛЪАЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1872,
+          "page": 208,
+          "head": "УНТАРАБ ХӀИНЧӀИГӀАДИН",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ",
+          "normalized": "ГӀ.-ХI"
+        },
+        {
+          "line": 1884,
+          "page": 209,
+          "head": "УРГЪЕЛ ЧӀВАН",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 1907,
+          "page": 212,
+          "head": "ХАБАР ТӀАДЕ ЩВЕЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 1909,
+          "page": 212,
+          "head": "ХАБАР ХАЛАТ ГЬАБИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 1915,
+          "page": 213,
+          "head": "ХАБАР-КӀАЛАЛДА РУКӀИНЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 1940,
+          "page": 215,
+          "head": "ХАНЛЪУН ЛЪУГЬИНЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1959,
+          "page": 217,
+          "head": "ХВАЛИЛ КӀИЧӀ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. Гьайзимирзоев",
+          "normalized": "ХI. Гьайзимирзоев"
+        },
+        {
+          "line": 1960,
+          "page": 217,
+          "head": "ХВАЛИЛ ЦӀА БАКИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1976,
+          "page": 219,
+          "head": "ХИЯЛАЗ ХУР БЕКЬИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 1999,
+          "page": 221,
+          "head": "ХЪАМАЛ ГЬАБИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ГӀарипов",
+          "normalized": "ХI. ГӀарипов"
+        },
+        {
+          "line": 2000,
+          "page": 221,
+          "head": "ХЪАНДА КЪО",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 2033,
+          "page": 225,
+          "head": "ХЬАГИНИСА ГЕЛГӀАНГИ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 2050,
+          "page": 226,
+          "head": "ХӀАЙРАН ГЬАВИЗЕ (ХӀАЙРАНЛЪИЗАВИЗЕ)",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ГӀарипов",
+          "normalized": "ХI. ГӀарипов"
+        },
+        {
+          "line": 2062,
+          "page": 127,
+          "head": "ХӀАЛ ДАГЪЛЪУН",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 2081,
+          "page": 229,
+          "head": "ХӀАЛАЛ ГЬАБИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 2097,
+          "page": 231,
+          "head": "ХӀАРП АБИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀабибов",
+          "normalized": "ХI. ХӀабибов"
+        },
+        {
+          "line": 2111,
+          "page": 232,
+          "head": "ХӀЕЖ БОРХИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 2118,
+          "page": 233,
+          "head": "ХӀЕТӀЕ БАХЪИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 2119,
+          "page": 233,
+          "head": "ХӀЕТӀ ХЕХ ГЬАБИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 2127,
+          "page": 234,
+          "head": "ХӀИНКЪИГУН ДАНДЧӀВАЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 2129,
+          "page": 234,
+          "head": "ХӀОРАБ РАГӀИ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 2202,
+          "page": 241,
+          "head": "ЦӀАНИ МАГӀАРДЕ РАХИНЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 2208,
+          "page": 241,
+          "head": "ЦӀАР ИНЕ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ГӀарипов",
+          "normalized": "ХI. ГӀарипов"
+        },
+        {
+          "line": 2210,
+          "page": 241,
+          "head": "ЦӀАР КЪАНДА ХЪВАЯВ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. Гьазимирзоев",
+          "normalized": "ХI. Гьазимирзоев"
+        },
+        {
+          "line": 2212,
+          "page": 242,
+          "head": "ЦӀАР МАШГЪУРЛИЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 2230,
+          "page": 243,
+          "head": "ЦӀОБ ЛЪЕЗЕ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 2235,
+          "page": 244,
+          "head": "ЦӀОДОРАБ ГӀИН",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 2259,
+          "page": 246,
+          "head": "ЧАРАМУЛ РАКӀ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ГӀарипов",
+          "normalized": "ХI. ГӀарипов"
+        },
+        {
+          "line": 2295,
+          "page": 250,
+          "head": "ЧОЛ БАГЬАЯБ РАГӀИ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 2317,
+          "page": 252,
+          "head": "ЧӀАРАБ ГЬОБО ГӀАДИН",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 2319,
+          "page": 252,
+          "head": "ЧӀАХӀ ГӀАДАВ",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 2343,
+          "page": 255,
+          "head": "ЧӀЕР БАРСУЛЕБ ГӀАДИН",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 2358,
+          "page": 256,
+          "head": "ШАВКЪ БАЧӀУН (ЩУН)",
+          "field": ".examples[0].author",
+          "current": "ГӀ.-ХӀ. Шахтаманов",
+          "normalized": "ГӀ.-ХI. Шахтаманов"
+        },
+        {
+          "line": 2389,
+          "page": 259,
+          "head": "ЩУЛИЯБ РАГӀИ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. ХӀажиев",
+          "normalized": "ХI. ХӀажиев"
+        },
+        {
+          "line": 2402,
+          "page": 260,
+          "head": "ЯЗИХЪАБ ЯШАВ",
+          "field": ".examples[0].author",
+          "current": "ХӀ. Гьазимирзоев",
+          "normalized": "ХI. Гьазимирзоев"
+        }
+      ],
+      "long_source_candidates": [],
+      "empty_av_candidates": [],
+      "colophon_candidates": [],
+      "repeated_sense_numbers": [],
+      "bad_content": [],
+      "non_avar_head_letters": []
+    },
+    "gamzatov": {
+      "entries": 2264,
+      "sha256": "a99cf48cb00dbb49bf27c650188d46f60f8645b65fe9965d5bef9c55407c7bd1",
+      "empty_heads": [],
+      "latin_heads": [],
+      "empty_text": [
+        {
+          "line": 1779,
+          "page": 350,
+          "head": "ХАДУБ ХӀУРГИ ХЪВАН",
+          "field": ".senses[0].text"
+        }
+      ],
+      "normalization_differences": [],
+      "long_source_candidates": [],
+      "empty_av_candidates": [],
+      "colophon_candidates": [],
+      "repeated_sense_numbers": [],
+      "bad_content": [],
+      "non_avar_head_letters": []
+    },
+    "magna": {
+      "entries": 4938,
+      "sha256": "b228bcd03d799c60c85cee0e5293405d6d1891775c32820b7970ce963155b8cd",
+      "empty_heads": [],
+      "latin_heads": [],
+      "empty_text": [],
+      "normalization_differences": [
+        {
+          "line": 211,
+          "page": 22,
+          "head": "АНКЪ",
+          "field": ".examples[0].labels[0]",
+          "current": "И.ГӀ.-ХӀ.",
+          "normalized": "И.ГӀ.-ХI."
+        },
+        {
+          "line": 469,
+          "page": 35,
+          "head": "БАЗА́РГАН",
+          "field": ".examples[1].av",
+          "current": "Мун йиго цӏакъай купец, КӀаз босизе рес гьечӏей (ЦӀ.ХӀ.). Даранчи живилан, базаралда чӏун, Бичулел чагӏазул босун, бичула",
+          "normalized": "Мун йиго цӏакъай купец, КӀаз босизе рес гьечӏей (ЦӀ.ХI.). Даранчи живилан, базаралда чӏун, Бичулел чагӏазул босун, бичула"
+        },
+        {
+          "line": 939,
+          "page": 69,
+          "head": "ВАТА́Н",
+          "field": ".examples[1].labels[0]",
+          "current": "Щ.ХӀ.",
+          "normalized": "Щ.ХI."
+        },
+        {
+          "line": 1081,
+          "page": 81,
+          "head": "ГАЖА́ХАРАБ",
+          "field": ".examples[1].labels[0]",
+          "current": "Щ.ХӀ.",
+          "normalized": "Щ.ХI."
+        },
+        {
+          "line": 1126,
+          "page": 86,
+          "head": "ГВА́НЧАБ",
+          "field": ".examples[0].labels[0]",
+          "current": "З.ХӀ.",
+          "normalized": "З.ХI."
+        },
+        {
+          "line": 1182,
+          "page": 90,
+          "head": "ГУРЖИ́ЯЛ",
+          "field": ".examples[0].labels[0]",
+          "current": "ХӀ. Гъазимирзаев",
+          "normalized": "ХI. Гъазимирзаев"
+        },
+        {
+          "line": 1297,
+          "page": 101,
+          "head": "ГЪУГЪА́ДИ",
+          "field": ".examples[0].labels[0]",
+          "current": "И. ГӀ-ХӀ.",
+          "normalized": "И. ГӀ-ХI."
+        },
+        {
+          "line": 1527,
+          "page": 123,
+          "head": "ГӀАДР́А",
+          "field": ".examples[1].labels[0]",
+          "current": "И.ГӀ.-ХӀ.",
+          "normalized": "И.ГӀ.-ХI."
+        },
+        {
+          "line": 1693,
+          "page": 138,
+          "head": "ГӀИНТӀИ́",
+          "field": ".examples[0].av",
+          "current": "Жеги мугӏурул тӏогьиб гӏазу букӏаго, ГӀинтӏи тӏегьан буго ахалъабазда (Р.ХӀ.). ГӀинтӏиги розаги – вацги яцги",
+          "normalized": "Жеги мугӏурул тӏогьиб гӏазу букӏаго, ГӀинтӏи тӏегьан буго ахалъабазда (Р.ХI.). ГӀинтӏиги розаги – вацги яцги"
+        },
+        {
+          "line": 1725,
+          "page": 141,
+          "head": "ГӀОНО́",
+          "field": ".senses[0].text",
+          "current": "гьурмадул ццунтӏел, берцинай ясалъул багӏараб кӏаркьен (гӏ.м. щека). ГӀанаби, гӏоноялъул. КӀаркьаби багӏарлъун, гӏанаби кӏутӏун (х.к.). КӀаркьада букӏуна гохӏккараб гӏоно (аби). ГӀанаби багӏарай, берал чӏегӏерай, Чалгӏаде еццичӏо мун дир кучӏдузулъ (З.ХӀ.).",
+          "normalized": "гьурмадул ццунтӏел, берцинай ясалъул багӏараб кӏаркьен (гӏ.м. щека). ГӀанаби, гӏоноялъул. КӀаркьаби багӏарлъун, гӏанаби кӏутӏун (х.к.). КӀаркьада букӏуна гохӏккараб гӏоно (аби). ГӀанаби багӏарай, берал чӏегӏерай, Чалгӏаде еццичӏо мун дир кучӏдузулъ (З.ХI.)."
+        },
+        {
+          "line": 1901,
+          "page": 154,
+          "head": "ЖАЛ",
+          "field": ".examples[0].labels[0]",
+          "current": "Щ.ХӀ.",
+          "normalized": "Щ.ХI."
+        },
+        {
+          "line": 1907,
+          "page": 155,
+          "head": "ЖАНА́ХӀ",
+          "field": ".word",
+          "current": "ЖАНА́ХӀ",
+          "normalized": "ЖАНА́ХI"
+        },
+        {
+          "line": 1974,
+          "page": 160,
+          "head": "ЗАХӀМА́ЛЪИ",
+          "field": ".examples[1].labels[0]",
+          "current": "И.ГӀ.-ХӀ.",
+          "normalized": "И.ГӀ.-ХI."
+        },
+        {
+          "line": 2092,
+          "page": 168,
+          "head": "ИЯ́ХӀ",
+          "field": ".word",
+          "current": "ИЯ́ХӀ",
+          "normalized": "ИЯ́ХI"
+        },
+        {
+          "line": 2279,
+          "page": 182,
+          "head": "КЪАБИ́ХӀ",
+          "field": ".word",
+          "current": "КЪАБИ́ХӀ",
+          "normalized": "КЪАБИ́ХI"
+        },
+        {
+          "line": 2328,
+          "page": 186,
+          "head": "КЪАПИ́ЛА",
+          "field": ".examples[0].labels[0]",
+          "current": "З.ХӀ.",
+          "normalized": "З.ХI."
+        },
+        {
+          "line": 2450,
+          "page": 195,
+          "head": "КЪУРЪА́Н",
+          "field": ".examples[1].labels[0]",
+          "current": "ГӀ.ХӀ.",
+          "normalized": "ГӀ.ХI."
+        },
+        {
+          "line": 2460,
+          "page": 197,
+          "head": "КЬАЛ",
+          "field": ".examples[2].labels[0]",
+          "current": "ХӀ.Гъ.",
+          "normalized": "ХI.Гъ."
+        },
+        {
+          "line": 2637,
+          "page": 210,
+          "head": "ЛА́МПА",
+          "field": ".examples[0].labels[0]",
+          "current": "Щ.ХӀ.",
+          "normalized": "Щ.ХI."
+        },
+        {
+          "line": 2698,
+          "page": 214,
+          "head": "ЛЪАЛКӀ",
+          "field": ".examples[0].av",
+          "current": "Гъазда буго гӏанкӏил лъалкӏ (Р.ХӀ.). Лъалкӏ бачине лъани, бисги батила",
+          "normalized": "Гъазда буго гӏанкӏил лъалкӏ (Р.ХI.). Лъалкӏ бачине лъани, бисги батила"
+        },
+        {
+          "line": 2708,
+          "page": 215,
+          "head": "ЛЪАМИ",
+          "field": ".examples[0].av",
+          "current": "Нижеда гьорлъ ругел гъулби рихъулиш, Гъурун ран лълъурдулгун, лъамун рачӏиалгун (ЦӀ.ХӀ.). Хъандаяб гьайил рачӏиги, лъамизабуна",
+          "normalized": "Нижеда гьорлъ ругел гъулби рихъулиш, Гъурун ран лълъурдулгун, лъамун рачӏиалгун (ЦӀ.ХI.). Хъандаяб гьайил рачӏиги, лъамизабуна"
+        },
+        {
+          "line": 2772,
+          "page": 219,
+          "head": "МАГЪА́ЛО",
+          "field": ".examples[1].labels[0]",
+          "current": "З.ХӀ.",
+          "normalized": "З.ХI."
+        },
+        {
+          "line": 2854,
+          "page": 225,
+          "head": "МАТА́ХӀ",
+          "field": ".word",
+          "current": "МАТА́ХӀ",
+          "normalized": "МАТА́ХI"
+        },
+        {
+          "line": 2874,
+          "page": 227,
+          "head": "МА́ХӀ БА́ХЪИНЕ",
+          "field": ".word",
+          "current": "МА́ХӀ БА́ХЪИНЕ",
+          "normalized": "МА́ХI БА́ХЪИНЕ"
+        },
+        {
+          "line": 2893,
+          "page": 228,
+          "head": "МА́ЧӀАБ",
+          "field": ".examples[0].labels[0]",
+          "current": "И.ГӀ.-ХӀ.",
+          "normalized": "И.ГӀ.-ХI."
+        },
+        {
+          "line": 2998,
+          "page": 236,
+          "head": "МУГЪ",
+          "field": ".examples[1].labels[0]",
+          "current": "ЦӀИ.ХӀ.",
+          "normalized": "ЦӀИ.ХI."
+        },
+        {
+          "line": 3058,
+          "page": 240,
+          "head": "НАКӀКӀ",
+          "field": ".examples[0].labels[0]",
+          "current": "И.ГӀ.-ХӀ.",
+          "normalized": "И.ГӀ.-ХI."
+        },
+        {
+          "line": 3077,
+          "page": 242,
+          "head": "НАТӀУ́ХӀ",
+          "field": ".word",
+          "current": "НАТӀУ́ХӀ",
+          "normalized": "НАТӀУ́ХI"
+        },
+        {
+          "line": 3210,
+          "page": 252,
+          "head": "ПАРЧЧА́ХӀ",
+          "field": ".word",
+          "current": "ПАРЧЧА́ХӀ",
+          "normalized": "ПАРЧЧА́ХI"
+        },
+        {
+          "line": 3396,
+          "page": 265,
+          "head": "РАЧӀ",
+          "field": ".examples[0].labels[0]",
+          "current": "Щ.ХӀ.",
+          "normalized": "Щ.ХI."
+        },
+        {
+          "line": 3622,
+          "page": 281,
+          "head": "САЛА́ХӀ ГЬАБИЗЕ",
+          "field": ".word",
+          "current": "САЛА́ХӀ ГЬАБИЗЕ",
+          "normalized": "САЛА́ХI ГЬАБИЗЕ"
+        },
+        {
+          "line": 3699,
+          "page": 286,
+          "head": "СИЯ́ХӀ",
+          "field": ".word",
+          "current": "СИЯ́ХӀ",
+          "normalized": "СИЯ́ХI"
+        },
+        {
+          "line": 3789,
+          "page": 292,
+          "head": "ТАПТА́Р",
+          "field": ".examples[0].labels[0]",
+          "current": "З.ХӀ.",
+          "normalized": "З.ХI."
+        },
+        {
+          "line": 3792,
+          "page": 292,
+          "head": "ТАРА́ХӀ",
+          "field": ".word",
+          "current": "ТАРА́ХӀ",
+          "normalized": "ТАРА́ХI"
+        },
+        {
+          "line": 4015,
+          "page": 308,
+          "head": "ТӀУТӀ",
+          "field": ".examples[0].labels[0]",
+          "current": "И.ГӀ.-ХӀ.",
+          "normalized": "И.ГӀ.-ХI."
+        },
+        {
+          "line": 4189,
+          "page": 319,
+          "head": "ХУ́ЛЖАЛ",
+          "field": ".examples[0].labels[0]",
+          "current": "ХӀ.Г.",
+          "normalized": "ХI.Г."
+        },
+        {
+          "line": 4285,
+          "page": 325,
+          "head": "ХЪИРМИ́З",
+          "field": ".examples[0].labels[0]",
+          "current": "Залов ХӀ.",
+          "normalized": "Залов ХI."
+        },
+        {
+          "line": 4441,
+          "page": 333,
+          "head": "ХӀЕНЕ́ХӀ",
+          "field": ".word",
+          "current": "ХӀЕНЕ́ХӀ",
+          "normalized": "ХӀЕНЕ́ХI"
+        },
+        {
+          "line": 4557,
+          "page": 340,
+          "head": "ЦӀАХӀИ́Л",
+          "field": ".examples[0].labels[0]",
+          "current": "И.ГӀ-ХӀ.",
+          "normalized": "И.ГӀ-ХI."
+        },
+        {
+          "line": 4677,
+          "page": 347,
+          "head": "ЧИРА́ХЪ",
+          "field": ".senses[0].text",
+          "current": "нартица бакизе гьабураб чирахъ (гӏ.м. лампа). ЦӀорол лампаялъул нур бугониги, Нилъерго шиша лъикӏ, щекъерги бухьун (ЦӀ.ХӀ.).",
+          "normalized": "нартица бакизе гьабураб чирахъ (гӏ.м. лампа). ЦӀорол лампаялъул нур бугониги, Нилъерго шиша лъикӏ, щекъерги бухьун (ЦӀ.ХI.)."
+        },
+        {
+          "line": 4882,
+          "page": 359,
+          "head": "ЯЗИ́ХЪАБ",
+          "field": ".senses[0].text",
+          "current": "мискинаб, гурхӏараб хӏал, кумекгьечӏольи (гӏ.м. беспомощность). Гурхӏараб хӏал буго хӏабашиязул (ЦӀ.ХӀ.).",
+          "normalized": "мискинаб, гурхӏараб хӏал, кумекгьечӏольи (гӏ.м. беспомощность). Гурхӏараб хӏал буго хӏабашиязул (ЦӀ.ХI.)."
+        },
+        {
+          "line": 4897,
+          "page": 360,
+          "head": "ЯЛ",
+          "field": ".examples[0].labels[0]",
+          "current": "З.ХӀ.",
+          "normalized": "З.ХI."
+        },
+        {
+          "line": 4928,
+          "page": 362,
+          "head": "Я́ХӀ",
+          "field": ".word",
+          "current": "Я́ХӀ",
+          "normalized": "Я́ХI"
+        }
+      ],
+      "long_source_candidates": [],
+      "empty_av_candidates": [],
+      "colophon_candidates": [],
+      "repeated_sense_numbers": [],
+      "bad_content": [],
+      "non_avar_head_letters": []
+    },
+    "paremii": {
+      "entries": 9935,
+      "sha256": "ba52c5a8f79ebea68da64456edd46369f9be75de30dee764b156358ba10bb2a5",
+      "empty_heads": [],
+      "latin_heads": [],
+      "empty_text": [],
+      "normalization_differences": [],
+      "long_source_candidates": [],
+      "empty_av_candidates": [],
+      "colophon_candidates": [],
+      "repeated_sense_numbers": [],
+      "bad_content": [],
+      "non_avar_head_letters": []
+    },
+    "ru-av-fraz": {
+      "entries": 2195,
+      "sha256": "2e9c6f0f495c1af7c54b5a3e0833a9eafff23600318d137fc670023310e480aa",
+      "empty_heads": [],
+      "latin_heads": [],
+      "empty_text": [],
+      "normalization_differences": [],
+      "long_source_candidates": [],
+      "empty_av_candidates": [],
+      "colophon_candidates": [],
+      "repeated_sense_numbers": [],
+      "bad_content": [],
+      "non_avar_head_letters": []
+    }
+  },
+  "gamzatov_truncated_exact_title_continuations": [],
+  "magna_breve_to_plain_u_candidates": [
+    {
+      "line": 857,
+      "page": 64,
+      "old_head": "БЎГИЗЕ",
+      "head": "БУГИЗЕ"
+    },
+    {
+      "line": 858,
+      "page": 64,
+      "old_head": "БЎГИИ",
+      "head": "БУГИИ"
+    },
+    {
+      "line": 859,
+      "page": 64,
+      "old_head": "БУДЎН",
+      "head": "БУДУН"
+    },
+    {
+      "line": 862,
+      "page": 64,
+      "old_head": "БЎКЪИ",
+      "head": "БУКЪИ"
+    },
+    {
+      "line": 863,
+      "page": 64,
+      "old_head": "БЎКӀАРАБ",
+      "head": "БУКӀАРАБ"
+    },
+    {
+      "line": 864,
+      "page": 64,
+      "old_head": "БЎКӀКИИН",
+      "head": "БУКӀКИИН"
+    },
+    {
+      "line": 872,
+      "page": 64,
+      "old_head": "БУРБЎТИИ",
+      "head": "БУРБУТИИ"
+    },
+    {
+      "line": 873,
+      "page": 64,
+      "old_head": "БЎРИЗЕ",
+      "head": "БУРИЗЕ"
+    },
+    {
+      "line": 876,
+      "page": 65,
+      "old_head": "БЎРДИ",
+      "head": "БУРДИ"
+    },
+    {
+      "line": 877,
+      "page": 65,
+      "old_head": "БЎРДИ",
+      "head": "БУРДИ"
+    },
+    {
+      "line": 878,
+      "page": 65,
+      "old_head": "БЎРДИТИИЛ",
+      "head": "БУРДИТИИЛ"
+    },
+    {
+      "line": 879,
+      "page": 65,
+      "old_head": "БЎРДУЛ",
+      "head": "БУРДУЛ"
+    },
+    {
+      "line": 882,
+      "page": 65,
+      "old_head": "БЎССИЗЕ",
+      "head": "БУССИЗЕ"
+    },
+    {
+      "line": 883,
+      "page": 65,
+      "old_head": "БЎССИНЕ",
+      "head": "БУССИНЕ"
+    },
+    {
+      "line": 884,
+      "page": 65,
+      "old_head": "БЎСУРБАНЧИ",
+      "head": "БУСУРБАНЧИ"
+    },
+    {
+      "line": 887,
+      "page": 65,
+      "old_head": "БЎХХИЗЕ",
+      "head": "БУХХИЗЕ"
+    },
+    {
+      "line": 889,
+      "page": 65,
+      "old_head": "БЎХЪИЗЕ",
+      "head": "БУХЪИЗЕ"
+    },
+    {
+      "line": 890,
+      "page": 65,
+      "old_head": "БЎХЬЕН",
+      "head": "БУХЬЕН"
+    },
+    {
+      "line": 891,
+      "page": 65,
+      "old_head": "БЎХЬИНЕ",
+      "head": "БУХЬИНЕ"
+    },
+    {
+      "line": 892,
+      "page": 65,
+      "old_head": "БЎХЬАРАБ",
+      "head": "БУХЬАРАБ"
+    },
+    {
+      "line": 893,
+      "page": 66,
+      "old_head": "БЎХӀАРАБ",
+      "head": "БУХӀАРАБ"
+    },
+    {
+      "line": 894,
+      "page": 66,
+      "old_head": "БЎХӀИ",
+      "head": "БУХӀИ"
+    },
+    {
+      "line": 895,
+      "page": 66,
+      "old_head": "БЎЦИЗЕ",
+      "head": "БУЦИЗЕ"
+    },
+    {
+      "line": 896,
+      "page": 66,
+      "old_head": "БУЦЎР",
+      "head": "БУЦУР"
+    },
+    {
+      "line": 898,
+      "page": 66,
+      "old_head": "БЎЦӀАЛАБГО",
+      "head": "БУЦӀАЛАБГО"
+    },
+    {
+      "line": 899,
+      "page": 66,
+      "old_head": "БЎЦӀИН",
+      "head": "БУЦӀИН"
+    },
+    {
+      "line": 900,
+      "page": 66,
+      "old_head": "БУЦӀЎХӀУН",
+      "head": "БУЦӀУХӀУН"
+    },
+    {
+      "line": 901,
+      "page": 66,
+      "old_head": "БЎЧЧИН",
+      "head": "БУЧЧИН"
+    },
+    {
+      "line": 1172,
+      "page": 90,
+      "old_head": "ГЎККИЗЕ",
+      "head": "ГУККИЗЕ"
+    },
+    {
+      "line": 1183,
+      "page": 91,
+      "old_head": "ГЎРИ",
+      "head": "ГУРИ"
+    },
+    {
+      "line": 1187,
+      "page": 91,
+      "old_head": "ГЎЧАБ",
+      "head": "ГУЧАБ"
+    },
+    {
+      "line": 1188,
+      "page": 91,
+      "old_head": "ГЎЧЛЪИ",
+      "head": "ГУЧЛЪИ"
+    },
+    {
+      "line": 1471,
+      "page": 119,
+      "old_head": "ГЬЎСИ",
+      "head": "ГЬУСИ"
+    },
+    {
+      "line": 1472,
+      "page": 119,
+      "old_head": "ГЬУЪРЎЛ",
+      "head": "ГЬУЪРУЛ"
+    },
+    {
+      "line": 1473,
+      "page": 119,
+      "old_head": "ГЬУЪРЎЗУЛ ЎНТИ",
+      "head": "ГЬУЪРУЗУЛ УНТИ"
+    },
+    {
+      "line": 1738,
+      "page": 142,
+      "old_head": "ГӀЎБИЛАБ",
+      "head": "ГӀУБИЛАБ"
+    },
+    {
+      "line": 1739,
+      "page": 142,
+      "old_head": "ГӀЎДГО",
+      "head": "ГӀУДГО"
+    },
+    {
+      "line": 2276,
+      "page": 181,
+      "old_head": "КЎЦБЕРЦИН",
+      "head": "КУЦБЕРЦИН"
+    },
+    {
+      "line": 2277,
+      "page": 181,
+      "old_head": "КЎЦКВЕШ",
+      "head": "КУЦКВЕШ"
+    },
+    {
+      "line": 2284,
+      "page": 182,
+      "old_head": "КЪАВЎДА",
+      "head": "КЪАВУДА"
+    },
+    {
+      "line": 2285,
+      "page": 182,
+      "old_head": "КЪАВЎ",
+      "head": "КЪАВУ"
+    },
+    {
+      "line": 2286,
+      "page": 182,
+      "old_head": "КЪАВЎЛЪ",
+      "head": "КЪАВУЛЪ"
+    },
+    {
+      "line": 2522,
+      "page": 202,
+      "old_head": "КӀАЛ БЎХЬИНЕ",
+      "head": "КӀАЛ БУХЬИНЕ"
+    },
+    {
+      "line": 2530,
+      "page": 202,
+      "old_head": "КӀАЛЎХЪЧӀИА",
+      "head": "КӀАЛУХЪЧӀИА"
+    },
+    {
+      "line": 3022,
+      "page": 238,
+      "old_head": "МУХЪЛЎКЪАБ",
+      "head": "МУХЪЛУКЪАБ"
+    },
+    {
+      "line": 3024,
+      "page": 238,
+      "old_head": "МУХӀЎР",
+      "head": "МУХӀУР"
+    },
+    {
+      "line": 3025,
+      "page": 238,
+      "old_head": "МУХӀЎР-ХӀАТ",
+      "head": "МУХӀУР-ХӀАТ"
+    },
+    {
+      "line": 3044,
+      "page": 239,
+      "old_head": "НАЗЎК",
+      "head": "НАЗУК"
+    },
+    {
+      "line": 3130,
+      "page": 246,
+      "old_head": "НЎСЦӀУЛ",
+      "head": "НУСЦӀУЛ"
+    },
+    {
+      "line": 3222,
+      "page": 252,
+      "old_head": "ПАХЬЎКЪЕБЕД",
+      "head": "ПАХЬУКЪЕБЕД"
+    },
+    {
+      "line": 4196,
+      "page": 319,
+      "old_head": "ХУРЎКЪАБ",
+      "head": "ХУРУКЪАБ"
+    },
+    {
+      "line": 4892,
+      "page": 360,
+      "old_head": "ЯКЪЎТ",
+      "head": "ЯКЪУТ"
+    }
+  ],
+  "gamzatov_round3_expected_continuations_restored": 129
+}
