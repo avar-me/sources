@@ -188,8 +188,14 @@ def apply_overrides(book: str, rows: list[dict]) -> int:
         if o["book"] != book:
             continue
         key = normalize_text(o["key"])
-        for e in rows:
+        for index, e in enumerate(rows):
             if e.get("page") == o["page"] and (e.get("word") or e.get("phrase")) == key:
+                if "replace_with" in o:
+                    rows[index:index + 1] = json.loads(
+                        normalize_text(json.dumps(o["replace_with"], ensure_ascii=False))
+                    )
+                    n += 1
+                    break
                 for path, value in o["set"].items():
                     cur = e
                     parts = path.split(".")
