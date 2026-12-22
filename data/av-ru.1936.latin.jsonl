@@ -508,7 +508,7 @@
 {"word": "bekize", "forms": ["bekize"], "senses": [{"text": "лома́ть, разбива́ть", "comment": "Знак * в источнике: изменяемый родовой признак", "examples": [{"av": "ķi-bekize", "ru": "сгиба́ть попола́м."}]}], "source": "av-ru.1936"}
 {"word": "beķ", "forms": ["beķ", "beķal", "buķdul", "beķisa"], "senses": [{"text": "пу́говица, ба́бка", "comment": "в игре́ в ба́бки", "examples": [{"av": "beķ baze", "ru": "застёгивать пу́говицу"}, {"av": "buķdul harize, buķdusa harize, beķ reççi h.", "ru": "игра́ть в ба́бки."}]}, {"labels": ["эргативный падеж"], "forms": ["beķisa"]}], "source": "av-ru.1936"}
 {"word": "beķede", "forms": ["beķede"], "senses": [{"text": "взаймы́", "labels": ["направительный падеж"], "examples": [{"av": "beķede bosize", "ru": "бра́ть взаймы́."}]}], "see_also": [{"target": "qeze", "kind": "compare"}], "source": "av-ru.1936"}
-{"word": "beķiķiç", "forms": ["beķiķiç", "beķiķiçal"], "senses": [{"text": "пү́говица и пе́тля."}], "see_also": [{"target": "beķ", "kind": "compare"}, {"target": "ķiç", "kind": "compare"}], "source": "av-ru.1936"}
+{"word": "beķiķiç", "forms": ["beķiķiç", "beķiķiçal"], "senses": [{"text": "пу́говица и пе́тля."}], "see_also": [{"target": "beķ", "kind": "compare"}, {"target": "ķiç", "kind": "compare"}], "source": "av-ru.1936"}
 {"word": "bel", "forms": ["bel", "belal", "buldul", "bolosa"], "senses": [{"text": "лопа́та."}, {"labels": ["эргативный падеж"], "forms": ["bolosa"]}], "source": "av-ru.1936"}
 {"word": "Belgija", "forms": ["Belgija"], "senses": [{"text": "Бе́льгия", "examples": [{"av": "belgijab", "ru": "бельги́йский."}]}], "source": "av-ru.1936"}
 {"word": "belgilijab", "forms": ["belgilijab"], "senses": [{"text": "изве́стный", "labels": ["тюркское происхождение"], "examples": [{"av": "belgilijab ci", "ru": "положи́тельный челове́к."}]}], "source": "av-ru.1936"}
@@ -3371,7 +3371,7 @@
 {"word": "ķvaħal", "spelling_forms": ["ķvaħal", "ķvaħab"], "senses": [{"text": "лени́вый."}], "see_also": [{"target": "ķuħal", "kind": "compare"}], "source": "av-ru.1936"}
 {"word": "ķvaħalļi", "forms": ["ķvaħalļi"], "see_also": [{"target": "ķvaħ", "kind": "spelling"}], "source": "av-ru.1936"}
 {"word": "ķvaħalļize", "forms": ["ķvaħalļize"], "senses": [{"text": "лени́ться."}], "source": "av-ru.1936"}
-{"word": "ķvaħarşş", "forms": ["ķvaħarşş", "ķvaħaşş", "ķvaħa(r)şşal"], "spelling_forms": ["ķvaħarşş", "ķvaħaşş"], "senses": [{"text": "ве́тка, ветвь, ростӀок, побе́г."}], "source": "av-ru.1936"}
+{"word": "ķvaħarşş", "forms": ["ķvaħarşş", "ķvaħaşş", "ķvaħa(r)şşal"], "spelling_forms": ["ķvaħarşş", "ķvaħaşş"], "senses": [{"text": "ве́тка, ветвь, росток, побе́г."}], "source": "av-ru.1936"}
 {"word": "ķvanzab", "forms": ["ķvanzab"], "senses": [{"text": "густо́й.", "comment": "о ле́се, ше́рсти"}], "source": "av-ru.1936"}
 {"word": "ķvar", "forms": ["ķvar"], "senses": [{"text": "на́добность, нужда́, потре́бность", "examples": [{"av": "ķvar h.", "ru": "удовлетворя́ть потре́бность; де́йствовать"}, {"av": "ķvar qeze", "ru": "счита́ть ну́жным."}]}], "source": "av-ru.1936"}
 {"word": "ķvariço", "forms": ["ķvariço"], "senses": [{"text": "не на́до, не ну́жно", "labels": ["отрицательная форма"], "examples": [{"av": "ķvariçeb", "ru": "нену́жный, изли́шний."}]}], "see_also": [{"target": "ķvar", "kind": "compare"}, {"target": "heço", "kind": "compare"}], "source": "av-ru.1936"}
@@ -4264,7 +4264,7 @@
 {"word": "pensijaci", "forms": ["pensijaci", "pensijacaḩi"], "senses": [{"text": "пенсионе́р, получа́ющий пе́нсию.", "labels": ["интернациональный термин"]}], "source": "av-ru.1936"}
 {"word": "penƶak", "forms": ["penƶak", "penƶakal"], "senses": [{"labels": ["русское происхождение"]}], "see_also": [{"target": "pinƶak", "kind": "spelling"}], "source": "av-ru.1936"}
 {"word": "per", "forms": ["per", "peral", "porosa"], "senses": [{"text": "лук.", "comment": "о́вощь"}, {"labels": ["эргативный падеж"], "forms": ["porosa"]}], "see_also": [{"target": "pucc", "kind": "compare"}], "source": "av-ru.1936"}
-{"word": "perello", "forms": ["perello", "perellabi"], "senses": [{"text": "мех и́.", "comment": "кузне́чные"}], "see_also": [{"target": "pu'al", "kind": "compare"}], "source": "av-ru.1936"}
+{"word": "perello", "forms": ["perello", "perellabi"], "senses": [{"text": "мехи́.", "comment": "кузне́чные"}], "see_also": [{"target": "pu'al", "kind": "compare"}], "source": "av-ru.1936"}
 {"word": "peron", "forms": ["peron", "peronal"], "senses": [{"text": "перро́н.", "labels": ["интернациональный термин"]}], "source": "av-ru.1936"}
 {"word": "perqeze", "spelling_forms": ["perqeze", "pirqize"], "see_also": [{"target": "pirxxize", "kind": "spelling"}], "source": "av-ru.1936"}
 {"word": "pes", "forms": ["pes", "pesal"], "senses": [{"text": "фе́ска.", "labels": ["тюркское происхождение"]}], "source": "av-ru.1936"}
@@ -6676,7 +6676,7 @@
 {"word": "x̵urize", "forms": ["x̵urize"], "senses": [{"text": "толо́чь, размельча́ть."}], "source": "av-ru.1936"}
 {"word": "x̵urşşize", "forms": ["x̵urşşize", "x̵urşize"], "spelling_forms": ["x̵urşşize", "x̵urşize"], "senses": [{"text": "по́лзать."}], "see_also": [{"target": "x̵orşş", "kind": "compare"}], "source": "av-ru.1936"}
 {"word": "x̵urumsax̵", "forms": ["x̵urumsax̵", "x̵urumsax̵zabi"], "senses": [{"text": "моше́нник, негодя́й.", "labels": ["тюркское происхождение"]}], "source": "av-ru.1936"}
-{"word": "x̵uşdize", "spelling_forms": ["x̵uşdize", "x̵uşţize"], "senses": [{"text": "поскользну́ться скользи́ть."}], "source": "av-ru.1936"}
+{"word": "x̵uşdize", "spelling_forms": ["x̵uşdize", "x̵uşţize"], "senses": [{"text": "поскользну́ться, скользи́ть."}], "source": "av-ru.1936"}
 {"word": "x̵utbaq", "forms": ["x̵utbaq"], "senses": [{"text": "кишки́."}], "see_also": [{"target": "baq", "kind": "compare"}], "source": "av-ru.1936"}
 {"word": "x̵utma", "forms": ["x̵utma"], "see_also": [{"target": "x̵ortma", "kind": "spelling"}], "source": "av-ru.1936"}
 {"word": "x̵utur", "forms": ["x̵utur", "x̵utral", "x̵utrasa"], "senses": [{"text": "сыпь чесо́тка."}, {"labels": ["эргативный падеж"], "forms": ["x̵utrasa"]}], "source": "av-ru.1936"}
