@@ -1,0 +1,105 @@
+{
+  "status": "proposal_only_no_data_changed",
+  "source_fingerprints": {
+    "data/av-fr.jsonl": "0c3760a6c43b336984191c60c5fbcd0126f27337835b0304962a10dc73ec94f4",
+    "data/fr-av.jsonl": "8e9fd72d226b88f58c844502e6988793cd95489f4a99b0655991bc4391098370",
+    "data/av-ru.jsonl": "bc3e7b3cb4c355e2b574cd2983ebcb74430cbbc85dfb5f62eafcaf1b0f5d25b8",
+    "data/ru-av.jsonl": "17d25b8dde127f701eae28ae12fcd590552c14f01c46eeb7e383e1a331d33d2e"
+  },
+  "fr-av": [
+    {
+      "action": "preserve_ru_source_identity_before_cleanup",
+      "matched_entries": 38937,
+      "method": "Exact inherited forms/stem/stress/homonym signature; do not use French word alone."
+    },
+    {
+      "action": "remove_russian_forms",
+      "field": "forms",
+      "entries": 38937,
+      "replacement": null,
+      "note": "Do not fabricate French inflections."
+    },
+    {
+      "action": "remove_russian_stem",
+      "field": "stem",
+      "entries": 6525
+    },
+    {
+      "action": "remove_russian_stress",
+      "field": "stress",
+      "entries": 36060
+    },
+    {
+      "action": "separate_source_gender_and_aspect",
+      "field": "labels",
+      "entries": 28481,
+      "values": [
+        "masculin",
+        "féminin",
+        "neutre",
+        "aspect perfectif",
+        "aspect imperfectif"
+      ],
+      "note": "Not all accidentally matching genders are false; these are source labels, not verified French grammar. Preserve origin information."
+    },
+    {
+      "action": "translate_example_labels_using_existing_ruav_fr_glossary",
+      "examples": 427,
+      "label_values": 447,
+      "distinct_labels": 64,
+      "missing_glossary_values": 0
+    },
+    {
+      "action": "retag_translated_french_comments",
+      "field": "senses[].comment_lang",
+      "from": "ru",
+      "to": "fr",
+      "comments": 397
+    },
+    {
+      "action": "rebind_references_to_existing_french_headwords",
+      "links_with_unique_existing_translation": 4904,
+      "links_needing_manual_resolution": 58,
+      "note": "Use exact RU source-to-FR correspondence; do not translate target strings by guess."
+    },
+    {
+      "action": "translate_or_separate_russian_reference_comments",
+      "comments": 650,
+      "note": "Do not merely change their language tag."
+    },
+    {
+      "action": "trim_headword_edge_whitespace",
+      "entries": 1,
+      "current": " saper; miner",
+      "proposed": "saper; miner"
+    }
+  ],
+  "av-fr": [
+    {
+      "action": "sync_confirmed_avar_metadata_from_current_canonical_source",
+      "fields": {
+        "forms": 106,
+        "gender_forms": 2,
+        "stress": 108,
+        "stem": 1,
+        "spelling_forms": 1
+      },
+      "note": "Only unambiguous source matches, no change to French translations; unresolved homographs remain separate."
+    },
+    {
+      "action": "review_non_latin_french_translations",
+      "fields": 2
+    },
+    {
+      "action": "review_reference_targets_missing_as_headword_or_spelling_alias",
+      "links": 167
+    }
+  ],
+  "for_language_checker": {
+    "non_latin_french_headwords": 6,
+    "semicolon_headwords": 6833,
+    "parenthesized_headwords": 201,
+    "unmarked_mixed_comments": "manual review; Cyrillic may be legitimate Avar or quoted Russian",
+    "duplicates": "No automatic deduplication or synonym splitting."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "inputs": {
+    "data/av-fr.jsonl": "f9b9483455d3577ccb804fd306dae7b68730da14ae5f0d96f4478d0d73ae89b1",
+    "data/fr-av.jsonl": "04c86ec494204fe14a8ec84c61dacdcde5129c10b01b60cab5b8716a3055edb9"
+  },
+  "outputs": {
+    "data/av-fr.jsonl": "d28b034ef6fae125a684f827a5b89721090a6873d81a82d2cd81b7536a7866d4",
+    "data/fr-av.jsonl": "879ceb3716381930a1582b05ac7926181b9b428ce0f3186be09a3505e1875128"
+  },
+  "counts": {
+    "fixed": 51,
+    "source_gap": 108,
+    "confirmed": 97
+  },
+  "added_av_fr_articles": 14,
+  "manual_translations": {
+    "избирать, избрать кого-либо, что-либо": "élire quelqu'un; choisir quelque chose",
+    "собирать колосы": "glaner des épis",
+    "обматывать, обмотать; завёртывать, завернуть; закутывать, закутать": "envelopper; enrouler; emmitoufler",
+    "закутывать, завёртывать, обряжать в саван": "envelopper dans un linceul"
+  },
+  "memory_sha256": "4d6296f06115484babaa39c34c9f141244d1a3ed463f17b02650415d67b0ddcd"
+}

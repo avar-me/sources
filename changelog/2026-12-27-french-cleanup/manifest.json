@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "inputs": {
+    "data/ru-av.jsonl": "17d25b8dde127f701eae28ae12fcd590552c14f01c46eeb7e383e1a331d33d2e",
+    "data/av-ru.jsonl": "395568941875bd50bd6ac94e51ff6cd5b530248602cd7308f3d1b8ab4fbfa440",
+    "data/fr-av.jsonl": "8e9fd72d226b88f58c844502e6988793cd95489f4a99b0655991bc4391098370",
+    "data/av-fr.jsonl": "0c3760a6c43b336984191c60c5fbcd0126f27337835b0304962a10dc73ec94f4"
+  },
+  "outputs": {
+    "data/fr-av.jsonl": "04c86ec494204fe14a8ec84c61dacdcde5129c10b01b60cab5b8716a3055edb9",
+    "data/av-fr.jsonl": "f9b9483455d3577ccb804fd306dae7b68730da14ae5f0d96f4478d0d73ae89b1"
+  },
+  "counts": {
+    "fr-av": {
+      "removed_forms": 38937,
+      "changed_entries": 38937,
+      "entries_with_removed_source_grammar": 28481,
+      "removed_source_grammar_values": 29020,
+      "removed_stress": 36060,
+      "removed_stem": 6525,
+      "rebound_references": 4904,
+      "translated_example_label_values": 447,
+      "retagged_sense_comments": 397,
+      "unresolved_references": 58,
+      "archived_russian_reference_comments": 650,
+      "trimmed_headwords": 1
+    },
+    "av-fr": {
+      "synced_forms": 106,
+      "changed_entries": 217,
+      "synced_gender_forms": 2,
+      "synced_stress": 108,
+      "synced_stem": 1,
+      "synced_spelling_forms": 1
+    }
+  },
+  "identity": "IDs belong to the frozen review snapshot; line + article hash required when applying RFI."
+}

@@ -1,0 +1,86 @@
+--- a/tools/build_ruav.py
++++ b/tools/build_ruav.py
+@@ -191,6 +191,7 @@
+     # This source reference uses the future-tense spelling for the infinitive.
+     if "удаться" in targets:
+         variants["удасться"] = targets["удаться"]
++    reference_translations = json.loads((Path(__file__).resolve().parents[1] / "glossary/ruav/fr-reference-targets.json").read_text())
+     source_labels = {"masculin", "féminin", "neutre", "aspect perfectif", "aspect imperfectif"}
+     cleaned, provenance = [], []
+     for source, result, key in zip(articles, built, article_keys):
+@@ -224,6 +225,9 @@
+                     continue
+             if len(choices) == 1:
+                 link["target"] = next(iter(choices))
++            elif not choices and target in reference_translations:
++                # A French target is valid even before its article exists.
++                link["target"] = reference_translations[target]
+             references.append(link)
+         if "see_also" in out:
+             out["see_also"] = references
+--- a/tests/test_french_build_cleanup.py
++++ b/tests/test_french_build_cleanup.py
+@@ -53,7 +53,7 @@
+                  {'word': 'test', 'see_also': [{'target': 'лёд', 'kind': 'from'},
+                   {'target': 'закалять', 'kind': 'see'}, {'target': 'искоренить', 'kind': 'see'}]}]
+         result, _ = build_ruav.finalize_french(sources, built, ['a', 'b', 'c', 'd'])
+-        self.assertEqual([r['target'] for r in result[-1]['see_also']], ['glace', 'tremper', 'искоренить'])
++        self.assertEqual([r['target'] for r in result[-1]['see_also']], ['glace', 'tremper', 'éradiquer'])
+ 
+     def test_two_numbered_homographs_keep_both_meanings(self):
+         sources = [{'word': 'оползти', 'homonym': 1}, {'word': 'оползти', 'homonym': 2}, {'word': 'оползать'}]
+--- /dev/null
++++ b/glossary/ruav/fr-reference-targets.json
+@@ -0,0 +1,52 @@
++{
++  "альвеола": "alvéole",
++  "антибиотик": "antibiotique",
++  "ботик": "bottine; galoche",
++  "ботинок": "bottine; chaussure montante",
++  "бултыхаться": "s'agiter dans l'eau; barboter",
++  "бутса": "chaussure de football",
++  "буф": "bouillon (pli de tissu)",
++  "всплыть": "remonter à la surface; surgir",
++  "выдать": "donner; délivrer; trahir",
++  "выздороветь": "guérir",
++  "вымолотить": "battre le grain",
++  "мать-героиня": "mère héroïne",
++  "деть(ся)": "mettre; disparaître",
++  "естествознание": "sciences naturelles",
++  "жидко": "à l'état liquide",
++  "заболевать": "tomber malade",
++  "застать": "trouver; surprendre",
++  "зачесться": "être compté; être pris en compte",
++  "здравствуйте!": "bonjour !",
++  "интегрировать": "intégrer",
++  "искоренить": "éradiquer",
++  "координата": "coordonnée",
++  "оплодотвориться": "être fécondé",
++  "перевариться": "être digéré",
++  "пересилить": "surmonter",
++  "побор": "prélèvement abusif; exaction",
++  "поддуть": "souffler par-dessous",
++  "поджить": "cicatriser",
++  "подступиться": "s'approcher; aborder",
++  "пополнить(ся)": "reconstituer; se reconstituer",
++  "постой(те)!": "attends !; attendez !",
++  "потуга": "effort; poussée",
++  "предрасположенность": "prédisposition",
++  "приврать": "mentir un peu",
++  "признать(ся)": "reconnaître; avouer",
++  "провести": "conduire; faire passer",
++  "проделать": "accomplir; effectuer",
++  "проклюнуться": "percer sa coquille; germer",
++  "промеситься": "être bien pétri",
++  "прояснить": "éclaircir; clarifier",
++  "редко": "rarement",
++  "резко": "brusquement; nettement",
++  "раз-": "dé-; dis-",
++  "сопение": "reniflement",
++  "сдоить": "traire",
++  "скудность": "pauvreté; indigence",
++  "сообщиться": "entrer en communication; être relié",
++  "суждено": "être destiné",
++  "укоренить": "enraciner",
++  "очередь": "tour; file d'attente"
++}

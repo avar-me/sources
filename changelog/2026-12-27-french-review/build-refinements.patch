@@ -1,0 +1,144 @@
+--- a/tools/build_ruav.py
++++ b/tools/build_ruav.py
+@@ -168,20 +168,29 @@
+ 
+ 
+ def finalize_french(articles, built, article_keys):
+-    """French-only publication profile; archive Russian metadata before removal.
+-
+-    Other languages keep their existing build behavior. Ambiguous/missing
+-    references remain unresolved; no synonyms or homographs are merged.
+-    """
++    """French-only profile with archived source fields and reviewed references."""
+     if not (len(articles) == len(built) == len(article_keys)):
+         raise ValueError("French provenance requires one output per source row")
+     def digest(value):
+         return hashlib.sha256(json.dumps(value, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
+-    targets = {}
++    def norm(word):
++        return word.casefold().replace("ё", "е")
++    targets, variants, numbered = {}, {}, {}
+     for source, result in zip(articles, built):
+         word = result["word"].strip()
+-        if word and not word.startswith(TODO_TRANSLATE_PREFIX) and word != source["word"]:
+-            targets.setdefault(source["word"], set()).add(word)
++        if not word or word.startswith(TODO_TRANSLATE_PREFIX) or word == source["word"]:
++            continue
++        targets.setdefault(source["word"], set()).add(word)
++        numbered.setdefault(source["word"], []).append((source.get("homonym"), word))
++        for alias in [source["word"]] + source.get("forms", []):
++            aliases = [alias]
++            if alias.endswith("(ся)"):
++                aliases.extend([alias[:-4], alias[:-4] + "ся"])
++            for value in aliases:
++                variants.setdefault(norm(value), set()).add(word)
++    # This source reference uses the future-tense spelling for the infinitive.
++    if "удаться" in targets:
++        variants["удасться"] = targets["удаться"]
+     source_labels = {"masculin", "féminin", "neutre", "aspect perfectif", "aspect imperfectif"}
+     cleaned, provenance = [], []
+     for source, result, key in zip(articles, built, article_keys):
+@@ -195,13 +204,29 @@
+                 out["labels"] = labels
+             else:
+                 del out["labels"]
++        references = []
+         for link in out.get("see_also", []):
+-            choices = targets.get(link["target"], set())
+-            if len(choices) == 1:
+-                link["target"] = next(iter(choices))
++            target = link["target"]
++            choices = targets.get(target, variants.get(norm(target), set()))
+             if link.get("comment_lang") == "ru":
+                 link.pop("comment", None)
+                 link.pop("comment_lang", None)
++            # Reviewed homographs have different French headwords. This source
++            # explicitly asks for both; a single blended target loses a sense.
++            if target == "оползти" and link.get("refwordnum") == "1,2":
++                numbered_choices = {n: word for n, word in numbered.get(target, [])}
++                if set(numbered_choices) == {1, 2}:
++                    for n in (1, 2):
++                        split = copy.deepcopy(link)
++                        split["target"] = numbered_choices[n]
++                        split.pop("refwordnum", None)
++                        references.append(split)
++                    continue
++            if len(choices) == 1:
++                link["target"] = next(iter(choices))
++            references.append(link)
++        if "see_also" in out:
++            out["see_also"] = references
+         provenance.append({"article_key": key, "ru_word": source["word"],
+                            "source_article_sha256": digest(source),
+                            "source_fields": {field: copy.deepcopy(source[field]) for field in
+--- a/tools/build.py
++++ b/tools/build.py
+@@ -258,6 +258,22 @@
+             ]
+         else:
+             out[key] = copy.deepcopy(value)
++    return out
++
++
++def finalize_french_references(built):
++    """Resolve individually reviewed source variants; preserve printed targets.
++
++    Called only for French after structural-layout validation.
++    """
++    helpers = {('бакъвазабизе', 'хьуцӏ бакъвазабизе'): 'хьуцӏ', ('бурятиялъулаб', 'бурятиязул'): 'бурятазул', ('буххаро', 'чумуч'): 'ччумучч', ('буцӏцӏалабго', 'руцӏцӏаралго'): 'руцӏцӏалалго', ('гъараш', 'кьенкьро'): 'кьинкь', ('килищгӏанаб', 'килищгӏанасеб'): 'килищгӏананасеб', ('лълъонани', 'хумелаг'): 'хомелег', ('маххугел', 'ялгъан'): 'ялгъав', ('мордовиялъулаб', 'мордовазул'): 'мордовиязул', ('нахӏсияй', 'хъартай'): 'хъарт', ('руссункӏо', 'тансу'): 'тунсу', ('словениялъулаб', 'словениязул'): 'словеназул', ('социалистияб', 'социалистазулаб'): 'социализмалъулаб', ('фильтралъул', 'цӏцӏура'): 'цӏура', ('харбузалъул', 'хъарбузалъул'): 'хъарпузалъул'}
++    available = {e["word"] for e in built}
++    out = copy.deepcopy(built)
++    for entry in out:
++        for link in entry.get("see_also", []):
++            helper = helpers.get((entry["word"], link["target"]))
++            if helper in available:
++                link["link_helper"] = helper
+     return out
+ 
+ 
+@@ -338,6 +354,9 @@
+         if not allow_missing:
+             raise SystemExit(1)
+ 
++    if lang == "fr":
++        built = finalize_french_references(built)
++
+     out_path = common.OUTPUT_DIR / f"av-{lang}.jsonl"
+     common.write_jsonl(out_path, built)
+     common.update_pipeline_state(lang, built_at=common.now_iso())
+--- a/tests/test_french_build_cleanup.py
++++ b/tests/test_french_build_cleanup.py
+@@ -46,5 +46,33 @@
+         with self.assertRaises(ValueError):
+             build_ruav.finalize_french(sources, [], [])
+ 
++
++    def test_optional_reflexive_and_yo_aliases_resolve_but_not_near_spelling(self):
++        sources = [{'word': 'лед'}, {'word': 'закалять(ся)'}, {'word': 'искровенить'}, {'word': 'тест'}]
++        built = [{'word': 'glace'}, {'word': 'tremper'}, {'word': 'ensanglanter'},
++                 {'word': 'test', 'see_also': [{'target': 'лёд', 'kind': 'from'},
++                  {'target': 'закалять', 'kind': 'see'}, {'target': 'искоренить', 'kind': 'see'}]}]
++        result, _ = build_ruav.finalize_french(sources, built, ['a', 'b', 'c', 'd'])
++        self.assertEqual([r['target'] for r in result[-1]['see_also']], ['glace', 'tremper', 'искоренить'])
++
++    def test_two_numbered_homographs_keep_both_meanings(self):
++        sources = [{'word': 'оползти', 'homonym': 1}, {'word': 'оползти', 'homonym': 2}, {'word': 'оползать'}]
++        built = [{'word': "s'affaisser; glisser"}, {'word': 'contourner en rampant'},
++                 {'word': 'test', 'see_also': [{'target': 'оползти', 'kind': 'see', 'refwordnum': '1,2'}]}]
++        result, _ = build_ruav.finalize_french(sources, built, ['a', 'b', 'c'])
++        self.assertEqual(result[-1]['see_also'], [{'target': "s'affaisser; glisser", 'kind': 'see'},
++                                                {'target': 'contourner en rampant', 'kind': 'see'}])
++
++    def test_avar_helpers_are_scoped_by_source_word_and_preserve_printed_target(self):
++        import build
++        source = [{'word': 'бурятиялъулаб', 'see_also': [{'target': 'бурятиязул', 'kind': 'see'}]},
++                  {'word': 'другое', 'see_also': [{'target': 'бурятиязул', 'kind': 'see'}]},
++                  {'word': 'бурятазул'}]
++        result = build.finalize_french_references(source)
++        self.assertEqual(result[0]['see_also'][0]['target'], 'бурятиязул')
++        self.assertEqual(result[0]['see_also'][0]['link_helper'], 'бурятазул')
++        self.assertNotIn('link_helper', result[1]['see_also'][0])
++        self.assertNotIn('link_helper', source[0]['see_also'][0])
++
+ if __name__ == '__main__':
+     unittest.main()

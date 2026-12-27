@@ -1,0 +1,12 @@
+{
+  "inputs": {
+    "data/fr-av.jsonl": "879ceb3716381930a1582b05ac7926181b9b428ce0f3186be09a3505e1875128"
+  },
+  "outputs": {
+    "data/fr-av.jsonl": "99c0a789e8f68760ad5c06ea3ef21119709f7e3b814d9d2c819ee21e47a816a3"
+  },
+  "articles": 51,
+  "references": 51,
+  "distinct_targets": 50,
+  "note": "Only reference text changed. Target articles may be absent; this is intentional."
+}

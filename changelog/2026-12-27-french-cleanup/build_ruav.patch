@@ -1,0 +1,164 @@
+--- a/tools/build_ruav.py
++++ b/tools/build_ruav.py
+@@ -11,7 +11,8 @@
+     *source*-language side of the dictionary, so it becomes a different
+     word in each of the 6 {lang}-av.jsonl outputs. `forms` (the headword's
+     Russian declension/conjugation forms) is unaffected and still copied
+-    through as-is.
++    through as-is in legacy outputs. French builds archive these fields in
++    reports/fr-av-build-provenance.jsonl and remove them from publication.
+   - senses[].text is already Avar -- copied through unchanged (never a
+     memory lookup, unlike av-ru's senses[].text which IS the translatable
+     Russian gloss).
+@@ -25,6 +26,8 @@
+ from __future__ import annotations
+ 
+ import copy
++import hashlib
++import json
+ import sys
+ from pathlib import Path
+ from typing import Any
+@@ -66,7 +69,12 @@
+     comment_lang = example.get("comment_lang")
+     for key, value in example.items():
+         if key == "comment_lang":
+-            out[key] = value
++            out[key] = (lang if lang == "fr" and value == "ru" and
++                        lookup_memory(memory, example.get("comment"), article_key,
++                                      f"senses[{sense_index}].examples[{example_index}].comment") is not None
++                        else value)
++        elif key == "labels" and lang == "fr":
++            out[key] = translate_labels(value, glossary, missing_glossary, allow_missing)
+         elif key == "ru":
+             out[lang] = translate_free_text(
+                 value, memory, missing_memory, allow_missing,
+@@ -94,7 +102,10 @@
+     comment_lang = sense.get("comment_lang")
+     for key, value in sense.items():
+         if key == "comment_lang":
+-            out[key] = value
++            out[key] = (lang if lang == "fr" and value == "ru" and
++                        lookup_memory(memory, sense.get("comment"), article_key,
++                                      f"senses[{sense_index}].comment") is not None
++                        else value)
+         elif key == "text":
+             # Already Avar -- this IS the gloss, never translated.
+             out["text"] = copy.deepcopy(value)
+@@ -154,6 +165,50 @@
+             # forms, stem, stress, homonym, see_also -> copy unchanged
+             out[key] = copy.deepcopy(value)
+     return out
++
++
++def finalize_french(articles, built, article_keys):
++    """French-only publication profile; archive Russian metadata before removal.
++
++    Other languages keep their existing build behavior. Ambiguous/missing
++    references remain unresolved; no synonyms or homographs are merged.
++    """
++    if not (len(articles) == len(built) == len(article_keys)):
++        raise ValueError("French provenance requires one output per source row")
++    def digest(value):
++        return hashlib.sha256(json.dumps(value, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
++    targets = {}
++    for source, result in zip(articles, built):
++        word = result["word"].strip()
++        if word and not word.startswith(TODO_TRANSLATE_PREFIX) and word != source["word"]:
++            targets.setdefault(source["word"], set()).add(word)
++    source_labels = {"masculin", "féminin", "neutre", "aspect perfectif", "aspect imperfectif"}
++    cleaned, provenance = [], []
++    for source, result, key in zip(articles, built, article_keys):
++        out = copy.deepcopy(result)
++        out["word"] = out["word"].strip()
++        for field in ("forms", "stem", "stress"):
++            out.pop(field, None)
++        if "labels" in out:
++            labels = [label for label in out["labels"] if label not in source_labels]
++            if labels:
++                out["labels"] = labels
++            else:
++                del out["labels"]
++        for link in out.get("see_also", []):
++            choices = targets.get(link["target"], set())
++            if len(choices) == 1:
++                link["target"] = next(iter(choices))
++            if link.get("comment_lang") == "ru":
++                link.pop("comment", None)
++                link.pop("comment_lang", None)
++        provenance.append({"article_key": key, "ru_word": source["word"],
++                           "source_article_sha256": digest(source),
++                           "source_fields": {field: copy.deepcopy(source[field]) for field in
++                                             ("forms", "stem", "stress", "labels", "see_also") if field in source},
++                           "output_sha256": digest(out)})
++        cleaned.append(out)
++    return cleaned, provenance
+ 
+ 
+ def build_language(lang: str, allow_missing: bool, logger) -> Path:
+@@ -189,6 +244,12 @@
+         if not allow_missing:
+             raise SystemExit(1)
+ 
++    if lang == "fr":
++        built, provenance = finalize_french(articles, built, article_keys)
++        provenance_path = common.REPORTS_DIR / "fr-av-build-provenance.jsonl"
++        provenance_path.parent.mkdir(parents=True, exist_ok=True)
++        common.write_jsonl(provenance_path, provenance)
++
+     out_path = common.OUTPUT_DIR / f"{lang}-av.jsonl"
+     common.write_jsonl(out_path, built)
+     logger.info("wrote %s (%d articles)", out_path, len(built))
+--- /dev/null
++++ b/tests/test_french_build_cleanup.py
+@@ -0,0 +1,50 @@
++import copy
++from pathlib import Path
++import sys
++import unittest
++sys.path.insert(0, str(Path(__file__).resolve().parents[1]/'tools'))
++import build_ruav
++import common
++
++class FrenchBuildCleanupTests(unittest.TestCase):
++    def test_only_french_comments_and_example_labels_change(self):
++        example = {'ru': 'дерево', 'av': 'гъветӏ', 'labels': ['ботаника'],
++                   'comment': 'пояснение', 'comment_lang': 'ru'}
++        memory = {common.segment_id(common.normalize_ru(k)): {'text': v, 'status': 'manual'}
++                  for k, v in {'дерево': 'arbre', 'пояснение': 'explication'}.items()}
++        args = (memory, {'labels': {'ботаника': 'botanique'}}, set(), set(), False, 'key', 0, 0)
++        fr = build_ruav.build_example(example, 'fr', *args)
++        self.assertEqual(fr['comment_lang'], 'fr')
++        self.assertEqual(fr['labels'], ['botanique'])
++        legacy = build_ruav.build_example(example, 'en', *args)
++        self.assertEqual(legacy['labels'], ['ботаника'])
++        self.assertEqual(legacy['comment_lang'], 'ru')
++        missing = build_ruav.build_example(example, 'fr', {}, {'labels': {'ботаника': 'botanique'}}, set(), set(), True, 'key', 0, 0)
++        self.assertEqual(missing['comment_lang'], 'ru')
++
++    def test_source_fields_archived_and_references_only_rebound_when_unique(self):
++        sources = [{'word': 'дерево', 'forms': ['дерево'], 'stress': 2},
++                   {'word': 'лес', 'forms': ['лес']}]
++        built = [{'word': ' arbre ', 'forms': ['дерево'], 'stress': 2, 'labels': ['neutre', 'botanique'],
++                  'see_also': [{'target': 'лес', 'kind': 'see', 'comment': 'русский', 'comment_lang': 'ru'},
++                               {'target': 'нет', 'kind': 'see'}]}, {'word': 'forêt', 'forms': ['лес']}]
++        before = copy.deepcopy(built)
++        result, provenance = build_ruav.finalize_french(sources, built, ['a', 'b'])
++        self.assertEqual(built, before)
++        self.assertEqual(result[0]['word'], 'arbre')
++        self.assertNotIn('forms', result[0])
++        self.assertNotIn('stress', result[0])
++        self.assertEqual(result[0]['labels'], ['botanique'])
++        self.assertEqual(result[0]['see_also'], [{'target': 'forêt', 'kind': 'see'}, {'target': 'нет', 'kind': 'see'}])
++        self.assertEqual(provenance[0]['source_fields']['forms'], ['дерево'])
++
++    def test_missing_or_ambiguous_translation_is_not_used_as_reference_target(self):
++        sources = [{'word': 'а'}, {'word': 'а'}, {'word': 'б'}]
++        built = [{'word': 'a'}, {'word': 'b'}, {'word': 'TODO_TRANSLATE: б', 'see_also': [{'target': 'а', 'kind': 'see'}]}]
++        result, _ = build_ruav.finalize_french(sources, built, ['a', 'b', 'c'])
++        self.assertEqual(result[-1]['see_also'][0]['target'], 'а')
++        with self.assertRaises(ValueError):
++            build_ruav.finalize_french(sources, [], [])
++
++if __name__ == '__main__':
++    unittest.main()

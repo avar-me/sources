@@ -1,0 +1,473 @@
+{
+  "inputs": {
+    "data/av-fr.jsonl": "0c3760a6c43b336984191c60c5fbcd0126f27337835b0304962a10dc73ec94f4",
+    "data/fr-av.jsonl": "8e9fd72d226b88f58c844502e6988793cd95489f4a99b0655991bc4391098370",
+    "data/av-ru.jsonl": "bc3e7b3cb4c355e2b574cd2983ebcb74430cbbc85dfb5f62eafcaf1b0f5d25b8",
+    "data/ru-av.jsonl": "17d25b8dde127f701eae28ae12fcd590552c14f01c46eeb7e383e1a331d33d2e"
+  },
+  "directions": {
+    "av-fr": {
+      "entries": 22847,
+      "field_presence": {
+        "word": 22847,
+        "forms": 22846,
+        "senses": 22015,
+        "pos": 22845,
+        "form": 22845,
+        "see_also": 6003,
+        "stem": 7162,
+        "stress": 21319,
+        "gender_forms": 1750,
+        "labels": 548,
+        "spelling_forms": 45,
+        "homonym": 742,
+        "exclamation": 12,
+        "precomment": 1,
+        "source": 17
+      },
+      "counts": {
+        "links": 7029,
+        "cyrillic_link_target": 7029,
+        "link_target_not_exact_headword": 206,
+        "link_target_not_headword_or_spelling_alias": 167,
+        "source_av_field_drift_forms": 106,
+        "source_av_field_drift_gender_forms": 2,
+        "non_latin_in_french_translation": 2,
+        "stress_out_of_range": 8,
+        "source_av_field_drift_stress": 108,
+        "stress_on_nonvowel": 100,
+        "source_av_field_drift_stem": 1,
+        "source_av_field_drift_spelling_forms": 1
+      },
+      "comment_language_tags": {
+        "av": 821
+      },
+      "repeated_headword_extras": 551,
+      "exact_duplicate_extras": 0,
+      "source_matches": {
+        "matched": 22824,
+        "ambiguous_or_missing": 23
+      },
+      "unrepresented_av_source_entries": [
+        {
+          "line": 1562,
+          "word": "бащи"
+        },
+        {
+          "line": 1563,
+          "word": "бащизаби"
+        },
+        {
+          "line": 1564,
+          "word": "бащизабизе"
+        },
+        {
+          "line": 1565,
+          "word": "бащизе"
+        },
+        {
+          "line": 2447,
+          "word": "бокъин"
+        },
+        {
+          "line": 2450,
+          "word": "бокъине"
+        },
+        {
+          "line": 3066,
+          "word": "буцӏизабизе"
+        },
+        {
+          "line": 3500,
+          "word": "гарцӏил"
+        },
+        {
+          "line": 3501,
+          "word": "гарцӏил"
+        },
+        {
+          "line": 3547,
+          "word": "гвангъ-гвангъизе"
+        },
+        {
+          "line": 3948,
+          "word": "гуризабизе"
+        },
+        {
+          "line": 3949,
+          "word": "гуризабизе"
+        },
+        {
+          "line": 4660,
+          "word": "гьалдей"
+        },
+        {
+          "line": 4768,
+          "word": "гьаркьал"
+        },
+        {
+          "line": 4769,
+          "word": "гьаркьал"
+        },
+        {
+          "line": 5938,
+          "word": "гӏинкълъи"
+        },
+        {
+          "line": 5939,
+          "word": "гӏинкълъи"
+        },
+        {
+          "line": 6494,
+          "word": "двамдвами"
+        },
+        {
+          "line": 6495,
+          "word": "двамдвамизе"
+        },
+        {
+          "line": 7013,
+          "word": "жеми"
+        },
+        {
+          "line": 7014,
+          "word": "жемизе"
+        },
+        {
+          "line": 8185,
+          "word": "квала-гъализабизе"
+        },
+        {
+          "line": 9266,
+          "word": "къваригӏинаби"
+        },
+        {
+          "line": 9267,
+          "word": "къваригӏинабизе"
+        },
+        {
+          "line": 9653,
+          "word": "къуцӏ-къуцӏ"
+        },
+        {
+          "line": 9676,
+          "word": "кьабизаби"
+        },
+        {
+          "line": 9699,
+          "word": "кьалал"
+        },
+        {
+          "line": 9700,
+          "word": "кьалал"
+        },
+        {
+          "line": 9888,
+          "word": "кьинкӏизе"
+        },
+        {
+          "line": 10221,
+          "word": "кӏибикӏахъдизе"
+        },
+        {
+          "line": 11172,
+          "word": "лъухьизаби"
+        },
+        {
+          "line": 11173,
+          "word": "лъухьизабизе"
+        },
+        {
+          "line": 11686,
+          "word": "мачӏаби"
+        },
+        {
+          "line": 11687,
+          "word": "мачӏаби"
+        },
+        {
+          "line": 11943,
+          "word": "милъи"
+        },
+        {
+          "line": 14091,
+          "word": "рагъизе"
+        },
+        {
+          "line": 14112,
+          "word": "рагьлилаб"
+        },
+        {
+          "line": 14355,
+          "word": "ракӏбекизе"
+        },
+        {
+          "line": 14995,
+          "word": "рецизе"
+        },
+        {
+          "line": 15061,
+          "word": "ригьнал"
+        },
+        {
+          "line": 15062,
+          "word": "ригьнал"
+        },
+        {
+          "line": 19305,
+          "word": "хъвехъаризе"
+        },
+        {
+          "line": 20815,
+          "word": "цӏекӏлъи"
+        },
+        {
+          "line": 20816,
+          "word": "цӏекӏлъи"
+        },
+        {
+          "line": 20890,
+          "word": "цӏинкрахин"
+        },
+        {
+          "line": 20891,
+          "word": "цӏинкрахине"
+        },
+        {
+          "line": 21621,
+          "word": "чӏама-къамизаби"
+        }
+      ],
+      "source_headword_homonym_missing": [
+        {
+          "word": "бащи",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "бащизаби",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "бащизабизе",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "бащизе",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "бокъине",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "буцӏизабизе",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "гвангъ-гвангъизе",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "гьалдей",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "двамдвами",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "двамдвамизе",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "жеми",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "жемизе",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "квала-гъализабизе",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "къваригӏинаби",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "къваригӏинабизе",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "къуцӏ-къуцӏ",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "кьабизаби",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "кьинкӏизе",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "кӏибикӏахъдизе",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "лъухьизаби",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "лъухьизабизе",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "милъи",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "рагъизе",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "рагьлилаб",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "ракӏбекизе",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "рецизе",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "хъвехъаризе",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "цӏинкрахине",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "чӏама-къамизаби",
+          "homonym": null,
+          "count": 1
+        }
+      ],
+      "published_headword_homonym_extra": [
+        {
+          "word": "бокъин",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "къуцӏ",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "къабизаби",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "кӏинкӏизе",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "цӏинкрахин",
+          "homonym": null,
+          "count": 1
+        }
+      ]
+    },
+    "fr-av": {
+      "entries": 38937,
+      "field_presence": {
+        "word": 38937,
+        "forms": 38937,
+        "labels": 30700,
+        "senses": 34880,
+        "homonym": 1834,
+        "stress": 36060,
+        "stem": 6525,
+        "see_also": 4863,
+        "precomment": 16
+      },
+      "counts": {
+        "russian_forms_entries": 38937,
+        "russian_example_label_values": 447,
+        "headword_semicolon": 6833,
+        "source_grammar_label_féminin": 6252,
+        "entries_with_source_gender_or_aspect": 28481,
+        "source_grammar_label_masculin": 7032,
+        "source_grammar_label_aspect perfectif": 6968,
+        "source_grammar_label_aspect imperfectif": 6097,
+        "stress_on_nonvowel": 17528,
+        "russian_stem_entries": 6525,
+        "stress_out_of_range": 2085,
+        "source_grammar_label_neutre": 2671,
+        "links": 4962,
+        "link_target_not_exact_headword": 4962,
+        "link_target_not_headword_or_spelling_alias": 4962,
+        "cyrillic_link_target": 4962,
+        "reference_rebind_unique": 4904,
+        "examples_with_russian_labels": 427,
+        "translated_sense_comment_still_tagged_ru": 397,
+        "reference_rebind_missing": 58,
+        "russian_tagged_reference_comment": 650,
+        "headword_parentheses": 201,
+        "non_latin_french_headword": 6,
+        "headword_edge_whitespace": 1
+      },
+      "comment_language_tags": {
+        "ru": 1047
+      },
+      "repeated_headword_extras": 11346,
+      "exact_duplicate_extras": 0,
+      "source_matches": {
+        "1": 38937
+      },
+      "exact_duplicate_extras_after_removing_forms_stem_stress": 39,
+      "unrepresented_ru_source_entries": [
+        {
+          "line": 5203,
+          "word": "выстрогать"
+        }
+      ]
+    }
+  },
+  "note": "Read-only. Cyrillic Avar fields/quotations are not Russian leaks. Structural checks use a legacy-compatible profile, not proof of correct translation."
+}

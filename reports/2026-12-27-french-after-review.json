@@ -1,0 +1,184 @@
+{
+  "inputs": {
+    "data/av-fr.jsonl": "d28b034ef6fae125a684f827a5b89721090a6873d81a82d2cd81b7536a7866d4",
+    "data/fr-av.jsonl": "879ceb3716381930a1582b05ac7926181b9b428ce0f3186be09a3505e1875128",
+    "data/av-ru.jsonl": "395568941875bd50bd6ac94e51ff6cd5b530248602cd7308f3d1b8ab4fbfa440",
+    "data/ru-av.jsonl": "17d25b8dde127f701eae28ae12fcd590552c14f01c46eeb7e383e1a331d33d2e"
+  },
+  "directions": {
+    "av-fr": {
+      "entries": 22861,
+      "field_presence": {
+        "word": 22861,
+        "forms": 22860,
+        "senses": 22029,
+        "pos": 22859,
+        "form": 22859,
+        "see_also": 6006,
+        "stem": 7167,
+        "stress": 21334,
+        "gender_forms": 1753,
+        "labels": 548,
+        "spelling_forms": 46,
+        "homonym": 742,
+        "source": 31,
+        "exclamation": 12,
+        "precomment": 1
+      },
+      "counts": {
+        "links": 7032,
+        "reference_resolved_headword": 6842,
+        "cyrillic_link_target": 7032,
+        "reference_resolved_spelling_alias": 39,
+        "link_target_not_exact_headword": 190,
+        "reference_resolved_link_helper": 21,
+        "link_target_not_headword_or_spelling_alias": 151,
+        "reference_resolved_morphological_form": 73,
+        "reference_unresolved": 57
+      },
+      "comment_language_tags": {
+        "av": 821
+      },
+      "repeated_headword_extras": 549,
+      "exact_duplicate_extras": 0,
+      "source_matches": {
+        "matched": 22861
+      },
+      "unrepresented_av_source_entries": [
+        {
+          "line": 1563,
+          "word": "бащизаби"
+        },
+        {
+          "line": 1564,
+          "word": "бащизабизе"
+        },
+        {
+          "line": 3066,
+          "word": "буцӏизабизе"
+        },
+        {
+          "line": 3547,
+          "word": "гвангъ-гвангъизе"
+        },
+        {
+          "line": 8185,
+          "word": "квала-гъализабизе"
+        },
+        {
+          "line": 10221,
+          "word": "кӏибикӏахъдизе"
+        },
+        {
+          "line": 14091,
+          "word": "рагъизе"
+        },
+        {
+          "line": 14355,
+          "word": "ракӏбекизе"
+        },
+        {
+          "line": 14995,
+          "word": "рецизе"
+        },
+        {
+          "line": 19305,
+          "word": "хъвехъаризе"
+        }
+      ],
+      "source_headword_homonym_missing": [
+        {
+          "word": "бащизаби",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "бащизабизе",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "буцӏизабизе",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "гвангъ-гвангъизе",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "квала-гъализабизе",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "кӏибикӏахъдизе",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "рагъизе",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "ракӏбекизе",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "рецизе",
+          "homonym": null,
+          "count": 1
+        },
+        {
+          "word": "хъвехъаризе",
+          "homonym": null,
+          "count": 1
+        }
+      ],
+      "published_headword_homonym_extra": []
+    },
+    "fr-av": {
+      "entries": 38937,
+      "field_presence": {
+        "word": 38937,
+        "labels": 4152,
+        "senses": 34880,
+        "homonym": 1834,
+        "see_also": 4863,
+        "precomment": 16
+      },
+      "counts": {
+        "russian_example_label_values": 0,
+        "headword_semicolon": 6835,
+        "links": 4963,
+        "reference_resolved_headword": 4912,
+        "reference_already_french": 4912,
+        "reference_unresolved": 51,
+        "link_target_not_exact_headword": 51,
+        "link_target_not_headword_or_spelling_alias": 51,
+        "cyrillic_link_target": 51,
+        "reference_rebind_missing": 51,
+        "headword_parentheses": 200
+      },
+      "comment_language_tags": {
+        "fr": 397
+      },
+      "repeated_headword_extras": 11347,
+      "exact_duplicate_extras": 306,
+      "source_matches": {
+        "1": 38937
+      },
+      "exact_duplicate_extras_after_removing_forms_stem_stress": 306,
+      "unrepresented_ru_source_entries": [
+        {
+          "line": 5203,
+          "word": "выстрогать"
+        }
+      ]
+    }
+  },
+  "note": "Read-only. Cyrillic Avar fields/quotations are not Russian leaks. Structural checks use a legacy-compatible profile, not proof of correct translation."
+}

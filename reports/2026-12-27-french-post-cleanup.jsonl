@@ -1,0 +1,8 @@
+{"file": "data/av-fr.jsonl", "line": 2125, "word": "биинабизе", "field": "senses[0].text", "rule": "non_latin_in_french_translation", "current": "faire fondre; liquéfier; растапливать", "id": "FR-AUDIT-00001"}
+{"file": "data/av-fr.jsonl", "line": 14312, "word": "ракӏ", "field": "senses[1].examples[184].fr", "rule": "non_latin_in_french_translation", "current": "courageux, отважный, бесстрашный, мужественный, смелый; не из трусливого десятка", "id": "FR-AUDIT-00002"}
+{"file": "data/fr-av.jsonl", "line": 19868, "word": "selon le verbe оползти", "field": "word", "rule": "non_latin_french_headword", "current": "selon le verbe оползти", "id": "FR-AUDIT-00003"}
+{"file": "data/fr-av.jsonl", "line": 19869, "word": "selon le verbe оползти", "field": "word", "rule": "non_latin_french_headword", "current": "selon le verbe оползти", "id": "FR-AUDIT-00004"}
+{"file": "data/fr-av.jsonl", "line": 33720, "word": "통나무 (ou nabot / stupide)", "field": "word", "rule": "non_latin_french_headword", "current": "통나무 (ou nabot / stupide)", "id": "FR-AUDIT-00005"}
+{"file": "data/fr-av.jsonl", "line": 34864, "word": "dompter,馴r", "field": "word", "rule": "non_latin_french_headword", "current": "dompter,馴r", "id": "FR-AUDIT-00006"}
+{"file": "data/fr-av.jsonl", "line": 37746, "word": "chیک", "field": "word", "rule": "non_latin_french_headword", "current": "chیک", "id": "FR-AUDIT-00007"}
+{"file": "data/fr-av.jsonl", "line": 38787, "word": "de юфть", "field": "word", "rule": "non_latin_french_headword", "current": "de юфть", "id": "FR-AUDIT-00008"}
