@@ -38,6 +38,17 @@
       "derived_from": [
         "av-ru.2006",
         "av-ru.avar.me"
+      ],
+      "appendices": [
+        {
+          "id": "cefr",
+          "title": "Уровни CEFR и темы (черновик)",
+          "status": "draft",
+          "data_path": "data/av-ru.cefr/manifest.json",
+          "site_path": "av-ru/cefr/",
+          "format": "jsonl + json",
+          "description": "Отдельная экспериментальная LLM-разметка статей av-ru: уровни, темы и краткие глоссы. Не проверена носителем; основной словарь не изменяет."
+        }
       ]
     },
     {

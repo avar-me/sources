@@ -422,10 +422,15 @@ def render_catalog(catalog: dict, stats: dict[str, dict]) -> str:
             f'<a href="{esc(doc["path"])}" title="{esc(doc.get("title", "Оригинал"))}">{esc(doc.get("kind", "файл").upper())}</a>'
             for doc in src.get("documents", [])
         )
+        appendices = ' · '.join(
+            f'<a href="{esc(app["site_path"])}">{esc(app["title"])}</a>'
+            for app in src.get('appendices', [])
+        )
         digest = info["sha256"]
         row = f"""<tr>
   <th scope="row" class="source-name"><a href="{esc(src['site_path'])}">{esc(src['title'])}</a>
     <span class="source-subtitle">{esc(src.get('subtitle', ''))}</span>
+    <span class="source-subtitle">{appendices}</span>
     <details class="source-description"><summary>Об источнике</summary>
       <p>{esc(src['description'])}</p><p class="muted">{esc(src.get('based_on', ''))}</p>
     </details>
@@ -467,6 +472,10 @@ def render_catalog(catalog: dict, stats: dict[str, dict]) -> str:
             all_downloads.append(
                 f'<li><a href="{esc(doc["path"])}" target="_blank" rel="noopener"><code>{esc(doc["path"])}</code></a> — '
                 f'{esc(doc.get("title", "PDF"))}</li>'
+            )
+        for app in src.get('appendices', []):
+            all_downloads.append(
+                f'<li><a href="{esc(app["data_path"])}">{esc(app["title"])}</a> — приложение к {esc(src["id"])}</li>'
             )
 
     return f"""{page_head(catalog['title'], catalog['description'])}
@@ -574,6 +583,10 @@ def render_dictionary_index(
                 f'<a class="btn btn-ghost" href="../{esc(doc["path"])}" target="_blank" rel="noopener">'
                 f'скачать оригинал ({esc(doc.get("kind", "PDF").upper())})</a>'
             )
+    for app in src.get('appendices', []):
+        documents_links += (
+            f'<a class="btn btn-ghost" href="../{esc(app["site_path"])}">{esc(app["title"])}</a>'
+        )
 
     return f"""{page_head(title, src['description'], asset_prefix='../')}
 <header class="hero hero-dict">
@@ -628,6 +641,7 @@ def render_prefix_page(
     prev_page: str | None,
     next_page: str | None,
     page_file: str,
+    entry_links: dict | None = None,
 ) -> str:
     page_suffix = f" · стр. {page_index + 1}/{page_count}" if page_count > 1 else ""
     title = f"{prefix}{page_suffix} — {src['title']} — sources.avar.me"
@@ -638,6 +652,8 @@ def render_prefix_page(
     toc_parts: list[str] = []
     for entry in page_entries:
         anchor = anchor_for(headword(entry), seen_anchors)
+        if entry_links is not None:
+            entry_links[id(entry)] = f'{src["id"]}/{url_quote(page_file)}#word-{url_quote(anchor)}'
         entries_html_parts.append(
             render_entry(entry, anchor, src["id"], page_file)
         )
@@ -1356,6 +1372,7 @@ def build_dictionary(src: dict) -> dict:
     sort_key = make_sort_key(rank, tokenize)
 
     entries = load_jsonl(ROOT / src["data_path"])
+    entry_links = {} if src.get('appendices') else None
     print(f"    loaded {len(entries):,} entries")
 
     # First letter (token) per entry; "?" if word is empty
@@ -1480,6 +1497,7 @@ def build_dictionary(src: dict) -> dict:
             prev_file,
             next_file,
             file_name,
+            entry_links,
         )
         (dict_dir / file_name).write_text(html_text, encoding="utf-8")
         pages_written += 1
@@ -1490,18 +1508,23 @@ def build_dictionary(src: dict) -> dict:
         f"in {len(letters_in_order)} letters"
     )
 
-    return {
+    result = {
         "entry_count": len(entries),
         "letter_count": len(letters_in_order),
         "bucket_count": sum(len(p) for p in letter_to_prefixes.values()),
         "page_count": pages_written,
     }
+    if entry_links is not None:
+        from cefr_appendix import article_keys
+        result['_entry_links'] = {key: entry_links[id(entry)] for key,entry in zip(article_keys(entries),entries)}
+    return result
 
 
 def build() -> None:
     print("=== sources.avar.me build ===")
 
     from build_dictionaries import build_dictionaries
+    from cefr_appendix import appendix_files, build_appendix
 
     build_dictionaries(ROOT)
     catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
@@ -1523,10 +1546,14 @@ def build() -> None:
     (DOCS / "data").mkdir(parents=True, exist_ok=True)
     seen_doc_paths: set[str] = set()
     for src in catalog["sources"]:
-        data_file = ROOT / src["data_path"]
-        target = DOCS / src["data_path"]
-        target.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copy2(data_file, target)
+        raw_files = [src['data_path']]
+        for app in src.get('appendices', []):
+            raw_files.extend(appendix_files(ROOT,app))
+        for name in raw_files:
+            data_file = ROOT / name
+            target = DOCS / name
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(data_file, target)
         for doc in src.get("documents", []):
             doc_rel = doc["path"]
             if doc_rel in seen_doc_paths:
@@ -1544,6 +1571,8 @@ def build() -> None:
     files = {"sources.json"}
     for src in catalog["sources"]:
         files.add(src["data_path"])
+        for app in src.get('appendices', []):
+            files.update(appendix_files(ROOT,app))
         files.update(doc["path"] for doc in src.get("documents", []) if (DOCS / doc["path"]).exists())
     for name in sorted(files):
         with (DOCS / name).open("rb") as stream:
@@ -1567,6 +1596,12 @@ def build() -> None:
             stats[src["id"]] = build_articles(src)
         else:
             stats[src["id"]] = build_dictionary(src)
+        links = stats[src['id']].pop('_entry_links', {})
+        if src.get('appendices'):
+            stats[src['id']]['appendices'] = {
+                app['id']: build_appendix(src,app,links,ROOT,DOCS)
+                for app in src['appendices']
+            }
         stats[src["id"]].setdefault("unit", src.get("unit", "статей"))
         stats[src["id"]]["sha256"] = checksums[src["data_path"]]
 

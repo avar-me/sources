@@ -1,0 +1,273 @@
+{
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "registers": [
+    "neutral",
+    "colloquial",
+    "bookish",
+    "poetic_folk",
+    "vulgar",
+    "dialectal",
+    "archaic",
+    "terminology"
+  ],
+  "frequency": [
+    "common",
+    "uncommon",
+    "rare"
+  ],
+  "concreteness": [
+    "concrete",
+    "abstract",
+    "grammatical"
+  ],
+  "max_groups": 3,
+  "groups": {
+    "family_kinship": {
+      "ru": "семья и родство",
+      "hint": "mother, uncle, in-laws, clan"
+    },
+    "people_roles": {
+      "ru": "люди и роли",
+      "hint": "man, child, guest, neighbour, hero, elder"
+    },
+    "occupations": {
+      "ru": "профессии и занятия",
+      "hint": "shepherd, blacksmith, teacher, doctor"
+    },
+    "body": {
+      "ru": "тело и анатомия",
+      "hint": "head, hand, bone, blood"
+    },
+    "health_medicine": {
+      "ru": "здоровье и медицина",
+      "hint": "illness, cure, pain, pharmacy"
+    },
+    "feelings": {
+      "ru": "чувства и эмоции",
+      "hint": "joy, fear, love, anger, shame"
+    },
+    "character_traits": {
+      "ru": "характер и качества человека",
+      "hint": "brave, lazy, stingy, wise"
+    },
+    "mind_cognition": {
+      "ru": "мышление и знание",
+      "hint": "think, remember, understand, doubt"
+    },
+    "senses_perception": {
+      "ru": "восприятие и ощущения",
+      "hint": "see, hear, taste, smell, cold, loud"
+    },
+    "speech_communication": {
+      "ru": "речь и общение",
+      "hint": "say, ask, call, shout, language, name"
+    },
+    "social_relations": {
+      "ru": "общество и отношения",
+      "hint": "friendship, enmity, help, custom, respect"
+    },
+    "law_government": {
+      "ru": "право и власть",
+      "hint": "court, law, ruler, tax, crime, punishment"
+    },
+    "war_weapons": {
+      "ru": "война и оружие",
+      "hint": "sword, battle, army, fortress"
+    },
+    "religion": {
+      "ru": "религия",
+      "hint": "mosque, prayer, god, sin, holiday"
+    },
+    "folklore_customs": {
+      "ru": "фольклор и обычаи",
+      "hint": "wedding, funeral, legend, ritual, superstition"
+    },
+    "arts_music": {
+      "ru": "искусство и музыка",
+      "hint": "song, dance, instrument, poem, painting"
+    },
+    "education_writing": {
+      "ru": "образование и письменность",
+      "hint": "school, book, letter, read, write"
+    },
+    "games_sports": {
+      "ru": "игры и спорт",
+      "hint": "wrestling, toy, race, riddle"
+    },
+    "house_building": {
+      "ru": "дом и строительство",
+      "hint": "roof, wall, door, stone, build"
+    },
+    "settlement_places": {
+      "ru": "поселение и места",
+      "hint": "village, street, road, bridge, market"
+    },
+    "furniture_household": {
+      "ru": "мебель и домашний быт",
+      "hint": "table, bed, carpet, shelf, broom"
+    },
+    "kitchen_dishes": {
+      "ru": "кухня и посуда",
+      "hint": "vessels, utensils, cooking actions: pot, spoon, fry, knead -- NOT the food itself"
+    },
+    "food_drink": {
+      "ru": "еда и напитки",
+      "hint": "edible things and drinks: bread, meat, cheese, tea, khinkal -- NOT utensils"
+    },
+    "clothing_textile": {
+      "ru": "одежда и ткани",
+      "hint": "coat, hat, shoe, wool, sew, felt"
+    },
+    "jewelry_cosmetics": {
+      "ru": "украшения и уход за собой",
+      "hint": "ring, comb, soap, mirror"
+    },
+    "tools_instruments": {
+      "ru": "инструменты и орудия",
+      "hint": "axe, saw, hammer, knife, rope"
+    },
+    "crafts_materials": {
+      "ru": "ремёсла и материалы",
+      "hint": "pottery, weaving, leather, wood, clay"
+    },
+    "agriculture": {
+      "ru": "сельское хозяйство",
+      "hint": "plough, harvest, field, threshing, terrace"
+    },
+    "garden_vegetables": {
+      "ru": "огород и сад",
+      "hint": "garden, cabbage, onion, orchard, fruit"
+    },
+    "livestock_husbandry": {
+      "ru": "скотоводство",
+      "hint": "sheep, cow, pasture, milk, wool, herd"
+    },
+    "animals_wild": {
+      "ru": "дикие животные",
+      "hint": "WILD animals: wolf, bear, deer, snake (farm animals -> livestock_husbandry; animal sounds -> sounds_onomatopoeia)"
+    },
+    "birds": {
+      "ru": "птицы",
+      "hint": "hen, owl, partridge, nest, feather"
+    },
+    "insects_small_creatures": {
+      "ru": "насекомые и мелкие твари",
+      "hint": "bee, ant, fly, worm, frog"
+    },
+    "fish_water_life": {
+      "ru": "рыбы и водные обитатели",
+      "hint": "trout, fishing"
+    },
+    "hunting_beekeeping": {
+      "ru": "охота и пчеловодство",
+      "hint": "trap, hunt, hive, honey"
+    },
+    "botany": {
+      "ru": "ботаника, растения",
+      "hint": "tree, grass, flower, root, leaf, mushroom"
+    },
+    "nature_landscape": {
+      "ru": "природа и ландшафт",
+      "hint": "mountain, valley, forest, rock, cave, slope"
+    },
+    "water_bodies": {
+      "ru": "вода и водоёмы",
+      "hint": "river, spring, lake, flood, waterfall"
+    },
+    "weather_sky": {
+      "ru": "погода и небо",
+      "hint": "rain, snow, wind, sun, star, thunder"
+    },
+    "minerals_metals": {
+      "ru": "минералы и металлы",
+      "hint": "iron, silver, salt, coal"
+    },
+    "time_calendar": {
+      "ru": "время и календарь",
+      "hint": "day, season, month, morning, year"
+    },
+    "numbers_quantity": {
+      "ru": "числа и количество",
+      "hint": "one, ten, many, half, pair, measure"
+    },
+    "space_direction": {
+      "ru": "пространство и направление",
+      "hint": "up, near, left, inside, edge"
+    },
+    "colors_shapes": {
+      "ru": "цвета, формы, размеры",
+      "hint": "red, round, big, thin, long"
+    },
+    "movement_travel": {
+      "ru": "движение и путешествие",
+      "hint": "go, run, climb, ride, journey, return"
+    },
+    "transport": {
+      "ru": "транспорт",
+      "hint": "cart, horse tack, car, saddle"
+    },
+    "physical_actions": {
+      "ru": "физические действия",
+      "hint": "hit, cut, carry, throw, break, tie"
+    },
+    "states_processes": {
+      "ru": "состояния и процессы",
+      "hint": "sleep, grow, die, rot, burn, wake"
+    },
+    "possession_trade_money": {
+      "ru": "собственность, торговля, деньги",
+      "hint": "buy, price, debt, rich, gift"
+    },
+    "work_effort": {
+      "ru": "труд и усилия",
+      "hint": "work, rest, try, tired, finish"
+    },
+    "evaluation_quality": {
+      "ru": "оценка и качество",
+      "hint": "good, bad, clean, strong, beautiful, new"
+    },
+    "abstract_concepts": {
+      "ru": "абстрактные понятия",
+      "hint": "truth, fate, honour, freedom, reason"
+    },
+    "science_math": {
+      "ru": "наука и математика",
+      "hint": "geometry, atom, theory, formula"
+    },
+    "technology_modern": {
+      "ru": "техника и современность",
+      "hint": "tractor, radio, electricity, computer"
+    },
+    "politics_ideology": {
+      "ru": "политика и идеология",
+      "hint": "party, collective farm, congress, revolution"
+    },
+    "geography_peoples": {
+      "ru": "география и народы",
+      "hint": "country, city, nation, Caucasus"
+    },
+    "grammar_function": {
+      "ru": "служебные слова",
+      "hint": "FUNCTION words only: pronoun, particle, postposition, conjunction, interjection"
+    },
+    "grammar_terms": {
+      "ru": "грамматика и лингвистические термины",
+      "hint": "alphabet letters, case, suffix, noun/verb AS TERMS, phonetics, linguistics"
+    },
+    "sounds_onomatopoeia": {
+      "ru": "звукоподражания",
+      "hint": "bang, buzz, splash"
+    },
+    "other": {
+      "ru": "другое",
+      "hint": "ONLY if nothing above fits"
+    }
+  }
+}

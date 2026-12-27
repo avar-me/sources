@@ -1,0 +1,122 @@
+{
+  "status": "draft",
+  "counts": {
+    "entries": 22871,
+    "profiles": 17507,
+    "profile_groups": 25581,
+    "metadata": 4153,
+    "changes": 3163,
+    "questions": 872,
+    "source_patches": 5,
+    "annotated": 22605,
+    "unresolved": 266,
+    "ambiguous_inherited_words": 227,
+    "changes_missing_from_final_log": 8,
+    "applied_changes": 3155,
+    "rejected_proposals": 8
+  },
+  "source_unchanged": true,
+  "all_articles_bound": true,
+  "lossless_round_trip": true,
+  "incoming_bytes": 23045738,
+  "normalized_bytes": 13450805,
+  "question_categories": {
+    "cefr-blind-disagree": 35,
+    "cefr-gloss-fix-rejected": 8,
+    "cefr-gloss-fix-ungrounded": 10,
+    "cefr-group-disputed": 112,
+    "cefr-level-disputed": 436,
+    "cefr-multi-flag-open": 5,
+    "cefr-unresolved-form": 266
+  },
+  "source_changed_keys": [
+    "туш#0#0",
+    "тушав#0#0",
+    "тушазул#0#0",
+    "тушай#0#0",
+    "тушал#0#0"
+  ],
+  "rejected_proposals": [
+    {
+      "id": "c-f351e387e506bebab12b2b3d",
+      "article_key": "гуреб#1#0",
+      "field": "gloss",
+      "from": "кроме",
+      "to": "не",
+      "why": "REJECTED: fix shares nothing with the definition, old gloss did; kept old",
+      "curation_position": 0,
+      "outcome": "rejected"
+    },
+    {
+      "id": "c-a77d9e974e4b17e58fb24245",
+      "article_key": "гӏеккезабизе#0#0",
+      "field": "gloss",
+      "from": "просачиваться",
+      "to": "вызывать течь",
+      "why": "REJECTED: fix shares nothing with the definition, old gloss did; kept old",
+      "curation_position": 0,
+      "outcome": "rejected"
+    },
+    {
+      "id": "c-7e6ff1c387f0c794bd42c4d4",
+      "article_key": "согӏлъизе#0#0",
+      "field": "gloss",
+      "from": "упрямиться",
+      "to": "огрубеть",
+      "why": "REJECTED: fix shares nothing with the definition, old gloss did; kept old",
+      "curation_position": 0,
+      "outcome": "rejected"
+    },
+    {
+      "id": "c-0adb152dd14d98d212d904f9",
+      "article_key": "ункъбукӏкӏинабизе#0#0",
+      "field": "gloss",
+      "from": "жать",
+      "to": "сжать",
+      "why": "REJECTED: fix shares nothing with the definition, old gloss did; kept old",
+      "curation_position": 0,
+      "outcome": "rejected"
+    },
+    {
+      "id": "c-44f7808fa874933be9895c96",
+      "article_key": "хочӏхӏалаб#0#0",
+      "field": "gloss",
+      "from": "пустозвонный",
+      "to": "шутливый",
+      "why": "REJECTED: fix shares nothing with the definition, old gloss did; kept old",
+      "curation_position": 0,
+      "outcome": "rejected"
+    },
+    {
+      "id": "c-5ba82d1c57e3bd51309927ad",
+      "article_key": "хъвалсан#0#0",
+      "field": "gloss",
+      "from": "наискось",
+      "to": "покосившись",
+      "why": "REJECTED: fix shares nothing with the definition, old gloss did; kept old",
+      "curation_position": 0,
+      "outcome": "rejected"
+    },
+    {
+      "id": "c-4585d09a2b657db7fef1ca56",
+      "article_key": "хьулаб#0#0",
+      "field": "gloss",
+      "from": "надеющийся",
+      "to": "желанный",
+      "why": "REJECTED: fix shares nothing with the definition, old gloss did; kept old",
+      "curation_position": 0,
+      "outcome": "rejected"
+    },
+    {
+      "id": "c-1af7bd1efa3637c775845433",
+      "article_key": "ццин#0#0",
+      "field": "gloss",
+      "from": "гнев",
+      "to": "желчь",
+      "why": "REJECTED: fix shares nothing with the definition, old gloss did; kept old",
+      "curation_position": 0,
+      "outcome": "rejected"
+    }
+  ],
+  "unique_question_ids": 872
+}

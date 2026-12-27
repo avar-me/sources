@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "av-ru.cefr",
+  "status": "draft",
+  "source": "av-ru",
+  "annotation_source_date": "2026-12-22",
+  "source_path": "data/av-ru.jsonl",
+  "source_sha256": "395568941875bd50bd6ac94e51ff6cd5b530248602cd7308f3d1b8ab4fbfa440",
+  "inputs": {
+    "README.md": "9a28f0f9b206e310535864e33f9167f91a7bd66813e546fc2ffab46b1af537e2",
+    "av-ru.enriched.final.jsonl": "84111afd37f3b09dd8c3bc9304221173c2a45232fdce28b464278c94f5ebbf59",
+    "cefr-questions.jsonl": "97439806986483a2e15ea4db0ca956fb42f1dcb99c5866dd1f035dbbe336bfca",
+    "final-changes.jsonl": "bffb20d3ce4d7188e53b3b84501d35ee0e818ff06d94624e8aa072193cbc5a06",
+    "taxonomy.json": "11b2065ff5d6975237b371e973fdbd4edaf3d9d0994517dcd69987f9a7dae6ef"
+  },
+  "counts": {
+    "entries": 22871,
+    "profiles": 17507,
+    "profile_groups": 25581,
+    "metadata": 4153,
+    "changes": 3163,
+    "questions": 872,
+    "source_patches": 5,
+    "annotated": 22605,
+    "unresolved": 266,
+    "ambiguous_inherited_words": 227,
+    "changes_missing_from_final_log": 8,
+    "applied_changes": 3155,
+    "rejected_proposals": 8
+  },
+  "files": {
+    "PIPELINE.md": "9a28f0f9b206e310535864e33f9167f91a7bd66813e546fc2ffab46b1af537e2",
+    "README.md": "8e20ebe9a8c253630d82c09b226630d6580391acb00845ee9b0ef945d7822b4b",
+    "changes.jsonl": "8b5eb1fb0135dd09f25eda4be179bb55b86dfab2d98eb0b8c35ff228bb216fdb",
+    "entries.jsonl": "f17c8370c67822d7bfcf6ea92a388ef629715f7dc9ead593ff0e9e1b5f9dad5f",
+    "metadata.jsonl": "0c7a06a4d95784a9598ae2acc07a6fdb6f7efeeee22cd0575f1df5c740a7a25e",
+    "profile_groups.jsonl": "d165bf8b07f368e9eb44df85b28ff437aa11d1fa13cb23f20cd1039ca853e94d",
+    "profiles.jsonl": "4e7983a7df36e0414382f4e92a7a0753f1f1707c775d2fefe9a3d2b5651c74d1",
+    "questions.jsonl": "20eedd02c14dc4947f62143e7f00607c2b372d913181f723d8b439abc6115cbe",
+    "source_patches.jsonl": "5f1debc2444124ba8e1f92aa4e2001850407a2f71c31debe0780adf435b75589",
+    "taxonomy.json": "965c9f3e4156ad4ecfe1893957989f5be5ff5223e517e378e694aba6f3049fc9"
+  },
+  "identity": "article_key + source_sha256; shared profiles are immutable value records, not inferred lemma links"
+}
