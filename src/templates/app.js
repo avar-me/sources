@@ -38,6 +38,25 @@
   document.addEventListener("DOMContentLoaded", function () {
     autoCloseTocOnNav();
     openDetailsForHash();
+    var topicSearch = document.querySelector("[data-cefr-topic-search]");
+    if (topicSearch) {
+      var topics = Array.from(document.querySelectorAll("[data-cefr-topic]"));
+      var counter = document.querySelector("[data-cefr-topic-count]");
+      var empty = document.querySelector("[data-cefr-empty]");
+      var status = document.querySelector("[data-cefr-search-status]");
+      var normalize = function (text) { return text.toLocaleLowerCase("ru").replace(/ё/g, "е").trim(); };
+      topicSearch.addEventListener("input", function () {
+        var query = normalize(topicSearch.value);
+        var count = 0;
+        topics.forEach(function (topic) {
+          topic.hidden = !normalize(topic.dataset.cefrTopic).includes(query);
+          if (!topic.hidden) count++;
+        });
+        counter.textContent = query ? count + " из " + topics.length : topics.length + " тем";
+        empty.hidden = count !== 0;
+        status.textContent = query ? "Найдено тем: " + count : "Показаны все темы";
+      });
+    }
   });
   window.addEventListener("hashchange", openDetailsForHash);
 })();

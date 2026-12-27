@@ -330,34 +330,72 @@ def build_appendix(parent,appendix,entry_links,root,docs):
             buckets['level-'+profile['level']].append(item)
             for group in profile['groups']:buckets['group-'+group].append(item)
         else:buckets['unresolved'].append(item)
-    intro=("Черновая разметка уровней и тем для изучающих аварский. "
-           "Предложена LLM по русским определениям и не проверена носителем. "
-           "Не является подтверждённой оценкой владения языком.")
-    def document(title,body):
-        return (build_site.page_head(title+' — av-ru',intro,asset_prefix=relative)+
-                f'<header class="hero hero-dict"><div class="hero-inner">'
-                f'<p class="hero-tag"><a href="{relative}{esc(parent["site_path"])}">Аварско-русский словарь</a> / '
-                f'<a href="index.html">CEFR</a></p><h1>{esc(title)}</h1>'
-                f'<p class="hero-lead">{esc(intro)}</p></div></header>'
-                f'<main class="container">{body}</main>'+build_site.footer_html())
-    def navigation(items):
-        return '<div class="prefix-grid">'+''.join(
-            f'<a class="prefix-cell" href="{esc(key)}.html"><span class="prefix-text">{esc(title)}</span>'
-            f'<span class="prefix-count">{len(buckets[key]):,}</span></a>' for key,title in items)+'</div>'
-    files=appendix_files(root,appendix)
-    downloads='<ul>'+''.join(
-        f'<li><a href="{relative}{esc(path)}" download>{esc(Path(path).name)}</a></li>' for path in files)+'</ul>'
-    body=(f'<section><h2>Разметка по уровням</h2>{navigation([( "level-"+level,level) for level in dataset.taxonomy["levels"]])}</section>'
-          f'<section><h2>Темы</h2>{navigation([("group-"+key,group["ru"]) for key,group in dataset.taxonomy["groups"].items()])}</section>'
-          f'<section><h2>Состояние разметки</h2><p>{len(dataset.entries):,} привязок к статьям; '
-          f'{source_counts["llm"]:,} размечены моделью, {source_counts["inherited_assigned"]:,} '
-          f'получили разметку от связанных слов, {dataset.manifest["counts"]["unresolved"]:,} пока без разметки.</p>'
-          f'<p><a href="unresolved.html">Слова без разметки</a>. '
-          f'{len(dataset.tables["questions"]):,} вопросов сохранены для дальнейшей проверки. '
-          f'Разметка выполнена по состоянию на {esc(dataset.manifest["annotation_source_date"])}.</p>'
-          + (f'<p>{len(unbound):,} записей требуют повторной привязки после изменения словаря.</p>' if unbound else '')+
-          f'</section><section><h2>Скачать приложение</h2>{downloads}</section>')
-    (destination/'index.html').write_text(document(appendix['title'],body),encoding='utf-8')
+    intro="Слова аварского языка по уровням и темам — приложение к аварско-русскому словарю."
+    asset_versions={name:sha(root/'src/templates'/name)[:12] for name in ('styles.css','app.js')
+                    if (root/'src/templates'/name).exists()}
+    def count(value):return f'{value:,}'.replace(',', '\u202f')
+    def document(title,body,overview=False):
+        heading='Уровни и темы' if overview else title[:1].upper()+title[1:]
+        head=build_site.page_head(title+' — av-ru',intro,asset_prefix=relative)
+        for name,version in asset_versions.items():
+            head=head.replace(f'{relative}{name}"',f'{relative}{name}?v={version}"')
+        return (head+
+                f'<div class="cefr-layout"><header class="cefr-header">'
+                f'<nav class="cefr-breadcrumb" aria-label="Хлебные крошки">'
+                f'<a href="{relative}{esc(parent["site_path"])}">Аварско-русский словарь</a>'
+                f'<span aria-hidden="true">/</span><a href="index.html">CEFR</a></nav>'
+                f'<div class="cefr-title-row"><h1>{esc(heading)}</h1><span class="cefr-draft">Черновик</span></div>'
+                f'<p class="cefr-intro">{esc(intro) if overview else "Словарные статьи и краткие значения. Нажмите на слово, чтобы открыть полную статью."}</p>'
+                f'<p class="cefr-notice">Разметка предложена LLM и не проверена носителем.</p></header>'
+                f'<main class="cefr-main">{body}</main></div>'+build_site.footer_html())
+    def level_cards(current=None):
+        return '<nav class="cefr-levels" aria-label="Уровни CEFR">'+''.join(
+            f'<a class="cefr-level{(" is-current" if level==current else "")}" href="level-{level}.html"'
+            + (' aria-current="page"' if level==current else '')+
+            f'><span class="cefr-level-code">{level}</span>'
+            f'<span class="cefr-level-count">{count(len(buckets["level-"+level]))} статей</span>'
+            f'<span class="cefr-card-arrow" aria-hidden="true">↗</span></a>'
+            for level in dataset.taxonomy['levels'])+'</nav>'
+    topics=''.join(
+        f'<a class="cefr-topic" href="group-{esc(key)}.html" data-cefr-topic="{esc(group["ru"])}">'
+        f'<span class="cefr-topic-name">{esc(group["ru"][:1].upper()+group["ru"][1:])}</span>'
+        f'<span class="cefr-topic-count">{count(len(buckets["group-"+key]))}</span></a>'
+        for key,group in dataset.taxonomy['groups'].items())
+    file_titles={'manifest.json':'Описание пакета','entries.jsonl':'Привязки к статьям',
+                 'profiles.jsonl':'Профили разметки','profile_groups.jsonl':'Связи с темами',
+                 'taxonomy.json':'Справочник тем','metadata.jsonl':'Метаданные',
+                 'changes.jsonl':'Журнал изменений','questions.jsonl':'Вопросы для проверки',
+                 'source_patches.jsonl':'История исходных статей','README.md':'Описание формата',
+                 'PIPELINE.md':'Методика разметки'}
+    downloads='<div class="cefr-downloads">'+''.join(
+        f'<a href="{relative}{esc(path)}" download><span>{esc(file_titles.get(Path(path).name,Path(path).name))}</span>'
+        f'<span class="cefr-file-type">{esc(Path(path).suffix[1:].upper())}</span></a>'
+        for path in appendix_files(root,appendix))+'</div>'
+    body=(f'<section class="cefr-section" aria-labelledby="cefr-level-heading">'
+          f'<div class="cefr-section-heading"><h2 id="cefr-level-heading">По уровню</h2>'
+          f'<span>{count(dataset.manifest["counts"]["annotated"])} статей с разметкой</span></div>'
+          f'{level_cards()}</section>'
+          f'<section class="cefr-section" aria-labelledby="cefr-topic-heading">'
+          f'<div class="cefr-topic-toolbar"><div class="cefr-section-heading">'
+          f'<h2 id="cefr-topic-heading">По теме</h2><span data-cefr-topic-count>{len(dataset.taxonomy["groups"])} тем</span></div>'
+          f'<label class="cefr-search"><span class="cefr-sr-only">Найти тему</span>'
+          f'<input type="search" placeholder="Найти тему…" aria-controls="cefr-topic-grid" data-cefr-topic-search></label></div>'
+          f'<div class="cefr-topics" id="cefr-topic-grid" data-cefr-topics>{topics}</div>'
+          f'<p class="cefr-empty" data-cefr-empty hidden>Таких тем нет. Попробуйте другое название.</p>'
+          f'<p class="cefr-sr-only" role="status" aria-live="polite" data-cefr-search-status></p></section>'
+          f'<section class="cefr-resources" aria-label="Об этом приложении">'
+          f'<details class="cefr-details"><summary>О разметке <span>Статус и методика</span></summary>'
+          f'<div class="cefr-details-body"><p>Это экспериментальная классификация слов для изучающих аварский, '
+          f'а не подтверждённая оценка владения языком. Дата исходной разметки: '
+          f'{esc(dataset.manifest["annotation_source_date"])}.</p>'
+          f'<p>{count(source_counts["llm"])} статей размечены моделью, '
+          f'{count(source_counts["inherited_assigned"])} получили метки от связанных слов. '
+          f'<a href="unresolved.html">Без разметки — {count(dataset.manifest["counts"]["unresolved"])} статей</a>. '
+          f'Сохранено {count(len(dataset.tables["questions"]))} вопросов для дальнейшей проверки.</p>'
+          + (f'<p>{count(len(unbound))} записей требуют повторной привязки после изменения словаря.</p>' if unbound else '')+
+          f'</div></details><details class="cefr-details"><summary>Скачать данные <span>JSONL, JSON и описание</span></summary>'
+          f'<div class="cefr-details-body">{downloads}</div></details></section>')
+    (destination/'index.html').write_text(document(appendix['title'],body,overview=True),encoding='utf-8')
     page_count=1
     titles={'level-'+level:level for level in dataset.taxonomy['levels']}
     titles.update({'group-'+key:group['ru'] for key,group in dataset.taxonomy['groups'].items()})
@@ -368,16 +406,18 @@ def build_appendix(parent,appendix,entry_links,root,docs):
         chunks=[entries[i:i+build_site.PAGE_SIZE] for i in range(0,len(entries),build_site.PAGE_SIZE)] or [[]]
         for number,chunk in enumerate(chunks):
             def filename(n):return name+('' if n==0 else '-'+str(n+1))+'.html'
-            pager='<nav aria-label="Страницы">'+''.join(
-                f'<a class="page-num" href="{filename(i)}">{i+1}</a>' for i in range(len(chunks)))+'</nav>'
-            table='<table class="catalog-table"><thead><tr><th>Слово</th><th>Уровень</th><th>Кратко</th><th>Разметка</th></tr></thead><tbody>'
+            pager=(f'<nav class="cefr-pager" aria-label="Страницы"><span>{count(len(entries))} статей</span><div>'+
+                   ''.join(f'<a href="{filename(i)}"'+(' aria-current="page"' if i==number else '')+
+                           f'>{i+1}</a>' for i in range(len(chunks)))+'</div></nav>')
+            table='<div class="cefr-word-table-wrap"><table class="cefr-word-table"><thead><tr><th>Аварское слово</th><th>Краткое значение</th><th>Уровень</th></tr></thead><tbody>'
             for word,url,profile,metadata in chunk:
-                origin='модель' if metadata['source']=='llm' else 'унаследована' if profile else 'не определена'
-                table+=(f'<tr><th><a href="{relative}{esc(url)}">{esc(word)}</a></th>'
-                        f'<td>{esc(profile.get("level","—"))}</td><td>{esc(profile.get("gloss_ru",""))}</td>'
-                        f'<td>{origin}</td></tr>')
-            table+='</tbody></table>'
-            (destination/filename(number)).write_text(document(title,pager+table+pager),encoding='utf-8')
+                table+=(f'<tr><th scope="row"><a href="{relative}{esc(url)}">{esc(word)}</a></th>'
+                        f'<td>{esc(profile.get("gloss_ru","—"))}</td>'
+                        f'<td><span class="cefr-level-tag">{esc(profile.get("level","—"))}</span></td></tr>')
+            table+='</tbody></table></div>'
+            content=level_cards(title if name.startswith('level-') else None)+pager+table
+            if len(chunks)>1:content+=pager
+            (destination/filename(number)).write_text(document(title,content),encoding='utf-8')
             page_count+=1
     return {'entry_count':len(dataset.entries),'bound_count':len(matches),'unbound_count':len(unbound),
             'page_count':page_count,'status':'draft'}
