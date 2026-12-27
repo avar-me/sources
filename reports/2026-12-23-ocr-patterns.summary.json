@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "records": 126120,
+  "sources": {
+    "data/av-ru.1967.jsonl": "d9f97868351e60518b99026b765b3eb51d1e8895ebf9504213c535de87138781",
+    "data/av-ru.2006.jsonl": "9e23ed7a550cc02925b32a104d1b319a65ac71f20a0b2c4ddc75665ca6364252",
+    "data/av-ru.avar.me.jsonl": "0f664577d541325b8e848da29aef956ae1c5c39f898284c3dae21d6636aac52c",
+    "data/av-ru.orosib.jsonl": "f5d2e69906dc4c531ae7045a1b76c4806ebec81ecd466a6c18e25499f7708323",
+    "data/avar-fraz.jsonl": "121fa770474be9d141d77d0e562328bd01194a520416a5f80333aa7901ea3487",
+    "data/avar-proverbs-orosib.jsonl": "75f268b6fb061aacb0cc859f07d653e1f103fa6868b1e4f920c1e15dd08e41c6",
+    "data/avar-telegram-articles.jsonl": "6d9b33d00e01da7c3fe1b139b19f2cf6e9e1bc8c4c52ed54a95cba82f13349e2",
+    "data/avar-telegram-monolingual.jsonl": "0af4f37f7c37eb5fa6594f7a3761d2671d33c7d955e383b4b5dce858d98814b6",
+    "data/avar-telegram-parallel.jsonl": "946358aaf6617f27d62679d95fcb28262bfabb069b903675882232e8b9ebe04f",
+    "data/dede_korkut.jsonl": "3b2c07947e472aea6f4f19594f4393ea9b704e9d5f5e6cb71df3b3f19c5584c6",
+    "data/gamzatov.jsonl": "66d230f419d9219e9843f03e63185c80a2a68bd0eb49d99c9bc1e615c18caebf",
+    "data/hakikat.jsonl": "db4042c5616eec75d4b14cdf41d6890c34bcd5618c1973b03ca841cd291a6059",
+    "data/magna.jsonl": "7a4fd1d9a7606a1cfbecfe10e3861efd7c9d34912bc4de181e0d5378d8ee14f8",
+    "data/paremii.jsonl": "499203db75b03abc3ddc9e2941a5a7446cd1a84690d46c3a9ce6409c693d2ec1",
+    "data/phrase_av-ru.jsonl": "1651ffa06a66bae74994bc078cb2ee1ab47a59c5ea6ce2133d725129da5fd1d9",
+    "data/ru-av-fraz.jsonl": "1e503745a1850bd0a2f183730e9c05a3573d55c5f2840bf61694eee95d6865f9",
+    "data/ru-av.jsonl": "17d25b8dde127f701eae28ae12fcd590552c14f01c46eeb7e383e1a331d33d2e",
+    "data/ru-av.orosib.jsonl": "fde424ab13415be16a6d614e258e2953888a0e921607d906a3cc9821dbed7049"
+  },
+  "findings": 6321,
+  "rules": {
+    "punctuation_only_field": 77,
+    "consecutive_modifiers": 518,
+    "trailing_hyphen": 204,
+    "internal_capital": 2575,
+    "triple_consonant_grapheme": 208,
+    "palochka_after_unexpected_base": 119,
+    "hyphen_with_space": 2465,
+    "valency_instead_of_definition": 15,
+    "digit_at_start_of_headword": 2,
+    "headword_inside_example": 1,
+    "isolated_example_or_gloss_letters": 33,
+    "parenthesis_split_across_senses": 84,
+    "stress_on_consonant": 20
+  },
+  "note": "Candidates only. No data modified; derived/translations excluded. Historical Latin needs its own audit."
+}
