@@ -1,0 +1,4 @@
+{"id": "AVRU-REPEAT-001", "line": 7793, "source": "av-ru.2006", "word": "ичӏнусазаралда", "field": "senses[0].comment", "kind": "number", "span": [60, 67], "repeat": "999 999", "current": "служит для образования составных числительных от 900 001 до 999 999"}
+{"id": "AVRU-REPEAT-002", "line": 8182, "source": "av-ru.2006", "word": "квадрильон", "field": "senses[0].comment", "kind": "number", "span": [2, 21], "repeat": "000 000 000 000 000", "current": "1 000 000 000 000 000"}
+{"id": "AVRU-REPEAT-003", "line": 8990, "source": "av-ru.2006", "word": "къадахъан", "field": "senses[0].examples[4].av", "kind": "word", "span": [0, 19], "repeat": "къадахъан къадахъан", "current": "къадахъан къадахъан ваккана"}
+{"id": "AVRU-REPEAT-004", "line": 9679, "source": "av-ru.2006", "word": "кьабун-цӏун", "field": "senses[0].examples[0].av", "kind": "word", "span": [24, 33], "repeat": "цӏун цӏун", "current": "какде рачӏаразул кьабун-цӏун цӏун букӏана мажгит"}

@@ -1,0 +1,11 @@
+{
+  "input": "data/av-ru.jsonl",
+  "sha256": "4c64d451dcdced4fd9c4b746c364ff27f5ac318c6e04b58b3ad069ac6fe50615",
+  "entries": 22871,
+  "findings": 4,
+  "kinds": {
+    "number": 2,
+    "word": 2
+  },
+  "note": "Candidates only. Preserve puns, legitimate reduplication and number formatting."
+}
