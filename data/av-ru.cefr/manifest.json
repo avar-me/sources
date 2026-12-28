@@ -5,7 +5,7 @@
   "source": "av-ru",
   "annotation_source_date": "2026-12-22",
   "source_path": "data/av-ru.jsonl",
-  "source_sha256": "4c64d451dcdced4fd9c4b746c364ff27f5ac318c6e04b58b3ad069ac6fe50615",
+  "source_sha256": "96a53864dad5c7e4c232f6156b92dfcbc59deb0c21b8edff5ec9b3eb10f2aee1",
   "inputs": {
     "README.md": "9a28f0f9b206e310535864e33f9167f91a7bd66813e546fc2ffab46b1af537e2",
     "av-ru.enriched.final.jsonl": "84111afd37f3b09dd8c3bc9304221173c2a45232fdce28b464278c94f5ebbf59",
@@ -20,7 +20,7 @@
     "metadata": 4153,
     "changes": 3163,
     "questions": 872,
-    "source_patches": 11,
+    "source_patches": 19,
     "annotated": 22605,
     "unresolved": 266,
     "ambiguous_inherited_words": 227,
@@ -32,12 +32,12 @@
     "PIPELINE.md": "9a28f0f9b206e310535864e33f9167f91a7bd66813e546fc2ffab46b1af537e2",
     "README.md": "7cd2ce46f0ff59bdf8194e0083727c80efac18221b26a6b4a42e064d742d4060",
     "changes.jsonl": "8b5eb1fb0135dd09f25eda4be179bb55b86dfab2d98eb0b8c35ff228bb216fdb",
-    "entries.jsonl": "341efd38294d4a31965693f3f955e3091957f55ac9474a03a7968cae83941315",
+    "entries.jsonl": "7c4c3a26bfb32b162b136b162b2fea0f8ed02058c0ef323a1adf8e7bc1d80d31",
     "metadata.jsonl": "0c7a06a4d95784a9598ae2acc07a6fdb6f7efeeee22cd0575f1df5c740a7a25e",
     "profile_groups.jsonl": "d165bf8b07f368e9eb44df85b28ff437aa11d1fa13cb23f20cd1039ca853e94d",
     "profiles.jsonl": "4e7983a7df36e0414382f4e92a7a0753f1f1707c775d2fefe9a3d2b5651c74d1",
     "questions.jsonl": "20eedd02c14dc4947f62143e7f00607c2b372d913181f723d8b439abc6115cbe",
-    "source_patches.jsonl": "d13ebbf873556f55f3f44dc02b7fa5bd58fed2e9dc99ef0fb31f69c32afc05d6",
+    "source_patches.jsonl": "19b9b2c682e0ba3ef34ac889f1d9b614d3e85b206abdb2022060f89f8d19f1f8",
     "taxonomy.json": "965c9f3e4156ad4ecfe1893957989f5be5ff5223e517e378e694aba6f3049fc9"
   },
   "identity": "article_key + source_sha256; shared profiles are immutable value records, not inferred lemma links"
