@@ -125,3 +125,7 @@ for key, (current_key, article) in matches.items():
     annotation = dataset.profile(dataset.entries[key])
     # article — актуальная статья; annotation — отдельные черновые метки.
 ```
+
+После исправления помет числительных, цо и кин и формы церехъаби обновлена
+ещё 21 привязка. Число source_patches — 39 (одна статья уже имела патч).
+Исходный экспорт разметки сохранён без изменения значений.
