@@ -10540,8 +10540,8 @@
 {"word": "perdre la foi", "senses": [{"text": "божи хвезе, божунгутӏизе", "precomment": "en qui-quoi", "examples": [{"fr": "perdre la foi en ses amis", "av": "гьалмагъзабазда божи хвезе"}]}]}
 {"word": "se dégager; s'esquiver", "senses": [{"text": "тириго, лебалго гьоркьоса ворчӏизе"}, {"text": "нух (рес) батизе", "precomment": "trouver une issue", "labels": ["au sens figuré"], "examples": [{"fr": "esquiver en répondant", "av": "виххичӏого, лебалго жаваб кьезе, жаваб кьун бажаризе (кӏвезе), абизе рагӏи батизе"}]}]}
 {"word": "se dégager", "see_also": [{"target": "se dégager; s'esquiver", "kind": "see"}]}
-{"word": "consommer entièrement", "labels": ["mot familier"], "senses": [{"text": "харж гьабун, тӏагӏинабизе", "precomment": "quoi, dépenser", "comment": "лъугӏизабизе", "examples": [{"fr": "utiliser tout le papier", "av": "кинабго кагъат харж гьабизе"}]}]}
-{"word": "détruire", "labels": ["mot familier"], "senses": [{"text": "тӏагӏинабизе", "precomment": "qui, quoi, détruire"}]}
+{"word": "consommer entièrement", "labels": ["mot familier"], "senses": [{"text": "харж гьабизе, лъугӏизабизе, харж гьабун тӏагӏинабизе", "precomment": "quoi, dépenser", "examples": [{"fr": "utiliser tout le papier", "av": "кинабго кагъат харж гьабизе"}]}]}
+{"word": "détruire", "labels": ["mot familier"], "senses": [{"text": "тӏагӏинабизе", "precomment": "qui, quoi, détruire", "examples": [{"av": "кӏкӏара тӏагӏинабизе", "fr": "exterminer les moustiques"}]}]}
 {"word": "nouvelle", "senses": [{"text": "лъазаби, баян, хабар", "examples": [{"fr": "il n'y a pas eu de nouvelles de lui depuis longtemps", "av": "досул цебегоялдаса хабар гьечӏо"}]}, {"text": "известия", "precomment": "périodique", "labels": ["pluriel"], "examples": [{"fr": "Bulletin de l'Académie des sciences", "av": "ГӀелмабазул Академиялъул известиял"}]}]}
 {"word": "disparaître", "senses": [{"text": "бизарлъизе, хӏал дагьлъизе, чара хвезе", "precomment": "s'épuiser; se fatiguer", "examples": [{"fr": "se consumer de chagrin", "av": "ургъелалъ чара хвезе"}]}, {"text": "тӏагӏине", "precomment": "cesser d'exister"}]}
 {"word": "informer", "senses": [{"text": "лъазабизе, бицине, хабар щвезабизе, ругьел базе", "precomment": "qui-quoi de quoi", "examples": [{"fr": "il n'a prévenu personne de son arrivée", "av": "жив вачӏиналъул хӏакъалъулъ дос лъиданиги лъазабичӏо"}]}]}
@@ -13356,7 +13356,7 @@
 {"word": "dentelle", "labels": ["pluriel"], "senses": [{"text": "гуржиба", "comment": "ратӏлида кколеб угьараб, хьухьараб ххамил чӏоло"}]}
 {"word": "de dentelle", "senses": [{"text": "гуржибаялъул"}, {"text": "накъищалда (гуржибаялда) релълъараб", "precomment": "à motifs", "labels": ["au sens figuré"]}]}
 {"word": "faire tourner", "senses": [{"text": "тиризабизе", "precomment": "qn/qch (faire tourner)", "examples": [{"fr": "faire tourner quelqu’un en dansant", "av": "кьурдулаго тиризавизе"}]}]}
-{"word": "tourner en rond", "senses": [{"text": "свераби рахъизе", "precomment": "décrire des cercles"}]}
+{"word": "tourner en rond", "senses": [{"text": "свераби рахъизе", "precomment": "décrire des cercles", "examples": [{"av": "Цӏум накӏкӏазда тӏад свераби рахъулеб буго", "fr": "l’aigle décrit des cercles au-dessus des nuages"}]}]}
 {"word": "tourner", "senses": [{"text": "(тӏад) тиризе, (тӏад)сверизе, свердизе, хӏулизе", "examples": [{"fr": "tournoyer en valse", "av": "вальс кьурдулаго, тӏад тиризе"}, {"fr": "tourner en rond dans la pièce", "av": "рокъов свердизе"}, {"fr": "les flocons de neige tournoyaient dans l'air", "av": "гьаваялда гӏаздал хӏулаби сверулел рукӏана"}]}, {"examples": [{"fr": "j'ai le vertige", "av": "дир бетӏер сверулеб буго"}, {"fr": "courir du matin au soir", "av": "радалалдаса бакъаниде щвезегӏан (бакъинегӏан) свердизе", "comment": "о хлопотах"}]}]}
 {"word": "tasse; chope", "senses": [{"text": "кружка, гӏоркь бугеб гьитӏинаб суркӏа, гелецӏ"}]}
 {"word": "détourné", "senses": [{"examples": [{"fr": "chemin détourné", "av": "сверун унеб нух, тӏад тирулеб нух"}]}]}
@@ -24803,7 +24803,7 @@
 {"word": "craqueter", "senses": [{"text": "чӏваркьи бахъине", "examples": [{"fr": "le bois crépite dans le poêle", "av": "печалъуб цӏул чӏваркьолеб буго"}]}]}
 {"word": "toucher", "senses": [{"text": "квер хъвазе; хъатӏизе; квализе, квашизе", "precomment": "qui/quoi", "examples": [{"fr": "toucher sa moustache", "av": "михъазда (квер) хъвазе"}]}]}
 {"word": "abats", "labels": ["pluriel"], "senses": [{"text": "ургьимес", "comment": "тӏул-ракӏ, ургьимесалъул кваназе бегьулел жал", "examples": [{"fr": "soupe d'abats", "av": "ургьимесалъул гьабураб чурпа"}, {"fr": "corps et âme", "av": "кинабго цадахъ"}, {"fr": "éventrer", "av": "бакь-кӏач къватӏиб чӏвазабизе (чӏвазе, чехь бихъизе)"}]}]}
-{"word": "vider", "senses": [{"text": "ургьимес (бакь-кӏач) къватӏибе бахъизе", "precomment": "qui", "examples": [{"fr": "vider un oiseau", "av": "хӏанчӏил ургьимес бахъизе"}]}]}
+{"word": "vider", "senses": [{"text": "ургьимес (бакь-кӏач) къватӏибе бахъизе", "precomment": "qui", "examples": [{"fr": "vider un oiseau", "av": "хӏанчӏил ургьимес бахъизе"}, {"av": "ччугӏил ургьимес бахъизе", "fr": "vider un poisson"}]}]}
 {"word": "travailler; faire des efforts", "senses": [{"text": "хӏалтӏизе; кигӏаналиго заманалъ хӏалтӏизе", "precomment": "travailler un peu", "examples": [{"fr": "il a beaucoup travaillé dans sa vie", "av": "жиндирго гӏумруялда гьев дагьав гуро хӏалтӏарав"}]}, {"text": "хӏажатаблъун, къваригӏунеблъун рикӏкӏине", "precomment": "avec infinitif (juger nécessaire)", "examples": [{"fr": "il n'a même pas pris la peine de savoir", "av": "гьес гьеб лъазе ккей (лъазаби) хӏажатаблъун, къваригӏунеблъун рикӏкӏинчӏо"}, {"fr": "ayez l'obligeance de transmettre la lettre", "av": "кигӏан захӏмалъаниги, кагъат кьезе жигар бахъе"}]}]}
 {"word": "secouer; bouleverser", "see_also": [{"target": "secouer; bouleverser", "kind": "see"}]}
 {"word": "bouleversant; formidable", "senses": [{"text": "цӏакъ кутакаб, кутакалда гучаб; хаган хутӏизарулеб, кӏудияб асар гьабулеб", "examples": [{"fr": "succès fulgurant", "av": "цӏакъ кӏудияб бергьенлъи"}, {"fr": "cas bouleversant", "av": "кӏудияб асар гьабулеб лъугьа-бахъин"}]}]}
@@ -27254,8 +27254,8 @@
 {"word": "agilité", "labels": ["mot familier"], "senses": [{"text": "хехлъи, тулаклъи, лебаллъи"}]}
 {"word": "bouton", "senses": [{"text": "цӏирараб жо", "comment": "тӏихь"}]}
 {"word": "boutonneux", "senses": [{"text": "тӏаде жо цӏирараб (тӏихь бараб)", "examples": [{"fr": "visage boutonneux", "av": "тӏаде жо цӏирараб (тӏихь бараб) гьумер"}]}]}
-{"word": "filage", "senses": [{"text": "дургъи", "precomment": "koun (ancienne unité monétaire)", "examples": [{"fr": "filage de la laine", "av": "квас дургъи"}]}]}
-{"word": "de filature", "senses": [{"text": "дургъулеб, дергъолеб"}]}
+{"word": "filage", "senses": [{"text": "дургъи", "precomment": "fil", "examples": [{"fr": "filage de la laine", "av": "квас дургъи"}]}]}
+{"word": "de filature", "senses": [{"text": "дургъулеб, дергъолеб", "precomment": "fil"}]}
 {"word": "fileur", "senses": [{"text": "дергъорухъан", "comment": "кун дургъулев чи"}]}
 {"word": "fileuse", "senses": [{"text": "дергъорухъан", "comment": "кун дургъулей чӏужу"}]}
 {"word": "mèche", "senses": [{"text": "микӏис"}]}
@@ -27273,7 +27273,7 @@
 {"word": "rectangulaire", "senses": [{"text": "бокӏон битӏараб"}]}
 {"word": "pain d'épices", "senses": [{"text": "пряник"}]}
 {"word": "épice", "senses": [{"text": "татуяб махӏ бугеб, кӏал-мацӏ бухӏизабулеб, лъикӏаб тӏагӏамалъе кванилъе гьабулеб жо"}]}
-{"word": "filer", "homonym": 1, "senses": [{"text": "дургъизе", "precomment": "koun (ancienne unité monétaire)"}]}
+{"word": "filer", "homonym": 1, "senses": [{"text": "дургъизе", "precomment": "fil"}]}
 {"word": "filer", "homonym": 2, "senses": [{"text": "хьвагӏезаризе; кӏорокӏизе", "examples": [{"fr": "le cheval dresse les oreilles", "av": "чоца гӏундул кӏорокӏулел руго"}]}]}
 {"word": "cacher", "senses": [{"text": "бахчизе; нахъе лъезе", "precomment": "qui-quoi", "comment": "цӏунизелъун"}]}
 {"word": "se cacher", "senses": [{"text": "кив вугониги вахчизе; вахчаризе"}]}
@@ -35086,7 +35086,7 @@
 {"word": "fondements", "senses": [{"text": "кьучӏ, кьучӏал", "labels": ["au sens figuré", "pluriel"], "examples": [{"fr": "fondements sociaux", "av": "обществоялъул кьучӏал"}]}]}
 {"word": "crème du lait", "senses": [{"text": "тӏорахь", "precomment": "crème", "examples": [{"fr": "dépôt de lait", "av": "тӏорахь (лъамияб тӏорахь, рахьдатӏа ккараб тӏорахь)"}]}]}
 {"word": "stabilité", "senses": [{"text": "щулалъи, къвакӏи"}, {"text": "чӏара-хьараб хӏал, чӏара-хьараб букӏин", "precomment": "constance"}]}
-{"word": "stable", "senses": [{"text": "щулаго чӏолеб; хьвагӏолареб", "precomment": "fermement établi", "examples": [{"fr": "bateau stable", "av": "гьанкӏолареб, хьвагӏолареб раса"}]}, {"text": "чӏара-хьараб, хисулареб", "precomment": "permanent"}]}
+{"word": "stable", "senses": [{"text": "щулаго чӏолеб; хьвагӏолареб", "precomment": "fermement établi", "examples": [{"fr": "bateau stable", "av": "гьанкӏолареб, хьвагӏолареб раса"}]}, {"text": "чӏара-хьараб, хисулареб", "precomment": "permanent", "examples": [{"av": "чӏара-хьарал багьаби", "fr": "prix stables"}]}]}
 {"word": "résister; tenir bon", "senses": [{"text": "вахъун чӏезе", "precomment": "se maintenir sur place", "examples": [{"fr": "tenir debout", "av": "хӏатӏазда вахъун чӏезе, бохдузда вахъун чӏезе"}]}, {"text": "къвакӏун чӏезе, щулаго чӏезе, чучунгутӏизе, чухьарлъунгутӏизе", "precomment": "rester inébranlable", "labels": ["au sens figuré"], "examples": [{"fr": "résister à une épreuve", "av": "захӏмалъабазда цеве (захӏмалъабазе) чучунгутӏизе"}]}]}
 {"word": "se déposer; se stabiliser", "senses": [{"text": "тӏокӏкӏине", "precomment": "sur le liquide"}, {"text": "чӏара-хьараблъун букӏине", "precomment": "devenir permanent", "labels": ["au sens figuré"], "examples": [{"fr": "le revenu s'est stabilisé", "av": "хайир чӏара-хьараблъун лъугьана"}]}]}
 {"word": "s'installer", "see_also": [{"target": "aménager; arranger", "kind": "see"}]}
