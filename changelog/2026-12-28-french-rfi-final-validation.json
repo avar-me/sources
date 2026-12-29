@@ -1,0 +1,50 @@
+{
+  "remaining_reviewed": 52,
+  "fixed": 32,
+  "ignored": 20,
+  "changed_source_articles": 33,
+  "result_articles": 44,
+  "split_source_articles": 10,
+  "archived_source_articles": 4,
+  "recovery_fragments": 11,
+  "counts": {
+    "av-fr": {
+      "before": 22861,
+      "after": 22861
+    },
+    "fr-av": {
+      "before": 38977,
+      "after": 38988
+    }
+  },
+  "hashes": {
+    "av-fr": {
+      "before": "9d55a63c1d78e9f83cb0fc3afaeac1939cf2b66729f5c596ccd328233b3f31f4",
+      "after": "00c57a1be928f8a1b89d45615640a96a2504861d1297d6d724df99f0399f2ef4"
+    },
+    "fr-av": {
+      "before": "785167b0301490646dd079992fed49bd7d967b1c6bf7eaf1b65ae10376894a18",
+      "after": "4aa7489b95c9980771b07dd6c5c782554a872c7606a21705493f1c747b9216a8"
+    }
+  },
+  "new_broken_references": [],
+  "source_dictionaries_changed": false,
+  "multilang_changed": false,
+  "reverse_reconstruction_preserved": true,
+  "final_site_build": {
+    "av-fr": {
+      "entries": 22861,
+      "buckets": 3142
+    },
+    "fr-av": {
+      "entries": 38679,
+      "buckets": 2120
+    }
+  },
+  "final_unique_articles": {
+    "av-fr": 22861,
+    "fr-av": 38679
+  },
+  "unit_tests_passed": 14,
+  "all_226_rfi_resolved": true
+}

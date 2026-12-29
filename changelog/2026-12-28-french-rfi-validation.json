@@ -1,0 +1,21 @@
+{
+  "applied_rfi": 79,
+  "changed_articles": {
+    "av-fr": 62,
+    "fr-av": 17
+  },
+  "hashes": {
+    "av-fr": {
+      "before": "d28b034ef6fae125a684f827a5b89721090a6873d81a82d2cd81b7536a7866d4",
+      "after": "e005d35fe06ef507cd227e65f665c3f6a39ed65e7787a1962465a6aa968ad6c6"
+    },
+    "fr-av": {
+      "before": "99c0a789e8f68760ad5c06ea3ef21119709f7e3b814d9d2c819ee21e47a816a3",
+      "after": "aa56beda729c952f37a3a7f66a937ed0747c1677342d1761c2f17b80114a510f"
+    }
+  },
+  "structural_errors": 0,
+  "headwords_changed": 0,
+  "source_dictionaries_changed": false,
+  "multilang_changed": false
+}

@@ -1,0 +1,9 @@
+{
+  "before_count": 38988,
+  "after_count": 38679,
+  "removed_exact_copies": 309,
+  "before_sha256": "4aa7489b95c9980771b07dd6c5c782554a872c7606a21705493f1c747b9216a8",
+  "after_sha256": "dbde2c12e8dd8adca9f4adc6ec09dc0704d99705a288459fa74fa1a0ddf2131c",
+  "all_unique_articles_preserved": true,
+  "original_file_recoverable": true
+}

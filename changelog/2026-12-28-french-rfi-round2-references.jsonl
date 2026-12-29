@@ -1,0 +1,3 @@
+{"direction": "fr-av", "line": 1906, "previous_line": 1906, "word": "pèlerin", "field": "see_also[0]", "before": {"target": "mante religieuse", "kind": "see"}, "after": {"target": "personne qui prie", "kind": "see"}, "source_target_line": 1904}
+{"direction": "fr-av", "line": 16632, "previous_line": 16616, "word": "régler, accorder", "field": "see_also[0]", "before": {"target": "régler; accorder", "kind": "see", "refwordnum": "1"}, "after": {"target": "construire", "kind": "see"}, "source_target_line": 16626}
+{"direction": "fr-av", "line": 16785, "previous_line": 16769, "word": "surévaluer, majorer", "field": "see_also[0]", "before": {"target": "évaluer", "kind": "see"}, "after": {"target": "majorer", "kind": "see"}, "source_target_line": 16771}

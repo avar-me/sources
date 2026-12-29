@@ -1,0 +1,288 @@
+{
+  "applied_source_articles": 92,
+  "applied_rfi": 95,
+  "split_source_articles": 28,
+  "result_articles_from_changed_sources": 132,
+  "counts": {
+    "av-fr": {
+      "before": 22861,
+      "after": 22861
+    },
+    "fr-av": {
+      "before": 38937,
+      "after": 38977
+    }
+  },
+  "hashes": {
+    "av-fr": {
+      "before": "e005d35fe06ef507cd227e65f665c3f6a39ed65e7787a1962465a6aa968ad6c6",
+      "after": "9d55a63c1d78e9f83cb0fc3afaeac1939cf2b66729f5c596ccd328233b3f31f4"
+    },
+    "fr-av": {
+      "before": "aa56beda729c952f37a3a7f66a937ed0747c1677342d1761c2f17b80114a510f",
+      "after": "785167b0301490646dd079992fed49bd7d967b1c6bf7eaf1b65ae10376894a18"
+    }
+  },
+  "references_updated": 3,
+  "reference_questions": [
+    {
+      "previous_line": 4618,
+      "word": "exporter",
+      "field": "see_also[0]",
+      "target": "exporter",
+      "reason": "target source article split into several French lemmas"
+    },
+    {
+      "previous_line": 9160,
+      "word": "inonder; verser",
+      "field": "see_also[0]",
+      "target": "inonder",
+      "source_target": {
+        "target": "залить",
+        "kind": "see",
+        "refwordnum": "2"
+      },
+      "reason": "multiple source targets"
+    },
+    {
+      "previous_line": 9869,
+      "word": "inonder",
+      "field": "see_also[0]",
+      "target": "inonder",
+      "source_target": {
+        "target": "затопить",
+        "kind": "see",
+        "refwordnum": "1,2"
+      },
+      "reason": "multiple source targets"
+    },
+    {
+      "previous_line": 15924,
+      "word": "il faut",
+      "field": "see_also[0]",
+      "target": "nécessaire",
+      "source_target": {
+        "target": "надо",
+        "kind": "see"
+      },
+      "reason": "multiple source targets"
+    },
+    {
+      "previous_line": 21825,
+      "word": "pansement",
+      "field": "see_also[0]",
+      "target": "panser",
+      "reason": "target source article split into several French lemmas"
+    },
+    {
+      "previous_line": 21827,
+      "word": "se bander",
+      "field": "see_also[0]",
+      "target": "panser",
+      "reason": "target source article split into several French lemmas"
+    },
+    {
+      "previous_line": 26142,
+      "word": "simuler",
+      "field": "see_also[0]",
+      "target": "prétendre",
+      "source_target": {
+        "target": "притвориться",
+        "kind": "see",
+        "refwordnum": "1,2"
+      },
+      "reason": "multiple source targets"
+    },
+    {
+      "previous_line": 26513,
+      "word": "passer à travers",
+      "field": "see_also[0]",
+      "target": "critiquer vivement",
+      "reason": "target source article split into several French lemmas"
+    }
+  ],
+  "new_broken_references": {
+    "av-fr": [],
+    "fr-av": []
+  },
+  "removed_source_homonyms": [
+    {
+      "direction": "fr-av",
+      "previous_line": 1904,
+      "word": "personne qui prie",
+      "removed_source_homonym": 1
+    },
+    {
+      "direction": "fr-av",
+      "previous_line": 1991,
+      "word": "balancer",
+      "removed_source_homonym": 1
+    },
+    {
+      "direction": "fr-av",
+      "previous_line": 1991,
+      "word": "remuer",
+      "removed_source_homonym": 1
+    },
+    {
+      "direction": "fr-av",
+      "previous_line": 2007,
+      "word": "chef de famille",
+      "removed_source_homonym": 2
+    },
+    {
+      "direction": "fr-av",
+      "previous_line": 3829,
+      "word": "coureur de jupons",
+      "removed_source_homonym": 2
+    },
+    {
+      "direction": "fr-av",
+      "previous_line": 6485,
+      "word": "action de donner",
+      "removed_source_homonym": 1
+    },
+    {
+      "direction": "fr-av",
+      "previous_line": 6485,
+      "word": "ration",
+      "removed_source_homonym": 1
+    },
+    {
+      "direction": "fr-av",
+      "previous_line": 8223,
+      "word": "tuberculose animale",
+      "removed_source_homonym": 2
+    },
+    {
+      "direction": "fr-av",
+      "previous_line": 9928,
+      "word": "allumer",
+      "removed_source_homonym": 1
+    },
+    {
+      "direction": "fr-av",
+      "previous_line": 10182,
+      "word": "salut !",
+      "removed_source_homonym": 2
+    },
+    {
+      "direction": "fr-av",
+      "previous_line": 13863,
+      "word": "femme lezguienne",
+      "removed_source_homonym": 1
+    },
+    {
+      "direction": "fr-av",
+      "previous_line": 14187,
+      "word": "loge",
+      "removed_source_homonym": 1
+    },
+    {
+      "direction": "fr-av",
+      "previous_line": 15527,
+      "word": "souffrance",
+      "removed_source_homonym": 1
+    },
+    {
+      "direction": "fr-av",
+      "previous_line": 15922,
+      "word": "au-dessus de",
+      "removed_source_homonym": 2
+    },
+    {
+      "direction": "fr-av",
+      "previous_line": 16625,
+      "word": "construire",
+      "removed_source_homonym": 1
+    },
+    {
+      "direction": "fr-av",
+      "previous_line": 17893,
+      "word": "impropre au bois d'œuvre",
+      "removed_source_homonym": 2
+    },
+    {
+      "direction": "fr-av",
+      "previous_line": 20979,
+      "word": "rester debout",
+      "removed_source_homonym": 2
+    },
+    {
+      "direction": "fr-av",
+      "previous_line": 23052,
+      "word": "rênes",
+      "removed_source_homonym": 1
+    },
+    {
+      "direction": "fr-av",
+      "previous_line": 24155,
+      "word": "du sol",
+      "removed_source_homonym": 1
+    },
+    {
+      "direction": "fr-av",
+      "previous_line": 24542,
+      "word": "pore",
+      "removed_source_homonym": 1
+    },
+    {
+      "direction": "fr-av",
+      "previous_line": 24746,
+      "word": "avoir le temps de; réussir à suivre",
+      "removed_source_homonym": 2
+    },
+    {
+      "direction": "fr-av",
+      "previous_line": 26135,
+      "word": "se refermer",
+      "removed_source_homonym": 1
+    },
+    {
+      "direction": "fr-av",
+      "previous_line": 32517,
+      "word": "constitution physique",
+      "removed_source_homonym": 3
+    },
+    {
+      "direction": "fr-av",
+      "previous_line": 32711,
+      "word": "pile",
+      "removed_source_homonym": 1
+    },
+    {
+      "direction": "fr-av",
+      "previous_line": 32945,
+      "word": "bassin de lit",
+      "removed_source_homonym": 2
+    },
+    {
+      "direction": "fr-av",
+      "previous_line": 33771,
+      "word": "être chauffé",
+      "removed_source_homonym": 1
+    },
+    {
+      "direction": "fr-av",
+      "previous_line": 36978,
+      "word": "rouge",
+      "removed_source_homonym": 1
+    }
+  ],
+  "structural_errors": 0,
+  "source_dictionaries_changed": false,
+  "multilang_changed": false,
+  "reverse_reconstruction_preserved": true,
+  "site_build": {
+    "av-fr": {
+      "entries": 22861,
+      "pages": 3142
+    },
+    "fr-av": {
+      "entries": 38977,
+      "pages": 2126
+    },
+    "output": "temporary directory, removed after validation"
+  },
+  "unit_tests_passed": 14
+}

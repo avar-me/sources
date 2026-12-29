@@ -1,0 +1,21 @@
+{
+  "remaining_rfi": 134,
+  "decisions": {
+    "applied": 95,
+    "needs_source": 1,
+    "keep": 6,
+    "needs_expert": 19,
+    "keep_loan_pending_expert": 9,
+    "proposed_archive": 4
+  },
+  "planned_source_articles": 95,
+  "planned_result_articles": 138,
+  "proposed_source_articles": 0,
+  "expert_plan_articles": 3,
+  "plans_with_existing_headword": 46,
+  "exact_duplicate_articles_created": 0,
+  "data_changed": true,
+  "applied_source_articles": 92,
+  "applied_result_articles": 132,
+  "split_source_articles": 28
+}
